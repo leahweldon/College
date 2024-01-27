@@ -1,6 +1,4 @@
 # College
-### College Coursework Repository
-
 📚 **Welcome to my academic repository!**
 
 This space is dedicated to chronicling my journey through my Computer Science degree. It serves as an archive of the assignments, projects, and snippets I've created along the way.
