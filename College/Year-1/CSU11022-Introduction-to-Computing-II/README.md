@@ -31,7 +31,7 @@ This module continued the low-level computing work introduced in CSU11021, using
 ### Assignments
 
 | # | Assignment | Focus |
-|---:|---|---|---|
+|---:|---|---|
 | 1 | [`arraymove`](Assignments/01-arraymove/arraymove.s) | Moving an element within an array while shifting intervening elements
 | 2 | [`subarray`](Assignments/02-subarray/subarray.s) | Detecting a smaller square matrix within a larger matrix
 | 3 | [`expressions`](Assignments/03-expressions/expressions.s) | Evaluating reverse-Polish-notation expressions using a stack
