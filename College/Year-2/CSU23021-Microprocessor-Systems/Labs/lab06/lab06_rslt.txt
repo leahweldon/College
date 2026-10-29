@@ -1,0 +1,27 @@
+﻿lab06_rslt
+1. The single-precision function execution time when using a single-core
+The individual runtime for the single-precision approximation function is: 546956
+
+
+2. The double-precision function execution time when using a single-core
+The individual runtime for the dual-precision approximation function is: 739711
+
+
+3. Total execution time for running the single-precision and double-precision functions in sequentially using a single CPU core
+The total runtime for the application when running on a single CPU core is: 1301167
+
+
+4. The single-precision function execution time when using both cores
+The individual runtime for the single-precision approximation function on a multicore is: 4594
+
+
+5. The double-precision function execution time when using both cores
+The individual runtime for the dual-precision approximation function on a multicore is: 542928
+
+
+6. Total execution time for running the single-precision and double-precision functions in parallel across both CPU core
+The total runtime for the application when running using two CPU cores is: 547527 
+
+
+7. Briefly comment on and discuss any interesting observations you make based on the various execution times you have logged
+From the output shown above you can see the single-precision and double-precision functions on a single CPU core took significantly longer when compared to running them in parallel and using both the cores. The individual runtime for the single-precision function was 546956 microseconds on the single core, but that decreased to just 4594 microseconds when running on both cores. The same thing occurred when the individual runtime of the double-precision function was 7399711 microseconds on the single core, but decreased to 542928 when it was ran on both the cores. The total runtime for the application decreased when it was ran on both the cores. Overall I can see that when you use both cores for parallel processing you can see a significant reduction in the execution time and improved performance.
