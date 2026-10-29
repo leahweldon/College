@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "author": "CSU23021 Student",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "wokwi-pi-pico",
+      "id": "pico",
+      "top": 0,
+      "left": 0,
+      "attrs": { "env": "arduino-community" }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn1",
+      "top": 236.2,
+      "left": 4.26,
+      "attrs": { "color": "green" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r1",
+      "top": 82.62,
+      "left": 113.19,
+      "rotate": 90,
+      "attrs": { "value": "1000" }
+    }
+  ],
+  "connections": [
+    [ "pico:GP0", "$serialMonitor:RX", "", [] ],
+    [ "pico:GP1", "$serialMonitor:TX", "", [] ],
+    [ "pico:GP21", "r1:2", "orange", [ "h0" ] ],
+    [ "btn1:1.r", "pico:GP21", "orange", [ "v0.36", "h71.76", "v-114" ] ],
+    [ "pico:GND.6", "btn1:2.r", "black", [ "h85.69", "v0.94" ] ],
+    [ "pico:3V3", "r1:1", "red", [ "h0" ] ]
+  ],
+  "dependencies": {}
+}
