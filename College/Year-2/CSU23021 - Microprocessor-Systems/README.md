@@ -333,7 +333,7 @@ Some laboratory exercises also support simulation using Wokwi, as described in t
 The laboratory and assignment directories contain separate CMake configurations.
 
 ```text
-CSU23021-Microprocessor-Systems/
+CSU23021 - Microprocessor-Systems/
 ├── Labs/
 │   ├── CMakeLists.txt
 │   ├── lab01/
