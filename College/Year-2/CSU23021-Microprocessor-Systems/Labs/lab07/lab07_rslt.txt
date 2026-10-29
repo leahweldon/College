@@ -1,0 +1,39 @@
+﻿lab07_rslt
+Output From Code:
+
+
+Sequential Code with Cache Enabled
+The individual runtime for the single-precision approximation function is: 2 
+The individual runtime for the dual-precision approximation function is: 2 
+The total runtime for the application when running on a single CPU core is: 10972 
+
+
+Parallel Code with Cache Enabled
+The individual runtime for the single-precision approximation function on a multicore is: 6 
+The individual runtime for the dual-precision approximation function on a multicore is: 546353 
+The total runtime for the application when running using two CPU cores is: 546365 
+
+
+Sequential Code with Cache Disabled
+The individual runtime for the single-precision approximation function is: 6 
+The individual runtime for the dual-precision approximation function is: 6 
+The total runtime for the application when running on a single CPU core is: 599287 
+
+
+Parallel Code with Cache Disabled
+The individual runtime for the single-precision approximation function on a multicore is: 6 
+The individual runtime for the dual-precision approximation function on a multicore is: 3065440 
+The total runtime for the application when running using two CPU cores is: 3065472 
+
+
+Calculate the performance gained by using the cache when running on 1 core and when running on 2 cores and add to your results file:
+
+
+To calculate the performance that was gained by using cache I need to compare the total runtime when cache is enabled and when it is disabled to each other when it is running on 1 core and then on 2 cores.
+First when it is running on 1 core with cache enabled the total runtime is 10972 and when cache is disabled the total runtime is 599287. The performance gain by using cache can be calculated by ((Runtime without cache - Runtime with cache) / Runtime without cache ) x 100. This is about a 98% performance gain.
+Then when it is running on 2 cores with cache enabled the total runtime is 546365 and when cache is disabled the total runtime is 3065472. The performance gain by using cache can be calculated by ((Runtime without cache - Runtime with cache) / Runtime without cache ) x 100.
+This is around an 82% performance gain.
+
+
+Briefly comment on and discuss any interesting observations you make based on the various execution times you have logged:
+From the various times logged I can see that cache improves the performance. When the code is run with the cache enabled I can see that the runtimes are significantly faster than when the code is run with cache disabled. I can see this faster runtime is both the sequential code and the parallel code. Another observation I have made is that parallel processing improves performance. The runtime when running the code using parallel processing on a multicore processor causes a faster runtime compared to the code that is only run on a single core. This is especially evident when  cache is enabled as we can see the significant increase in runtime when it is run on 2 cores instead of 1 core. I have also observed that the dual-precision approximation function is slower than the single-precision approximation function in both the sequential code and the parallel code. I can also see from the results outputted on the serial monitor that cache seems to have a greater impact on the performance for the dual-precision approximation function compared to the single-precision approximation function.
