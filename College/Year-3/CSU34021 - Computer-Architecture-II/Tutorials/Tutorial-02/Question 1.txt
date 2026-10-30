@@ -1,0 +1,141 @@
+; Unoptimised Code
+min3:
+		add r0, r26, r1 		; min = a (initalizing min with a)
+		sub r1, r27, r0 {C}		; b < min (comparing b with min)
+		jge min_compare_3	    ; if  b >= min , skip to min_compare_3
+		xor r0, r0, r0 			; nop (delay slot)
+		add r1, r0, r27 		; else min = b
+min_compare_3:
+		sub r1, r28, r0 {C}		; c < min (comparing c with min)
+		jge min3_end			; if c >= min , skip to min3_end
+		xor r0, r0, r0 			; nop (delay slot)
+		add r1, r0, r28 		; else min = c
+min3_end:
+		ret (r31)0				; return min (restore in r1)
+end min3
+
+min5:
+		add r26, r0, r10		; set a to 1st parameter
+		add r27, r0, r11		; set b to 2nd parameter
+		add r28, r0, r12		; set c to 3rd parameter
+		callr min3, r15			; Call min3(a,b,c) with return address in r15
+		xor r0, r0, r0			; nop (delay slot)
+		add r1, r0, r10			; set min3(a,b,c) result as first parameter for next min3 call
+		add r29, r0, r11		; set d to 4th parameter
+		add r30, r0, r12		; set e to 5th parameter
+		callr min3, r15			; Call min3(result,d,e) with return address in r15
+		xor r0, r0, r0 			; nop (delay slot)
+		ret (r31)0 				; return final min result (stored in r1)
+		xor r0, r0, r0 			; nop (delay slot)
+end min5
+		
+main:
+		add r0, #100, r10 		; set a = 100
+		add r0, #89, r11 		; set b == 89
+		add r0, #65, r12 		; set c == 65
+		add r0, #12, r13 		; set d == 12
+		add r0, #32, r14 		; set e == 32
+		
+		callr min5, r15			; Call min5(a,b,c,d,e) with return address in r15
+		xor r0, r0, r0			; nop (delay slot)
+		
+		sub r1, #100, r0, {C}   ; compare min result with 100
+		jne check_min_B			; if (min != 100) check next
+		xor r0, r0, r0			; nop (delay slot)
+		add r0, #49, r10		; output '1'
+		jmp print				; go to print
+		xor r0, r0, r0			; nop (delay slot)
+check_min_B:
+		sub r1, #89, r0, {C}    ; compare min result with 89
+		jne check_min_C			; if min != 89, check next
+		xor r0, r0, r0			; nop (delay slot)
+		add r0, #50, r10		; output '2'
+		jmp print				; go to print
+		xor r0, r0, r0			; nop (delay slot)
+check_min_C:
+		sub r1, #65, r0, {C}    ; compare min result with 65
+		jne check_min_D			; if min != 65, check next
+		xor r0, r0, r0			; nop (delay slot)
+		add r0, #51, r10		; output '3'
+		jmp print				; go to print
+		xor r0, r0, r0			; nop (delay slot)
+check_min_D:
+		sub r1, #12, r0, {C}    ; compare min result with 12
+		jne check_min_E			; if min != 12, min is 32
+		xor r0, r0, r0			; nop (delay slot)
+		add r0, #52, r10		; output'4'
+		jmp print				; go to print
+		xor r0, r0, r0			; nop (delay slot)
+check_min_E:
+		add r0, #53, r10		; output'5' (min is 32)
+print:
+		callr printChar, r15 	; prints character corresponding to min value
+		xor r0, r0, r0			; nop (delay slot)
+		ret (r31)0              ; return from main
+end main
+
+
+
+; Optimised Code
+min3:
+		sub r26, r27, r0 {C}    ; compare a with b
+		jlt min_compare_3		; if a < b, jump to min_compare_3
+		add r0, r26, r1 		; else min = a (in delay slot)
+		add r0, r27, r1			; min = b
+min_compare_3:
+		sub r1, r28, r0 {C}		; compare min with c
+		jlt min3_end			; if min < c, jump to min3_end
+		xor r0, r0, r0 			; nop (delay slot) (necessary)
+		add r0, r1, r26			; else min = c
+min3_end:
+		ret (r31)0				; return min (stored in r1)
+end min3
+		
+//Set last parameter in delay slots to optimise
+min5:	add r26, r0, r10		; set a to first parameter
+		add r27, r0, r11		; set b to second parameter
+		callr min3, r15			; Call min3(a,b) with return address in r15
+		add r28, r0, r12		; Set c to third parameter (in delay slot)
+		add r1, r0, r10			; set min3(a,b,c) result as first parameter for next min3 call
+		add r29, r0, r11		; set d to second parameter
+		callr min3, r15			; Call min3(result,d,e) with return address in r15
+		add r30, r0, r12		; set e to 3rd parameter (in delay slot)
+		ret (r31)0				; return final min result (stored in r1)
+end min5
+
+main:
+		add r0, #100, r10 		; set a = 100
+		add r0, #89, r11 		; set b = 89
+		add r0, #65, r12 		; set c = 65
+		add r0, #12, r13 		; set d = 12
+		
+		callr min5, r15			; Call min5(a,b,c,d,e) with return address in r15
+		add r0, #32, r14 		; set e = 32 (in delay slot)
+
+		sub r1, #100, r0, {C}   ; compare min result with 100
+		jne check_min_B			; if min != 100, check next
+		xor r0, r0, r0			; nop (delay slot)
+		jmp print				; go to print
+		add r0, #49, r10		; out = '1' (delay slot)
+check_min_B:
+		sub r1, #89, r0, {C}    ; compare min result with 89
+		jne check_min_C			; if min != 89, check next
+		xor r0, r0, r0			; nop (delay slot)
+		jmp print				; go out print
+		add r0, #50, r10		; out = '2' (delay slot)
+check_min_C:
+		sub r1, #65, r0, {C}
+		jne check_min_D			; if min != 65, check next
+		xor r0, r0, r0			; nop (delay slot)
+		jmp print				; go to print
+		add r0, #51, r10		; out = '3' (delay slot)
+check_min_D:
+		sub r1, #12, r0, {C}    ; compare min result with 12
+		jne print				; if min != 12, min is 32
+		add r0, #53, r10		; out = '5' (delay slot)
+		add r0, #52, r10		; out = '4' (delay slot)
+print:
+		callr printChar, r15	; prints character corresponding to min value
+		xor r0, r0, r0			; nop (delay slot)
+		ret (r31)0              ; return from main
+end main
