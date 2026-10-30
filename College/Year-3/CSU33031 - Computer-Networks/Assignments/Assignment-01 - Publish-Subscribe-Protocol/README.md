@@ -73,9 +73,9 @@ These are limitations of the retained historical implementation, **not claims th
 
 ## Provenance and Scope
 
-The Python code, Dockerfile, text fixture and report have been retained from the original coursework archives. The source files have not been silently modified to make the assignment appear more complete or reliable than the recovered implementation.
+The Python code, Dockerfile, text fixture and report have been retained from the original coursework archives.
 
-Third-party media samples, extracted video frames, duplicate files, lecture-provided templates and unrelated packet captures are excluded from the public package. The original supplied ZIPs remain the source of record for those omitted local assets.
+Third-party media samples, extracted video frames, duplicate files, lecture-provided templates and unrelated packet captures are excluded from the public package. 
 
 ---
 
