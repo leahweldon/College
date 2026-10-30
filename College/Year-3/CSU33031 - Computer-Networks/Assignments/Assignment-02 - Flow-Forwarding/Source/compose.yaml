@@ -1,0 +1,187 @@
+version: '3.7'
+
+services:
+  # Routers
+  router1:
+    profiles: ["routers"]
+    image: "csnetpythonimg"
+    build: .
+    volumes:
+      - .:/compnets
+    command: /bin/bash -c "tcpdump -i eth1 -c 20 -w /compnets/router1.pcap & python3 /compnets/Router.py router1"
+    stdin_open: true
+    tty: true
+    environment:
+      HOSTNAME: router1
+    networks:
+      - stub1
+      - trans1
+
+  router2:
+    profiles: ["routers"]
+    image: "csnetpythonimg"
+    build: .
+    volumes:
+      - .:/compnets
+    command: /bin/bash -c "tcpdump -i eth1 -c 20 -w /compnets/router2.pcap & python3 /compnets/Router.py router2"
+    stdin_open: true
+    tty: true
+    environment:
+      HOSTNAME: router2
+    networks:
+      - trans1
+      - trans2
+      - trans3
+
+  router3:
+    profiles: ["routers"]
+    image: "csnetpythonimg"
+    build: .
+    volumes:
+      - .:/compnets
+    command: python3 /compnets/Router.py router3
+    stdin_open: true
+    tty: true
+    environment:
+      HOSTNAME: router3
+    networks:
+      - stub2
+      - trans2
+
+  router4:
+    profiles: ["routers"]
+    image: "csnetpythonimg"
+    build: .
+    volumes:
+      - .:/compnets
+    command: /bin/bash -c "tcpdump -i eth1 -c 20 -w /compnets/router4.pcap & python3 /compnets/Router.py router4"
+    stdin_open: true
+    tty: true
+    environment:
+      HOSTNAME: router4
+    networks:
+      - stub3
+      - trans3
+
+  router5:
+    profiles: ["routers"]
+    image: "csnetpythonimg"
+    build: .
+    volumes:
+      - .:/compnets
+    command: /bin/bash -c "python3 /compnets/Router.py router5"
+    stdin_open: true
+    tty: true
+    environment:
+      HOSTNAME: router5
+    networks:
+      - stub4
+      - trans1
+
+  # Endpoints
+  endpoint1:
+    profiles: ["endpoints"]
+    image: "csnetpythonimg"
+    build: .
+    volumes:
+      - .:/compnets
+    command: /bin/bash -c "tcpdump -i eth0 -c 15 -w /compnets/endpoint1.pcap & python3 /compnets/Endpoint.py router1 192.168.20.3"
+    stdin_open: true
+    tty: true
+    depends_on:
+      - router1
+    environment:
+      HOSTNAME: endpoint1
+    networks:
+      - stub1
+
+  endpoint2:
+    profiles: ["endpoints"]
+    image: "csnetpythonimg"
+    build: .
+    volumes:
+      - .:/compnets
+    command: /bin/bash -c "python3 /compnets/EndpointListen.py router3"
+    stdin_open: true
+    tty: true
+    depends_on:
+      - router3
+    environment:
+      HOSTNAME: endpoint2
+    networks:
+      - stub2
+
+  endpoint3:
+    profiles: ["endpoints"]
+    image: "csnetpythonimg"
+    build: .
+    volumes:
+      - .:/compnets
+    command: /bin/bash -c "tcpdump -i eth0 -c 15 -w /compnets/endpoint3.pcap & python3 /compnets/EndpointListen.py router4"
+    stdin_open: true
+    tty: true
+    depends_on:
+      - router4
+    environment:
+      HOSTNAME: endpoint3
+    networks:
+      - stub3
+
+  endpoint4:
+    profiles: ["endpoints"]
+    image: "csnetpythonimg"
+    build: .
+    volumes:
+      - .:/compnets
+    command: /bin/bash -c "python3 /compnets/EndpointListen.py router5"
+    stdin_open: true
+    tty: true
+    depends_on:
+      - router5
+    environment:
+      HOSTNAME: endpoint4
+    networks:
+      - stub4
+
+networks:
+  stub1:
+    ipam:
+      driver: default
+      config:
+        - subnet: 192.168.0.0/24
+
+  stub2:
+    ipam:
+      driver: default
+      config:
+        - subnet: 192.168.10.0/24
+
+  stub3:
+    ipam:
+      driver: default
+      config:
+        - subnet: 192.168.20.0/24
+
+  stub4:
+    ipam:
+      driver: default
+      config:
+        - subnet: 192.168.30.0/24
+
+  trans1:
+    ipam:
+      driver: default
+      config:
+        - subnet: 172.21.0.0/24
+
+  trans2:
+    ipam:
+      driver: default
+      config:
+        - subnet: 172.22.0.0/24
+
+  trans3:
+    ipam:
+      driver: default
+      config:
+        - subnet: 172.23.0.0/24
