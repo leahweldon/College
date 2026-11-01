@@ -1,0 +1,53 @@
+/* EnterNameScreen.css */
+
+.enter-name {
+    background-color: #33691E; 
+    color: white;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .enter-name h1 {
+    margin-bottom: 70px;
+    font-size: 5.5rem;
+  }
+  
+  .enter-name p {
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+  }
+  
+  .name-input {
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    border: none;
+    font-size: 1rem;
+  }
+  
+  .enter-btn {
+    background-color: #8BC34A; 
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 10px 30px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  
+  .enter-btn:hover {
+    background-color: #558B2f;
+  }
+  
+  footer {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    text-align: center;
+    padding: 10px;
+    font-size: 0.8rem;
+  }
+  

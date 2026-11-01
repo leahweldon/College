@@ -1,0 +1,101 @@
+.enter-name {
+  background: linear-gradient(135deg, #FF7EB3, #FF758C);
+  color: white;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  position: relative; /* for absolute positioning of notes */
+  overflow: hidden; /* to hide overflow of animated elements */
+}
+
+@keyframes float {
+  0% { transform: translateY(100vh) rotate(0deg); opacity: 0; }
+  50% { opacity: 1; }
+  100% { transform: translateY(0) rotate(360deg); opacity: 0; }
+}
+
+.note {
+  position: absolute;
+  font-size: 2em;
+  animation: float 10s ease-in-out infinite;
+  color: #6DD5FA;
+}
+
+.note:nth-child(1) { left: 10%; animation-duration: 8s; animation-delay: 0s; }
+.note:nth-child(2) { left: 30%; animation-duration: 10s; animation-delay: 2s; }
+.note:nth-child(3) { left: 50%; animation-duration: 12s; animation-delay: 4s; }
+.note:nth-child(4) { left: 70%; animation-duration: 14s; animation-delay: 6s; }
+
+.enter-name h1 {
+  margin-bottom: 20px;
+  font-size: 2.5rem;
+  animation: slideInFromLeft 1s ease-out;
+}
+
+@keyframes slideInFromLeft {
+  0% { transform: translateX(-100%); }
+  100% { transform: translateX(0); }
+}
+
+.enter-name p {
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+}
+
+.name-form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.input-group {
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.input-icon {
+  color: #6DD5FA;
+  margin-right: 10px;
+}
+
+.name-input {
+  padding: 10px;
+  border-radius: 5px;
+  border: 2px solid #6DD5FA;
+  font-size: 1rem;
+  color: #333;
+  background-color: transparent;
+  transition: box-shadow 0.3s ease;
+}
+
+.name-input:focus {
+  box-shadow: 0 0 10px #6DD5FA;
+}
+
+.enter-btn {
+  background-color: #6DD5FA;
+  color: white;
+  border: none;
+  border-radius: 20px;
+  padding: 15px 30px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.enter-btn:hover {
+  background-color: #4DA8DA;
+  transform: scale(1.05);
+}
+
+footer {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  text-align: center;
+  padding: 10px;
+  font-size: 0.8rem;
+  background-color: rgba(255, 255, 255, 0.5);
+}
