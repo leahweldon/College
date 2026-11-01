@@ -1,0 +1,38 @@
+THEORY Ex5Q2
+IMPORT-THEORY Equality
+IMPORT-THEORY Boolean
+IMPORT-THEORY Arithmetic
+IMPORT-THEORY List
+IMPORT-HASKELL List
+IMPORT-HASKELL Ex5
+
+THEOREM ex5q2
+   frec 288 == 55296
+
+STRATEGY ReduceAll
+
+  frec 288 == 55296
+  = DEF frec
+  (if 288 <= 8 then 4 else 288 * frec (288 `div` 6)) == 55296
+  = SIMP
+  (if False then 4 else 288 * frec (48)) == 55296
+  = IF 2
+  (288 * frec (48)) == 55296
+  = DEF frec
+  (288 * (if 48 <= 8 then 4 else 48 * frec (48 `div` 6))) == 55296
+  = SIMP
+  (288 * (if False then 4 else 48 * frec (8))) == 55296
+  = IF 2
+  (288 * (48 * frec (8))) == 55296
+  = DEF frec
+  (288 * (48 * (if 8 <= 8 then 4 else 8 * frec (8 `div` 6)))) == 55296
+  = SIMP
+  (288 * (48 * (if True then 4 else 8 * frec (1)))) == 55296
+  = IF 1
+  (288 * (48 * 4)) == 55296
+  = SIMP
+  True
+  
+END ReduceAll
+
+QED ex5q2
