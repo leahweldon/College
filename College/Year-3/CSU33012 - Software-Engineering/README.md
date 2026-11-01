@@ -153,6 +153,8 @@ The project explored a browser-based music-guessing game, with a React frontend 
 
 The retained material includes two frontend snapshots representing different stages of development, alongside a Java backend scaffold and a recovered interface screenshot.
 
+**Modern playable remake (2026):** [Melody Masters standalone repository](https://github.com/leahweldon/Melody-Masters) · [Play online](https://leahweldon.github.io/Melody-Masters/). This is a separate, newly developed implementation inspired by the original group concept; it is not part of the historical Group 30 submission.
+
 #### Project Concept
 
 The concept involved a music-based game in which players would enter their names, interact with audio clips, submit guesses and view scores.
