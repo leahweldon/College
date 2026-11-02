@@ -1,5 +1,5 @@
-Symbolic Programming - Lab 1
-%Exercise 1
+% Symbolic Programming - Lab 1
+% Exercise 1
 % Recursive addition for positive numbers
 add2(s(X), Y, s(Z)) :- add2(X, Y, Z), !.
 add2(X+Y, W, Z) :- add2(X, W, V), add2(V, Y, Z), !.
