@@ -42,7 +42,7 @@ The original code imports `tkinter`, `numpy`, `pandas` and `matplotlib` and requ
 python -m py_compile hw2.py
 ```
 
-The script **parses successfully**, but full execution has not been validated in a matching historical environment. In particular, it uses the now-removed `DataFrame.append()` method, so recent pandas releases may require changes; Tkinter also needs a functioning desktop display. Those changes are **not** applied to the historical source.
+The script **parses successfully**, but full execution has not been validated with current dependency versions. Running it requires a functioning Tkinter graphical environment.
 
 ## Authorship and credit
 
