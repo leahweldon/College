@@ -166,7 +166,7 @@ The submission includes SQL schema definitions, sample data and written analysis
 **Academic Year:** 2023–2024  
 **Year:** 3
 
-The repository preserves my original coursework submissions, SQL implementations, database design exercises and selected study notes.
+The repository preserves my original coursework submissions, SQL implementations and database design exercises.
 
 The coursework reflects the assignments completed during the module, with accompanying documentation provided to explain their technical context and organisation.
 
