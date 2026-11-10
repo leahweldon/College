@@ -1,12 +1,12 @@
 
 # Coursework Provenance
 
-**CSU34041 –-Information Management II**  
+**CSU34041 - Information Management II**  
 **Trinity College Dublin · Year 3 Computer Science · 2023–2024**
 
 ## Overview
 
-This directory preserves my original coursework and selected study materials from CSU34041 - Information Management II at Trinity College Dublin.
+This directory preserves my original coursework completed for CSU34041 - Information Management II at Trinity College Dublin.
 
 The work covers relational database design, SQL, functional dependencies, normalisation, referential integrity and database constraints.
 
