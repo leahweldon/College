@@ -1,0 +1,22 @@
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Model artefacts and local datasets
+*.pt
+*.pth
+*.ckpt
+checkpoints/
+wandb/
+runs/
+inputMelodiesAugmented.txt
+input_shakespeare.txt
+input_childSpeech_trainingSet.txt
+input_childSpeech_testSet.txt
+
+# Operating system files
+.DS_Store
