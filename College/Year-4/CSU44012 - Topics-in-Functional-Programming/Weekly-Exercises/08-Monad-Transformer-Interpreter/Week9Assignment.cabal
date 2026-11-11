@@ -1,0 +1,50 @@
+cabal-version: 2.2
+
+-- This file has been generated from package.yaml by hpack version 0.37.0.
+--
+-- see: https://github.com/sol/hpack
+
+name:           Week9Assignment
+version:        0.1.0.0
+synopsis:       Expression and statement interpreter with monad transformers
+category:       Education
+author:         Leah Weldon
+license:        BSD-3-Clause
+license-file:   LICENSE
+build-type:     Simple
+extra-source-files:
+    README.md
+
+library
+  exposed-modules:
+      InterpreterBase
+  other-modules:
+      Paths_Week9Assignment
+  autogen-modules:
+      Paths_Week9Assignment
+  hs-source-dirs:
+      src
+  ghc-options: -Wall -Wcompat -Widentities -Wincomplete-record-updates -Wincomplete-uni-patterns -Wmissing-export-lists -Wmissing-home-modules -Wpartial-fields -Wredundant-constraints
+  build-depends:
+      base >=4.7 && <5
+    , containers
+    , mtl
+    , transformers
+  default-language: Haskell2010
+
+executable Week9Assignment-exe
+  main-is: Main.hs
+  other-modules:
+      Paths_Week9Assignment
+  autogen-modules:
+      Paths_Week9Assignment
+  hs-source-dirs:
+      app
+  ghc-options: -Wall -Wcompat -Widentities -Wincomplete-record-updates -Wincomplete-uni-patterns -Wmissing-export-lists -Wmissing-home-modules -Wpartial-fields -Wredundant-constraints -threaded -rtsopts -with-rtsopts=-N
+  build-depends:
+      Week9Assignment
+    , base >=4.7 && <5
+    , containers
+    , mtl
+    , transformers
+  default-language: Haskell2010

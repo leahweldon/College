@@ -1,0 +1,30 @@
+cabal-version: 2.2
+
+-- This file has been generated from package.yaml by hpack version 0.37.0.
+--
+-- see: https://github.com/sol/hpack
+
+name:           Week11Assignment
+version:        0.1.0.0
+synopsis:       Browser-based calculator using Threepenny GUI
+category:       Education
+author:         Leah Weldon
+license:        BSD-3-Clause
+license-file:   LICENSE
+build-type:     Simple
+extra-source-files:
+    README.md
+
+executable Week11Assignment-exe
+  main-is: Main.hs
+  other-modules:
+      Paths_Week11Assignment
+  autogen-modules:
+      Paths_Week11Assignment
+  hs-source-dirs:
+      app
+  ghc-options: -Wall -Wcompat -Widentities -Wincomplete-record-updates -Wincomplete-uni-patterns -Wmissing-export-lists -Wmissing-home-modules -Wpartial-fields -Wredundant-constraints -threaded -rtsopts -with-rtsopts=-N
+  build-depends:
+      base >=4.7 && <5
+    , threepenny-gui
+  default-language: Haskell2010

@@ -1,0 +1,41 @@
+name:                Week9Assignment
+version:             0.1.0.0
+synopsis:            Expression and statement interpreter with monad transformers
+category:            Education
+license:             BSD-3-Clause
+author:              "Leah Weldon"
+
+extra-source-files:
+- README.md
+
+
+dependencies:
+- base >= 4.7 && < 5
+- mtl
+- transformers
+- containers
+
+ghc-options:
+- -Wall
+- -Wcompat
+- -Widentities
+- -Wincomplete-record-updates
+- -Wincomplete-uni-patterns
+- -Wmissing-export-lists
+- -Wmissing-home-modules
+- -Wpartial-fields
+- -Wredundant-constraints
+
+library:
+  source-dirs: src
+
+executables:
+  Week9Assignment-exe:
+    main:                Main.hs
+    source-dirs:         app
+    ghc-options:
+    - -threaded
+    - -rtsopts
+    - -with-rtsopts=-N
+    dependencies:
+    - Week9Assignment
