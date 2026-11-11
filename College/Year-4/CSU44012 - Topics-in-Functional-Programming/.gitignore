@@ -1,0 +1,10 @@
+
+# Haskell and Stack build artefacts
+.stack-work/
+dist-newstyle/
+*.hi
+*.o
+*~
+
+# macOS system files
+.DS_Store
