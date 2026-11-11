@@ -6,17 +6,13 @@ __pycache__/
 .pytest_cache/
 .ipynb_checkpoints/
 
-# Model artefacts and local datasets
+# Model checkpoints and generated run files
 *.pt
 *.pth
 *.ckpt
 checkpoints/
 wandb/
 runs/
-inputMelodiesAugmented.txt
-input_shakespeare.txt
-input_childSpeech_trainingSet.txt
-input_childSpeech_testSet.txt
 
 # Operating system files
 .DS_Store
