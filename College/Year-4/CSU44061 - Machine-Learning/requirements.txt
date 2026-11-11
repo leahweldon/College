@@ -1,0 +1,6 @@
+# Packages used across the coursework scripts
+numpy
+pandas
+matplotlib
+scikit-learn
+torch
