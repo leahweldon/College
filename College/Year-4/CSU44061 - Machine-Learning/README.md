@@ -17,7 +17,7 @@ The repository contains **four assessed weekly assignments and a final music-gen
 | **Week 09 — Transformers** | Character-level GPT, model capacity, attention biases, residual connections and cross-domain evaluation | [Explore Week 09](Assignments/Week-09-Transformers/README.md) |
 | **Final Project — Melody Generation** | Decoder-only Transformer models, symbolic music, generation and MIDI conversion | **[Explore final project](Final-Project-Melody-Generation/README.md)** |
 
-## Featured project —-Transformer-based melody generation
+## Featured project — Transformer-based melody generation
 
 The [final project](Final-Project-Melody-Generation/README.md) adapts a decoder-only GPT teaching model to predict and generate **monophonic melodies represented as character sequences**. Its vocabulary contains twelve pitch-class symbols, a rest token and a melody separator. The project compares a baseline configuration with a wider, deeper model and preserves the written analysis alongside generated music.
 
@@ -154,7 +154,7 @@ Every assessment has its own source files, report and README. The individual fol
 **Academic year:** 2024–2025  
 **Stage:** Year 4
 
-This archive preserves coursework and experimental evidence from the module alongside later.
+This archive preserves original coursework and experimental evidence alongside retrospective documentation, with source attribution and verification limitations detailed in PROVENANCE.md.
 
 The Transformer implementations derive from a course-adapted version of **Andrej Karpathy's educational GPT code**, and the symbolic-music conversion conventions follow teaching materials provided by **Giovanni Di Liberto**.
 
