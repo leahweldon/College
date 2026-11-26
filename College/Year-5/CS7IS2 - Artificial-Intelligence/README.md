@@ -1,6 +1,8 @@
-# CS7IS2 - Artificial Intelligence
+<sub>[← Year 5](../README.md) · [All years](../../../README.md)</sub>
 
-**Trinity College Dublin · Integrated Master's in Computer Science · Year 5 · 2025–2026**
+# CS7IS2 · Artificial Intelligence
+
+**Trinity College Dublin · Year 5 · 2025–26**  
 
 **Python · Graph Search · A\* · Markov Decision Processes · Minimax & Alpha-Beta · Q-Learning · Deep Q-Networks · PyTorch**
 
@@ -77,9 +79,9 @@ CS7IS2 - Artificial-Intelligence/
 
 ---
 
-## Academic Context
+## Academic context
 
-**Module:** CS7IS2 - Artificial Intelligence  
+**Module:** CS7IS2 · Artificial Intelligence  
 **Institution:** Trinity College Dublin  
 **Programme:** Integrated Master's in Computer Science  
 **Academic Year:** 2025–2026  
@@ -87,4 +89,8 @@ CS7IS2 - Artificial-Intelligence/
 
 Assignments 1 and 3 are individual work. Assignment 2 is a six-person group project, with all contributors credited. Lecture material, assignment briefs and marking guidance are not included.
 
-For further details, see [Provenance and Attribution](PROVENANCE.md).
+For further details, see [Provenance and attribution](PROVENANCE.md).
+
+---
+
+<sub>[← Back to Year 5](../README.md) · [All years](../../../README.md)</sub>
