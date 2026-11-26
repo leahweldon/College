@@ -1,11 +1,13 @@
-# CSU44061 - Machine Learning
+<sub>[← Year 4](../README.md) · [All years](../../../README.md)</sub>
 
-**Trinity College Dublin · Computer Science · Year 4 · 2024–2025**  
+# CSU44061 · Machine Learning
+
+**Trinity College Dublin · Year 4 · 2024–25**  
 **Python · scikit-learn · PyTorch · Matplotlib · symbolic music · MIDI**
 
-A curated archive of coursework exploring **classification, regularised regression, model selection, evaluation and neural sequence modelling**. The work progresses from interpreting decision boundaries and controlling model complexity to experimenting with character-level Transformers and generating symbolic melodies.
+Coursework exploring **classification, regularised regression, model selection, evaluation and neural sequence modelling**. The work progresses from interpreting decision boundaries and controlling model complexity to experimenting with character-level Transformers and generating symbolic melodies.
 
-The repository contains **four assessed weekly assignments and a final music-generation project**, with Python implementations, original reports, assignment-specific datasets and technical documentation.
+The module includes **four assessed weekly assignments and a final music-generation project**, with Python implementations, original reports, assignment-specific datasets and technical documentation.
 
 ## Coursework index
 
@@ -17,16 +19,16 @@ The repository contains **four assessed weekly assignments and a final music-gen
 | **Week 09 — Transformers** | Character-level GPT, model capacity, attention biases, residual connections and cross-domain evaluation | [Explore Week 09](Assignments/Week-09-Transformers/README.md) |
 | **Final Project — Melody Generation** | Decoder-only Transformer models, symbolic music, generation and MIDI conversion | **[Explore final project](Final-Project-Melody-Generation/README.md)** |
 
-## Featured project — Transformer-based melody generation
+## Featured project: Transformer-based melody generation
 
-The [final project](Final-Project-Melody-Generation/README.md) adapts a decoder-only GPT teaching model to predict and generate **monophonic melodies represented as character sequences**. Its vocabulary contains twelve pitch-class symbols, a rest token and a melody separator. The project compares a baseline configuration with a wider, deeper model and preserves the written analysis alongside generated music.
+The [final project](Final-Project-Melody-Generation/README.md) adapts a decoder-only GPT teaching model to predict and generate **monophonic melodies represented as character sequences**. Its vocabulary contains twelve pitch-class symbols, a rest token and a melody separator. The project compares a baseline configuration with a wider, deeper model and includes the written analysis alongside generated music.
 
 | Model | Transformer blocks | Attention heads | Embedding dimension | Trainable parameters | Reported validation cross-entropy |
 |---|---:|---:|---:|---:|---:|
 | Baseline | 6 | 6 | 384 | 10,749,710 | 1.5578 |
 | Extended | 8 | 8 | 512 | 25,353,230 | **1.0093** |
 
-A preserved generated sequence can be inspected in its [original form](Final-Project-Melody-Generation/outputs/myMelody-original.txt) or as [decoded symbolic notation](Final-Project-Melody-Generation/outputs/myMelody-decoded.txt). The corresponding [decoded MIDI rendering](Final-Project-Melody-Generation/outputs/myMelody-decoded.mid) represents **439 notes and 60 rests**.
+A generated sequence can be inspected in its [original form](Final-Project-Melody-Generation/outputs/myMelody-original.txt) or as [decoded symbolic notation](Final-Project-Melody-Generation/outputs/myMelody-decoded.txt). The corresponding [decoded MIDI rendering](Final-Project-Melody-Generation/outputs/myMelody-decoded.mid) represents **439 notes and 60 rests**.
 
 **Project resources:** [Implementation and methods](Final-Project-Melody-Generation/README.md) · [Academic report](Final-Project-Melody-Generation/Final-Project-Report.pdf) · [MIDI converter](Final-Project-Melody-Generation/text2midi.py) · [Teaching-code attribution](Final-Project-Melody-Generation/THIRD-PARTY-NOTICES.md)
 
@@ -46,7 +48,7 @@ These are **in-sample accuracies on the same 999 observations used for fitting**
 
 ![Logistic regression predictions and decision boundary](assets/week02-logistic-boundary.png)
 
-*Original coursework visualisation; see the [Week 02 report](Assignments/Week-02-Classification/Week-02-Report.pdf) for the complete figures and discussion.*
+*Figure from the original coursework; see the [Week 02 report](Assignments/Week-02-Classification/Week-02-Report.pdf) for the complete figures and discussion.*
 
 ### 02 · Polynomial regression and regularisation
 
@@ -71,13 +73,13 @@ Dataset 1 is difficult for the tested classifiers: on the script's evaluation pa
 |:---:|:---:|
 | ![ROC curves for Dataset 1](assets/week04-roc-dataset1.png) | ![ROC curves for Dataset 2](assets/week04-roc-dataset2.png) |
 
-*Figures retained from the submitted coursework. Reproduced numerical results and their conditions are documented separately in [Week 04](Assignments/Week-04-Classification-Evaluation/README.md).*
+*Figures from the submitted coursework. See [Week 04](Assignments/Week-04-Classification-Evaluation/README.md) for the full results.*
 
 ### 04 · Character-level neural language modelling
 
 [Week 09](Assignments/Week-09-Transformers/README.md) studies a **decoder-only, character-level Transformer** using child-speech text. The questions investigate model-size reduction, embedding widths, attention heads, Transformer depth, projection bias and residual connections.
 
-One retained configuration has **620,584 trainable parameters**—below the one-million-parameter target—while other configurations explore different width/depth trade-offs. The archive includes seven experiment scripts and the input corpora used in the teaching assignment.
+One configuration has **620,584 trainable parameters**—below the one-million-parameter target—while other configurations explore different width/depth trade-offs. The folder includes seven experiment scripts and the input corpora used in the teaching assignment.
 
 ## Technical themes
 
@@ -104,7 +106,7 @@ cd Assignments/Week-02-Classification
 python week2_assignment.py
 ```
 
-The Week 03 and Week 04 programs likewise run from their own assignment folders. They generate several Matplotlib figures, which may require closing one window to continue. Week 09 trains PyTorch models and can be computationally expensive with the historical iteration settings; see its [execution notes](Assignments/Week-09-Transformers/README.md#running-the-retained-training-scripts).
+The Week 03 and Week 04 programs likewise run from their own assignment folders. They open several Matplotlib figures in turn; close each window to continue. Week 09 trains PyTorch models and is slow at the original iteration counts; see its [execution notes](Assignments/Week-09-Transformers/README.md#running-the-retained-training-scripts).
 
 The final project has an additional `mido` dependency for MIDI conversion. From the module root:
 
@@ -114,7 +116,7 @@ cd Final-Project-Melody-Generation
 python text2midi.py
 ```
 
-The final-project training scripts can also be run from that directory, but the full 5,000-iteration runs have not been reproduced as part of this archive. Dependency versions are not pinned, and numerical or plotting behaviour can vary across environments.
+The final-project training scripts also run from that directory. Each full run trains for 5,000 iterations.
 
 ## Repository structure
 
@@ -124,7 +126,7 @@ CSU44061 - Machine-Learning/
 ├── PROVENANCE.md
 ├── requirements.txt
 ├── .gitignore
-├── assets/                              # Retained coursework figures
+├── assets/                              # Coursework figures
 │   ├── week02-logistic-boundary.png
 │   ├── week03-regression-data.png
 │   ├── week04-roc-dataset1.png
@@ -154,10 +156,10 @@ Every assessment has its own source files, report and README. The individual fol
 **Academic year:** 2024–2025  
 **Stage:** Year 4
 
-This archive preserves original coursework and experimental evidence alongside retrospective documentation, with source attribution and verification limitations detailed in PROVENANCE.md.
-
 The Transformer implementations derive from a course-adapted version of **Andrej Karpathy's educational GPT code**, and the symbolic-music conversion conventions follow teaching materials provided by **Giovanni Di Liberto**.
 
-Read the [module provenance and verification notes](PROVENANCE.md) and the [final-project third-party notices](Final-Project-Melody-Generation/THIRD-PARTY-NOTICES.md) for more detail.
+Read the [module provenance notes](PROVENANCE.md) and the [final-project third-party notices](Final-Project-Melody-Generation/THIRD-PARTY-NOTICES.md) for more detail.
 
-The repository documents historical academic investigations, not production-ready models or independently validated research benchmarks.
+---
+
+<sub>[← Back to Year 4](../README.md) · [All years](../../../README.md)</sub>
