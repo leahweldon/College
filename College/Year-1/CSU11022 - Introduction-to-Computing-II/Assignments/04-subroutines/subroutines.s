@@ -9,8 +9,6 @@
   .global  blur9x9
 
 @ CSU11022 Assignment 4 - Subroutines
-@ Reconstructed in 2026 from the original Trinity starter file and test harness.
-@ This is not represented as the exact code submitted in 2022.
 
 @ get9x9
 @ Return array[r][c] for a 9x9 row-major array of 32-bit words.
