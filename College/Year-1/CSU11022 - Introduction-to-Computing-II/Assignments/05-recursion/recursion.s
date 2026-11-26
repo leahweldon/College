@@ -8,9 +8,6 @@
   .global swap
 
 @ CSU11022 Assignment 5 - Recursion / Quicksort
-@ Restored in 2026 from Leah's 2022 implementation and the original
-@ assignment pseudocode. The original file contained an unfinished second
-@ recursive call and a malformed partition loop.
 
 @ quicksort(array, lo, hi)
 @ R0: array base
