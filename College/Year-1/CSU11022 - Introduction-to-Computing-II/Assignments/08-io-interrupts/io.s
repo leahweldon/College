@@ -10,9 +10,6 @@
   .equ    BLINK_PERIOD, 1000
 
 @ CSU11022 Assignment 8 - I/O and interrupts
-@ Completed/reconstructed in 2026 from Leah's surviving 2022 partial solution,
-@ the original Trinity starter, and the course I/O/interrupt examples.
-@ This is not represented as the exact code submitted in 2022.
 @
 @ Final combined behaviour:
 @   - Configure all four on-board LEDs as GPIO outputs.
