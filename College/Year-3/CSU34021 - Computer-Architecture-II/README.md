@@ -1,7 +1,9 @@
+<sub>[← Year 3](../README.md) · [All years](../../../README.md)</sub>
 
-# CSU34021 – Computer Architecture II
+# CSU34021 · Computer Architecture II
 
-Coursework completed for **CSU34021 – Computer Architecture II** during Year 3 of Computer Science at **Trinity College Dublin**.
+**Trinity College Dublin · Year 3 · 2023–24**  
+**x86 assembly · C · RISC · pipelining · virtual memory**
 
 ## Overview
 
@@ -11,9 +13,9 @@ The coursework explored assembly programming across different processor architec
 
 Practical exercises combined assembly and C programming with architectural analysis, requiring an understanding of how instructions are executed, how procedure calls interact with processor resources, and how architectural design decisions affect execution and performance.
 
-The repository preserves three original coursework tutorials, including assembly implementations, C source code, register-bank and stack diagrams, recorded execution results, and written solutions to processor pipelining and memory-management problems.
+This folder contains three coursework tutorials, including assembly implementations, C source code, register-bank and stack diagrams, recorded execution results, and written solutions to processor pipelining and memory-management problems.
 
-## Topics Covered
+## Topics covered
 
 - Computer organisation and processor architecture
 - Instruction set architectures (ISAs) and instruction execution
@@ -42,9 +44,9 @@ The repository preserves three original coursework tutorials, including assembly
 - **Documentation:** PDF reports, Word documents, stack diagrams and execution screenshots
 - **Techniques:** Assembly programming, recursive procedure implementation, instruction optimisation, register-window analysis, pipeline scheduling and virtual-memory calculations
 
-## Repository Contents
+## Repository contents
 
-### Tutorial 1 - Assembly Programming and Stack Management
+### Tutorial 1 · Assembly programming and stack management
 
 Tutorial 1 focuses on low-level programming using assembly language, exploring procedure calls, recursion, stack-frame organisation and integer representation.
 
@@ -55,7 +57,7 @@ The coursework contains two assembly programming exercises.
 | **Task 1 – Recursive Assembly Procedure** | [`Assignment1.1.asm`](Tutorials/Tutorial-01/Assignment1.1.asm) | Recursive summation using assembly procedures, stack frames, parameter passing and register preservation |
 | **Task 2 – Integer-to-String Conversion** | [`Assignment1.2.asm`](Tutorials/Tutorial-01/Assignment1.2.asm) | Converting a 64-bit integer into decimal characters through division, remainder extraction and low-level output operations |
 
-#### Task 1 - Recursive Assembly Procedure
+#### Task 1 · Recursive assembly procedure
 
 The first exercise implements an assembly routine, `my_sum3`, which recursively processes three integer parameters.
 
@@ -71,7 +73,7 @@ The implementation demonstrates:
 
 The accompanying evidence documents contain original execution screenshots and stack diagrams illustrating the behaviour of the assembly program.
 
-#### Task 2 - Integer-to-String Conversion
+#### Task 2 · Integer-to-string conversion
 
 The second exercise explores the conversion of an integer into a sequence of printable decimal characters using x86-64-oriented assembly instructions.
 
@@ -90,7 +92,7 @@ The exercise illustrates how operations commonly provided by high-level language
 - [`Task 1 – Screenshots and Stack Diagram`](Tutorials/Tutorial-01/Evidence/Task-1-Screenshots-and-Stack-Diagram.docx)
 - [`Task 2 – Screenshots and Stack Diagram`](Tutorials/Tutorial-01/Evidence/Task-2-Screenshots-and-Stack-Diagram.docx)
 
-### Tutorial 2 - RISC Optimisation and Register Windows
+### Tutorial 2 · RISC optimisation and register windows
 
 Tutorial 2 investigates instruction scheduling, RISC-style assembly optimisation and the management of processor registers during recursive computation.
 
@@ -101,7 +103,7 @@ The coursework consists of two programming questions supported by a register-ban
 | **Question 1 – RISC Assembly Optimisation** | [`Question 1.txt`](Tutorials/Tutorial-02/Question%201.txt) | Comparing unoptimised and optimised RISC-style instruction sequences, including branch delay slots and procedure calls |
 | **Question 2 – Register-Window Analysis** | [`Question 2.c`](Tutorials/Tutorial-02/Question%202.c) | Recursive three-parameter Ackermann function with register availability, overflow and underflow accounting |
 
-#### Question 1 - RISC Assembly Optimisation
+#### Question 1 · RISC assembly optimisation
 
 The first exercise presents unoptimised and optimised versions of RISC-style assembly routines for determining the minimum of several integer values.
 
@@ -119,7 +121,7 @@ The exercise explores:
 
 The two versions demonstrate the principles of instruction-level optimisation and the importance of understanding architectural execution constraints when reorganising assembly code.
 
-#### Question 2 - Recursive Computation and Register Windows
+#### Question 2 · Recursive computation and register windows
 
 The second exercise implements a recursive three-parameter Ackermann function in C and models register-window availability during nested function calls.
 
@@ -142,7 +144,7 @@ The accompanying diagrams and screenshots document the coursework's register-ban
 - [`Sequence 02 – m=1, n=8, p=8`](Tutorials/Tutorial-02/Sequence-02-m1-n8-p8.png)
 - [`Sequence 03 – m=10, n=5, p=2`](Tutorials/Tutorial-02/Sequence-03-m10-n5-p2.png)
 
-### Tutorial 3 - Instruction Pipelining and Memory Management
+### Tutorial 3 · Instruction pipelining and memory management
 
 Tutorial 3 consists of a written assignment investigating processor instruction execution, pipelining and virtual memory.
 
@@ -153,7 +155,7 @@ The eight-page submission contains worked problems, pipeline diagrams and suppor
 | **MIPS/DLX Pipeline Analysis** | [`Tutorial-03-Worked-Assignment.pdf`](Tutorials/Tutorial-03/Tutorial-03-Worked-Assignment.pdf) | Instruction scheduling, data dependencies, pipeline stages, forwarding, execution cycles and register-state analysis |
 | **Memory Management** | [Worked Assignment](Tutorials/Tutorial-03/Tutorial-03-Worked-Assignment.pdf) | Virtual-memory organisation, address translation and multilevel page-table calculations |
 
-#### Instruction Pipelining
+#### Instruction pipelining
 
 The first part investigates the execution of MIPS-style instructions within a processor pipeline.
 
@@ -169,7 +171,7 @@ The worked questions examine instruction dependencies, execution ordering, pipel
 
 The coursework also considers forwarding and out-of-order execution in relation to instruction scheduling and processor performance.
 
-#### Memory Management
+#### Memory management
 
 The second part examines virtual-memory concepts and the translation of addresses through hierarchical page-table structures.
 
@@ -183,22 +185,16 @@ The written exercises involve:
 
 Together, these exercises connect instruction-level processor behaviour with the broader architectural mechanisms used to manage memory.
 
-## Academic Context
+## Academic context
 
 **University:** Trinity College Dublin  
 **Course:** Computer Science  
-**Module:** CSU34021 – Computer Architecture II  
+**Module:** CSU34021 · Computer Architecture II  
 **Academic Year:** 2023–2024  
 **Year:** 3
 
-## Archive Note
-
-The coursework is preserved as a historical record of the original assignments undertaken during the 2023–2024 academic year.
-
-The assembly and C implementations retain their original coursework structure. Supporting screenshots, stack diagrams and register-bank explanations are included where available. The Tutorial 3 written assignment is retained in a redacted form to remove personal identifiers.
-
-The assembly examples reflect their original architectural and coursework contexts and may require platform-specific tooling or adaptation for execution. 
+The Tutorial 3 written assignment is redacted to remove personal identifiers. The x86 examples were written for the course's MASM32 toolchain.
 
 ---
 
-> This repository is maintained as a personal academic archive. The coursework reflects the concepts studied, implementations developed and architectural analyses undertaken during the module.
+<sub>[← Back to Year 3](../README.md) · [All years](../../../README.md)</sub>

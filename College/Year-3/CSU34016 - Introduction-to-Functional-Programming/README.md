@@ -1,7 +1,9 @@
+<sub>[← Year 3](../README.md) · [All years](../../../README.md)</sub>
 
-# CSU34016 – Introduction to Functional Programming
+# CSU34016 · Introduction to Functional Programming
 
-Coursework completed for **CSU34016 – Introduction to Functional Programming** during Year 3 of Computer Science at **Trinity College Dublin**.
+**Trinity College Dublin · Year 3 · 2023–24**  
+**Haskell · recursion · higher-order functions · monads · equational reasoning**
 
 ## Overview
 
@@ -13,9 +15,9 @@ Five programming exercises explored increasingly sophisticated functional progra
 
 The final exercise introduced formal verification through equational reasoning, mathematical induction, reduction and case analysis using the course's theory and proof-checking framework.
 
-This repository preserves the original Haskell coursework implementations, formal proof scripts and a recovered tutorial exercise. The material is organised by exercise, with supporting input/output examples and documentation retained where available.
+This folder contains the Haskell coursework implementations, formal proof scripts and a tutorial exercise, organised by exercise with input/output examples where available.
 
-## Topics Covered
+## Topics covered
 
 - Functional programming principles and declarative computation
 - Pure functions, immutability and referential transparency
@@ -50,9 +52,9 @@ This repository preserves the original Haskell coursework implementations, forma
 - **Input/Output:** Haskell `IO`, file reading and writing
 - **Techniques:** Recursion, pattern matching, higher-order functions, algebraic data types, monadic evaluation, folds and equational reasoning
 
-## Repository Contents
+## Repository contents
 
-### Programming Exercises
+### Programming exercises
 
 The repository contains five coursework exercises, reflecting a progression from introductory functional programming to more advanced abstractions and formal reasoning.
 
@@ -64,7 +66,7 @@ The repository contains five coursework exercises, reflecting a progression from
 | **04 – Monads and Higher-Order Functions** | [`Exercise-04/`](Exercises/Exercise-04/) | Monadic expression evaluation, fold abstractions, numeric transformations and file processing |
 | **05 – Formal Proofs and Equational Reasoning** | [`Exercise-05/`](Exercises/Exercise-05/) | Equational proofs, reduction, induction and case analysis using a course-specific proof language |
 
-### Exercise 01 – Introduction to Haskell
+### Exercise 01 · Introduction to Haskell
 
 The first exercise introduces the fundamentals of writing functions in Haskell.
 
@@ -80,7 +82,7 @@ The exercise demonstrates:
 
 **Source:** [`Ex1.hs`](Exercises/Exercise-01/Ex1.hs)
 
-### Exercise 02 – List Processing and Opcode Interpretation
+### Exercise 02 · List processing and opcode interpretation
 
 The second exercise explores list processing, higher-order operations and the interpretation of custom instructions encoded as values.
 
@@ -104,7 +106,7 @@ The exercise demonstrates how pattern matching, recursive processing and higher-
 
 **Source:** [`Ex2.hs`](Exercises/Exercise-02/Ex2.hs)
 
-### Exercise 03 – Expression Evaluation
+### Exercise 03 · Expression evaluation
 
 The third exercise develops evaluators for a small expression language represented using an algebraic data type.
 
@@ -136,11 +138,11 @@ This exercise connects functional programming with concepts used in interpreters
 
 **Source:** [`Ex3.hs`](Exercises/Exercise-03/Ex3.hs)
 
-### Exercise 04 – Monads and Higher-Order Functions
+### Exercise 04 · Monads and higher-order functions
 
 The fourth exercise extends the preceding expression-evaluation work and investigates abstractions for computations, recursion and file processing.
 
-#### Monadic Expression Evaluation
+#### Monadic expression evaluation
 
 The first question generalises expression evaluation using a polymorphic function constrained by `MonadFail`.
 
@@ -155,7 +157,7 @@ Concepts include:
 - Applying `fmap` to transform results without removing their context.
 - Reusing expression-evaluation logic across compatible monadic types.
 
-#### Higher-Order Function Abstraction
+#### Higher-order function abstraction
 
 The second question examines several recursive functions that share a common accumulation pattern.
 
@@ -163,7 +165,7 @@ The exercise uses a higher-order fold to express operations such as list length,
 
 This demonstrates how higher-order functions capture reusable patterns that would otherwise require separate recursive implementations.
 
-#### Numeric Processing and File I/O
+#### Numeric processing and file I/O
 
 The third question applies a sequence of arithmetic functions to values read from an input file.
 
@@ -176,16 +178,16 @@ The program:
 
 This exercise introduces practical file handling while retaining the functional approach to transforming data.
 
-#### Exercise Files
+#### Exercise files
 
 | Resource | File | Description |
 |---|---|---|
 | Exercise Implementation | [`Ex4.hs`](Exercises/Exercise-04/Ex4.hs) | Monadic evaluation, higher-order folds, arithmetic transformations and original test functions |
 | Main Program | [`Main.hs`](Exercises/Exercise-04/Main.hs) | File-based processing using `IO` and function application |
 | Input Data | [`input.dat`](Exercises/Exercise-04/input.dat) | Numerical input used by the program |
-| Recorded Output | [`output.dat`](Exercises/Exercise-04/output.dat) | Preserved numerical output from the coursework |
+| Recorded Output | [`output.dat`](Exercises/Exercise-04/output.dat) | Numerical output from the coursework |
 
-### Exercise 05 – Formal Proofs and Equational Reasoning
+### Exercise 05 · Formal proofs and equational reasoning
 
 The fifth exercise introduces formal reasoning about functional programs using a course-specific proof language.
 
@@ -200,9 +202,9 @@ The coursework examines several proof techniques:
 - **Function unfolding:** Expanding recursive and guarded function definitions.
 - **Proof strategies:** Organising sequences of transformations using the course's proof language.
 
-The archived Haskell definitions provide the functions referenced by the associated theory scripts.
+The Haskell definitions provide the functions referenced by the associated theory scripts.
 
-#### Proof Files
+#### Proof files
 
 | Resource | File | Focus |
 |---|---|---|
@@ -215,11 +217,11 @@ The archived Haskell definitions provide the functions referenced by the associa
 
 The proof scripts reference externally provided theory libraries and the module's proof-checking environment.
 
-### Tutorial Exercises
+### Tutorial exercises
 
-#### Tutorial 02 – List Concatenation
+#### Tutorial 02 · List concatenation
 
-The retained tutorial explores how list concatenation can be structured recursively using different evaluation associations.
+The tutorial explores how list concatenation can be structured recursively using different evaluation associations.
 
 Two functions are implemented:
 
@@ -230,22 +232,20 @@ The exercise provides a practical introduction to recursive list processing and 
 
 | Resource | File | Description |
 |---|---|---|
-| Tutorial Solution | [`Tut2.hs`](Tutorials/Tutorial-02/Tut2.hs) | Recovered Haskell implementations of left- and right-associated concatenation |
+| Tutorial Solution | [`Tut2.hs`](Tutorials/Tutorial-02/Tut2.hs) | Haskell implementations of left- and right-associated concatenation |
 | Tutorial Documentation | [`README.md`](Tutorials/Tutorial-02/README.md) | Explanation of the exercise and its archival provenance |
 
-## Academic Context
+## Academic context
 
 **University:** Trinity College Dublin  
 **Course:** Computer Science  
-**Module:** CSU34016 – Introduction to Functional Programming  
+**Module:** CSU34016 · Introduction to Functional Programming  
 **Academic Year:** 2023–2024  
 **Year:** 3  
 **Semester:** 1
 
-## Archive Note
-
-The course-provided exercise generator, proof-checking implementation, reference theory libraries, lecturer solutions and generated build artifacts are excluded.
+The course-provided exercise generator, proof checker, reference theory libraries and lecturer solutions are not included.
 
 ---
 
-> This repository is maintained as a personal academic archive. The coursework reflects the functional programming concepts studied, Haskell implementations developed and formal reasoning techniques explored during the module.
+<sub>[← Back to Year 3](../README.md) · [All years](../../../README.md)</sub>

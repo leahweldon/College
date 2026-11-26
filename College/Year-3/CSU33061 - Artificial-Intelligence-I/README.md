@@ -1,7 +1,9 @@
+<sub>[← Year 3](../README.md) · [All years](../../../README.md)</sub>
 
-# CSU33061 – Artificial Intelligence I
+# CSU33061 · Artificial Intelligence I
 
-Coursework completed for **CSU33061 – Artificial Intelligence I**, Year 3 Computer Science, at **Trinity College Dublin** during the 2023–2024 academic year.
+**Trinity College Dublin · Year 3 · 2023–24**  
+**Prolog · Python · A* search · Q-learning · NumPy**
 
 ## Overview
 
@@ -14,7 +16,7 @@ The practical coursework applies these concepts through two programming assignme
 
 Together, the assignments illustrate two different approaches to artificial intelligence: **model-based search**, where an algorithm explores a defined problem space, and **model-free reinforcement learning**, where an agent improves its behaviour through experience.
 
-## Topics Covered
+## Topics covered
 
 - Artificial intelligence fundamentals
 - Intelligent agents and environments
@@ -50,9 +52,9 @@ Together, the assignments illustrate two different approaches to artificial inte
 
 Technologies and dependencies vary between assignments.
 
-## Repository Contents
+## Repository contents
 
-The module contains two coursework assignments, with source files, individual documentation and retained submission evidence.
+The module contains two coursework assignments, with source files, documentation and submission evidence.
 
 | Assignment | Description | Documentation |
 |---|---|---|
@@ -61,11 +63,11 @@ The module contains two coursework assignments, with source files, individual do
 
 **[Browse all assignments](Assignments/README.md)**
 
-## Assignment 01 - A* Search in Prolog
+## Assignment 01 · A* search in Prolog
 
 The first assignment implements a heuristic search algorithm for reasoning over a propositional knowledge base.
 
-### Problem Representation
+### Problem representation
 
 A search state is represented as a list of propositions that remain to be established.
 
@@ -73,7 +75,7 @@ The knowledge base contains clauses describing relationships between proposition
 
 This generates successor states that can be evaluated and explored.
 
-### A* Search
+### A* search
 
 A* combines the accumulated cost of reaching a state with an estimate of the remaining cost:
 
@@ -110,7 +112,7 @@ The assignment demonstrates how search algorithms can be expressed through decla
 
 **Documentation:** [Assignment 01 — A* Search](Assignments/Assignment-01-A-Star-Search/README.md)
 
-## Assignment 02 - Q-Learning in a Grid World
+## Assignment 02 · Q-learning in a grid world
 
 The second assignment explores reinforcement learning through a grid-world navigation problem.
 
@@ -127,7 +129,7 @@ The coursework uses a **5 × 5 grid world** containing:
 
 The agent must learn an effective policy through repeated interaction with the environment.
 
-### Q-Learning
+### Q-learning
 
 Q-learning estimates the value of taking a particular action in a particular state.
 
@@ -147,7 +149,7 @@ Where:
 
 For terminal transitions, the implementation uses the immediate reward as the learning target.
 
-### Exploration and Exploitation
+### Exploration and exploitation
 
 The agent follows an epsilon-greedy action-selection strategy.
 
@@ -160,15 +162,15 @@ When several actions share the maximum Q-value, the implementation randomly sele
 
 The coursework also explores learning-rate and exploration-rate decay across training episodes.
 
-### Training and Results
+### Training and results
 
-The retained Python program specifies **50 training episodes** and records the number of steps taken before each episode terminates.
+The Python program runs **50 training episodes** and records the number of steps taken before each episode terminates.
 
 The coursework submission includes a figure showing the number of steps associated with successful episodes.
 
 ![Steps needed for win across Q-learning training episodes](Assignments/Assignment-02-Q-Learning/results/steps-to-success.png)
 
-*Training figure retained from the original coursework submission.*
+*Training figure from the original coursework submission.*
 
 ### Files
 
@@ -178,13 +180,13 @@ The coursework submission includes a figure showing the number of steps associat
 | [Homework 02 Answers](Assignments/Assignment-02-Q-Learning/Homework-02-Answers-Redacted.pdf) | Redacted copy of the coursework response sheet |
 | [Training Figure](Assignments/Assignment-02-Q-Learning/results/steps-to-success.png) | Visual evidence of the submitted training results |
 
-The Python environment originated from an existing open-source reinforcement-learning example and was adapted for university teaching. Its original copyright notice and attribution are preserved in the source.
+The Python environment originated from an existing open-source reinforcement-learning example and was adapted for university teaching. Its original copyright notice and attribution are kept in the source.
 
 **Documentation:** [Assignment 02 — Q-Learning](Assignments/Assignment-02-Q-Learning/README.md)
 
-## Running the Coursework
+## Running the coursework
 
-### Assignment 01 - Prolog
+### Assignment 01 · Prolog
 
 Install SWI-Prolog, navigate to the first assignment directory and load the source:
 
@@ -200,9 +202,9 @@ An example query using a propositional knowledge base is:
 
 The implementation searches for a sequence of knowledge-base expansions that produces an empty list of unresolved propositions.
 
-### Assignment 02 - Python
+### Assignment 02 · Python
 
-The retained Python file imports:
+The Python file imports:
 
 - NumPy
 - pandas
@@ -211,41 +213,33 @@ The retained Python file imports:
 
 The program requires a graphical desktop environment to display the grid world.
 
-The historical source can be inspected and syntax-checked using:
+To syntax-check the source:
 
 ```bash
 python -m py_compile hw2.py
 ```
 
-The source is preserved primarily as coursework evidence rather than a maintained application.
+## Coursework provenance
 
-## Coursework Provenance
-
-This archive distinguishes original student work from instructor-provided frameworks and third-party code.
+Instructor-provided frameworks and third-party code are credited separately from my own work.
 
 The A* assignment contains a Prolog implementation of the assessed search problem.
 
-The Q-learning assignment uses a teaching framework adapted by **Beiran Chen** from **Morvan Zhou's** open-source reinforcement-learning maze project. The original attribution and licence notice are retained in `hw2.py`.
-
-The accompanying answer sheet and training figure are preserved as evidence of the completed coursework.
+The Q-learning assignment uses a teaching framework adapted by **Beiran Chen** from **Morvan Zhou's** open-source reinforcement-learning maze project. The original attribution and licence notice are kept in `hw2.py`.
 
 For further details, see the [coursework provenance documentation](Assignments/PROVENANCE.md).
 
-## Academic Context
+## Academic context
 
 **University:** Trinity College Dublin  
 **Degree:** Computer Science  
-**Module:** CSU33061 – Artificial Intelligence I  
+**Module:** CSU33061 · Artificial Intelligence I  
 **Academic Year:** 2023–2024  
 **Year:** 3  
 **Semester:** 2
 
-## Archive Note
+The Q-learning answer sheet is redacted for public sharing. Lecture slides and examination solutions are not included.
 
-This repository forms part of a personal academic archive of Computer Science coursework completed at Trinity College Dublin.
+---
 
-Original coursework files and supporting evidence are accompanied by retrospective documentation. The Q-learning answer sheet has been redacted for public sharing.
-
-Lecture slides, examination solutions and unrelated course materials are intentionally excluded.
-
-The archive documents historical coursework and should not be interpreted as a collection of production-ready or comprehensively validated AI implementations.
+<sub>[← Back to Year 3](../README.md) · [All years](../../../README.md)</sub>

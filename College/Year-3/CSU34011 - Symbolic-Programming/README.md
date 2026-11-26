@@ -1,7 +1,9 @@
+<sub>[← Year 3](../README.md) · [All years](../../../README.md)</sub>
 
-# CSU34011 – Symbolic Programming
+# CSU34011 · Symbolic Programming
 
-Coursework completed for **CSU34011 – Symbolic Programming**, Year 3 Computer Science, at **Trinity College Dublin** during the 2023–2024 academic year.
+**Trinity College Dublin · Year 3 · 2023–24**  
+**Prolog · SWI-Prolog · definite clause grammars · automata**
 
 ## Overview
 
@@ -13,7 +15,7 @@ The module explores the foundations of symbolic computation, including unificati
 
 The practical coursework applies these concepts to symbolic arithmetic, logical constraints, recursive sequence generation, and finite-state automata.
 
-## Topics Covered
+## Topics covered
 
 - Declarative and logic programming
 - Prolog syntax, facts, rules, and queries
@@ -45,7 +47,7 @@ The practical coursework applies these concepts to symbolic arithmetic, logical 
 | Grammar Processing | Definite Clause Grammars |
 | Applications | Symbolic Arithmetic, Language Recognition, Constraint Solving, Automata |
 
-## Repository Contents
+## Repository contents
 
 The repository contains two sets of Prolog coursework, each organised with its original source and dedicated technical documentation.
 
@@ -56,11 +58,11 @@ The repository contains two sets of Prolog coursework, each organised with its o
 
 **[Browse all assignments](Assignments/README.md)**
 
-## Assignment 01 - Recursive Arithmetic
+## Assignment 01 · Recursive arithmetic
 
 The first assignment explores how numerical operations can be represented through symbolic terms and recursive relationships, without depending on conventional integer arithmetic.
 
-### Symbolic Number Representation
+### Symbolic number representation
 
 The coursework uses recursively structured terms to represent integers:
 
@@ -102,11 +104,11 @@ It also illustrates the practical consequences of clause ordering, recursive eva
 
 **Documentation:** [Assignment 01 — Recursive Arithmetic](Assignments/Assignment-01-Recursive-Arithmetic/README.md)
 
-## Assignment 02 - Definite Clause Grammars and Automata
+## Assignment 02 · Definite clause grammars and automata
 
 The second assignment applies Prolog to formal languages, logical constraints, recursive sequences, and finite-state computation.
 
-### Problem 1 - String Recognition
+### Problem 1 · String recognition
 
 Defines a definite clause grammar for strings of the form:
 
@@ -118,7 +120,7 @@ Here, `u` is a sequence of symbols from the alphabet `{1, 2, 3}`, and the symbol
 
 This explores recursive grammar definitions and declarative string recognition.
 
-### Problem 2 - Logical Constraints
+### Problem 2 · Logical constraints
 
 Models a three-house problem involving three categories of attributes:
 
@@ -130,7 +132,7 @@ The implementation combines domain membership with uniqueness constraints to rep
 
 This demonstrates how combinatorial problems can be expressed through logical relationships.
 
-### Problem 3 - Fibonacci Sequences
+### Problem 3 · Fibonacci sequences
 
 Explores recursive generation of Fibonacci sequences represented as Prolog lists.
 
@@ -148,7 +150,7 @@ F_0 = 0,\qquad F_1 = 1
 
 The exercise demonstrates recursive sequence construction and arithmetic evaluation within a declarative program.
 
-### Problem 4 - Finite-State Automata
+### Problem 4 · Finite-state automata
 
 Implements transition rules and accepting states for a language of binary strings.
 
@@ -162,7 +164,7 @@ The coursework includes:
 
 This connects Prolog programming with concepts from formal language theory and automata.
 
-### Key Predicates
+### Key predicates
 
 | Predicate | Purpose |
 |---|---|
@@ -180,7 +182,7 @@ This connects Prolog programming with concepts from formal language theory and a
 
 **Documentation:** [Assignment 02 — DCGs and Automata](Assignments/Assignment-02-DCGs-and-Automata/README.md)
 
-## Running the Coursework
+## Running the coursework
 
 The original source files are organised into separate assignment directories.
 
@@ -207,22 +209,16 @@ swipl -s assignment-02.pl
 
 Queries can then be entered at the Prolog interpreter prompt.
 
-The source is preserved as historical coursework. The programs have not undergone comprehensive regression testing, and their behaviour may not fully satisfy every exercise requirement.
-
-## Academic Context
+## Academic context
 
 **University:** Trinity College Dublin  
 **Degree:** Computer Science  
-**Module:** CSU34011 – Symbolic Programming  
+**Module:** CSU34011 · Symbolic Programming  
 **Academic Year:** 2023–2024  
 **Year:** 3
 
-## Archive Note
+I returned to this module as a teaching assistant in 2025–26. Lecture notes, solution sheets and exam materials are not included.
 
-This directory forms part of a personal academic archive documenting coursework completed during the Computer Science degree at Trinity College Dublin.
+---
 
-The accompanying README files were written retrospectively to provide technical context, explain the underlying concepts, and support navigation.
-
-Lecture notes, assignment solution sheets, examination materials, and unrelated teaching resources have not been included.
-
-The repository is intended to preserve and document historical academic work rather than present the coursework as a maintained or formally verified software package.
+<sub>[← Back to Year 3](../README.md) · [All years](../../../README.md)</sub>

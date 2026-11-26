@@ -23,8 +23,8 @@ A multi-model AI developer assistant for code analysis, generation and translati
 <td width="50%" valign="top">
 <a href="https://github.com/leahweldon/Melody-Masters"><img src="../../assets/years/y3-melody-masters.png" alt="Melody Masters"></a>
 <br><b>Melody Masters</b><br>
-A browser music-guessing game prototype built in React as a group project, alongside REST microservices in Java and Spring Boot.<br>
-<sub><a href="https://github.com/leahweldon/Melody-Masters">Code</a> · <a href="CSU33012%20-%20Software-Engineering/Group-Project/README.md">Write-up</a></sub>
+Group 30's browser music-guessing game, prototyped in React alongside REST microservices in Java and Spring Boot. In 2026 I rebuilt it from scratch as a complete, playable game.<br>
+<sub><a href="https://leahweldon.github.io/Melody-Masters/">Play the rebuild</a> · <a href="https://github.com/leahweldon/Melody-Masters">Rebuild code</a> · <a href="CSU33012%20-%20Software-Engineering/Group-Project/README.md">Original project</a></sub>
 </td>
 </tr>
 <tr>

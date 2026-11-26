@@ -1,7 +1,9 @@
+<sub>[← Year 3](../README.md) · [All years](../../../README.md)</sub>
 
-# TEU00371 – Becoming Human: The Science of Us
+# TEU00371 · Becoming Human: The Science of Us
 
-Coursework completed for **TEU00371 – Becoming Human: The Science of Us** during Year 3 of Computer Science at **Trinity College Dublin**.
+**Trinity College Dublin · Year 3 · 2023–24**  
+**Human evolution · palaeoanthropology · group research**
 
 ## Overview
 
@@ -13,7 +15,7 @@ As a Computer Science student, the module provided an opportunity to apply analy
 
 The principal assessed project involved working in **Group 9** to investigate the transition from hunter-gatherer societies to settled agricultural communities, using the **Americas and the Fertile Crescent** as comparative case studies.
 
-## Topics Covered
+## Topics covered
 
 - Human origins and evolution
 - Palaeoanthropology and archaeological evidence
@@ -26,11 +28,11 @@ The principal assessed project involved working in **Group 9** to investigate th
 - Interdisciplinary research and critical analysis
 - Scientific communication and collaborative research
 
-## Repository Contents
+## Repository contents
 
-### Individual Reflection
+### Individual reflection
 
-The archived assignment is an individual reflection on the research process, collaborative work and learning outcomes of the Group 9 project.
+The assignment is an individual reflection on the research process, collaborative work and learning outcomes of the Group 9 project.
 
 It discusses:
 
@@ -43,7 +45,7 @@ It discusses:
 
 **File:** [Group9_Leah-Weldon.pdf](Assignments/Individual-Reflection/Group9_Leah-Weldon.pdf)
 
-### Group Project – The Transition to Agriculture
+### Group project · The transition to agriculture
 
 The group investigated how and why early human communities transitioned from hunting and gathering to settled agricultural lifestyles.
 
@@ -57,14 +59,14 @@ The research compared developments in the **Americas** and the **Fertile Crescen
 
 The project involved academic research, comparative analysis and the preparation of a collaborative research poster.
 
-## Academic Context
+## Academic context
 
 **University:** Trinity College Dublin  
 **Course:** Computer Science  
-**Module:** TEU00371 – Becoming Human: The Science of Us  
+**Module:** TEU00371 · Becoming Human: The Science of Us  
 **Academic Year:** 2023–2024  
 **Year:** 3
 
 ---
 
-> This repository is maintained as a personal academic archive of coursework completed during the Computer Science degree at Trinity College Dublin.
+<sub>[← Back to Year 3](../README.md) · [All years](../../../README.md)</sub>

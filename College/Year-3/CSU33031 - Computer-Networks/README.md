@@ -1,7 +1,9 @@
+<sub>[← Year 3](../README.md) · [All years](../../../README.md)</sub>
 
-# CSU33031 – Computer Networks
+# CSU33031 · Computer Networks
 
-Coursework completed for **CSU33031 – Computer Networks** during Year 3 of Computer Science at **Trinity College Dublin**.
+**Trinity College Dublin · Year 3 · 2023–24**  
+**Python · UDP sockets · Docker Compose · Wireshark · protocol design**
 
 ## Overview
 
@@ -13,9 +15,9 @@ The first assignment developed a custom UDP-based publish–subscribe protocol, 
 
 The second assignment investigated flow forwarding across a simulated multi-network topology. Using Docker Compose and Python, the coursework explored communication between routers and endpoints, broadcast-based route discovery, application-layer addressing and the inspection of network traffic.
 
-The repository preserves both original coursework implementations, their submitted technical reports and available supporting evidence. Each assignment is organised separately, with documentation covering its architecture, implementation and historical development context.
+Both assignments include their implementation, submitted technical report and supporting evidence, each documented in its own section below.
 
-## Topics Covered
+## Topics covered
 
 - Computer network architecture and protocol design
 - Network communication and distributed processes
@@ -50,16 +52,16 @@ The repository preserves both original coursework implementations, their submitt
 - **Documentation:** Technical reports, network diagrams, screenshots and packet captures
 - **Techniques:** Socket programming, custom protocol design, distributed communication, subscription management, network segmentation, broadcast-based discovery and packet analysis
 
-## Repository Contents
+## Repository contents
 
-### Programming Assignments
+### Programming assignments
 
 | Assignment | Source and documentation | Focus |
 |---|---|---|
 | **01 – UDP Multimedia Publish–Subscribe Protocol** | [`Assignment-01 - Publish-Subscribe-Protocol/`](Assignments/Assignment-01%20-%20Publish-Subscribe-Protocol/) | Custom UDP protocol supporting producer–broker–consumer communication, multimedia packet handling and stream subscriptions |
 | **02 – Flow Forwarding** | [`Assignment-02 - Flow-Forwarding/`](Assignments/Assignment-02%20-%20Flow-Forwarding/) | Simulated multi-network topology exploring router communication, packet forwarding, broadcast-based discovery and traffic analysis |
 
-### Assignment 01 - UDP Multimedia Publish–Subscribe Protocol
+### Assignment 01 · UDP multimedia publish–subscribe protocol
 
 The first assignment involved designing a custom publish–subscribe protocol to distribute multimedia content between network participants using UDP.
 
@@ -69,7 +71,7 @@ The system was organised around three components:
 2. **Broker:** Receives publications and subscription requests, maintains producer and consumer records, and forwards content to interested consumers.
 3. **Consumer:** Subscribes or unsubscribes from individual streams or all streams associated with a producer, receiving the content forwarded by the broker.
 
-#### Protocol Architecture
+#### Protocol architecture
 
 The implementation uses a central broker to decouple content producers from consumers.
 
@@ -118,29 +120,29 @@ The coursework explores:
 
 The accompanying report documents the theoretical background, topology, protocol design, implementation, experimental observations and reflection on the completed work.
 
-#### Assignment Files
+#### Assignment files
 
 | Resource | Files | Description |
 |---|---|---|
 | Producer | [`producer.py`](Assignments/Assignment-01%20-%20Publish-Subscribe-Protocol/Source/producer.py) | UDP producer with content selection, stream identifiers, packet-header construction and multimedia transmission |
 | Broker | [`broker.py`](Assignments/Assignment-01%20-%20Publish-Subscribe-Protocol/Source/broker.py) | Central UDP broker responsible for receiving messages, managing subscriptions and forwarding content |
 | Consumer | [`consumer.py`](Assignments/Assignment-01%20-%20Publish-Subscribe-Protocol/Source/consumer.py) | Consumer-side subscription controls, message reception and audio-chunk handling |
-| Docker Configuration | [`Dockerfile`](Assignments/Assignment-01%20-%20Publish-Subscribe-Protocol/Source/Dockerfile) | Preserved container configuration from the original development environment |
+| Docker Configuration | [`Dockerfile`](Assignments/Assignment-01%20-%20Publish-Subscribe-Protocol/Source/Dockerfile) | Container configuration from the original development environment |
 | Text Fixture | [`Text.txt`](Assignments/Assignment-01%20-%20Publish-Subscribe-Protocol/Source/Text.txt) | Example text payload used by the producer |
 | Technical Report | [`Assignment-01-Publish-Subscribe-Protocol-Report.pdf`](Assignments/Assignment-01%20-%20Publish-Subscribe-Protocol/Report/Assignment-01-Publish-Subscribe-Protocol-Report.pdf) | Original 19-page report describing protocol design, implementation, captured traffic, evaluation and reflection |
 | Project Documentation | [`README.md`](Assignments/Assignment-01%20-%20Publish-Subscribe-Protocol/README.md) | Detailed architecture, protocol specification, file descriptions and implementation limitations |
 
-### Assignment 02 –-Flow Forwarding
+### Assignment 02 · Flow forwarding
 
 The second assignment investigated packet forwarding and routing behaviour across interconnected networks.
 
 The project used Docker Compose to model a network of routers and endpoints, with communication implemented using Python UDP sockets.
 
-The preserved configuration defines five routers, four endpoints and seven Docker networks, divided into four stub networks and three transit networks.
+The configuration defines five routers, four endpoints and seven Docker networks, divided into four stub networks and three transit networks.
 
 The coursework examined how network messages could be propagated between routers and how network topology, addressing and packet-handling decisions influence communication.
 
-#### Network Architecture
+#### Network architecture
 
 The simulated network contains:
 
@@ -152,7 +154,7 @@ The simulated network contains:
 
 Docker Compose provides isolated network environments for the router and endpoint processes, allowing communication to be examined across multiple interconnected subnets.
 
-#### Implementation and Analysis
+#### Implementation and analysis
 
 The coursework explores:
 
@@ -168,15 +170,15 @@ The coursework explores:
 - Analysing network activity through packet captures.
 - Evaluating scalability, reliability and potential routing improvements.
 
-#### Testing and Supporting Evidence
+#### Testing and supporting evidence
 
-The original coursework archive contains network diagrams, Docker screenshots and packet captures collected during development.
+The assignment includes network diagrams, Docker screenshots and packet captures collected during development.
 
-The retained PCAP files provide examples of network traffic from the simulated environment. Supporting screenshots document the configured containers, networks and recorded program output.
+The PCAP files provide examples of network traffic from the simulated environment. Supporting screenshots document the configured containers, networks and recorded program output.
 
 The submitted report discusses the project's design, implementation, experimental observations, challenges and potential improvements.
 
-#### Assignment Files
+#### Assignment files
 
 | Resource | Files | Description |
 |---|---|---|
@@ -186,26 +188,22 @@ The submitted report discusses the project's design, implementation, experimenta
 | Network Configuration | [`compose.yaml`](Assignments/Assignment-02%20-%20Flow-Forwarding/Source/compose.yaml) | Docker Compose definition of routers, endpoints and interconnected networks |
 | Build and Support Files | [`Source/`](Assignments/Assignment-02%20-%20Flow-Forwarding/Source/) | Dockerfile, Makefile, constants and supporting configuration |
 | Technical Report | [`Assignment-02-Flow-Forwarding-Report.pdf`](Assignments/Assignment-02%20-%20Flow-Forwarding/Report/Assignment-02-Flow-Forwarding-Report.pdf) | Original 27-page report documenting network design, implementation, analysis and evaluation |
-| Network Diagram | [`Topology-Sketch.png`](Assignments/Assignment-02%20-%20Flow-Forwarding/Evidence/Diagrams/Topology-Sketch.png) | Retained network-topology diagram |
+| Network Diagram | [`Topology-Sketch.png`](Assignments/Assignment-02%20-%20Flow-Forwarding/Evidence/Diagrams/Topology-Sketch.png) | Network-topology diagram |
 | Packet Captures | [`Evidence/Packet-Captures/`](Assignments/Assignment-02%20-%20Flow-Forwarding/Evidence/Packet-Captures/) | Original router traffic captures for network inspection |
 | Screenshots | [`Evidence/Screenshots/`](Assignments/Assignment-02%20-%20Flow-Forwarding/Evidence/Screenshots/) | Docker configuration and runtime evidence |
 | Project Documentation | [`README.md`](Assignments/Assignment-02%20-%20Flow-Forwarding/README.md) | Assignment overview, source provenance and implementation context |
 
-## Academic Context
+## Academic context
 
 **University:** Trinity College Dublin  
 **Course:** Computer Science  
-**Module:** CSU33031 – Computer Networks  
+**Module:** CSU33031 · Computer Networks  
 **Academic Year:** 2023–2024  
 **Year:** 3  
 **Semester:** 1
 
-## Archive Note
-
-Both assignments are preserved as historical coursework from the 2023–2024 academic year.
-
-The repository contains the original student implementations and submitted reports, with supporting material selected from the available coursework archives. Duplicate development files, lecturer-provided material and unrelated files have been excluded.
+Lecturer-provided material and duplicate development files are not included.
 
 ---
 
-> This repository is maintained as a personal academic archive. The coursework reflects the networking concepts studied, protocols implemented and technical analyses undertaken during the module.
+<sub>[← Back to Year 3](../README.md) · [All years](../../../README.md)</sub>

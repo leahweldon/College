@@ -1,7 +1,9 @@
+<sub>[← Year 3](../README.md) · [All years](../../../README.md)</sub>
 
-# CSU34041 – Information Management II
+# CSU34041 · Information Management II
 
-Coursework completed for **CSU34041 – Information Management II** during Year 3 of Computer Science at **Trinity College Dublin (2023–2024)**.
+**Trinity College Dublin · Year 3 · 2023–24**  
+**SQL · MySQL/MariaDB · relational design · normalisation**
 
 ## Overview
 
@@ -13,7 +15,7 @@ The practical coursework comprised five continuous assessment tasks, progressing
 
 The assignments demonstrate the application of database theory to practical scenarios, including customer records, football league management, airline reservations, hotel bookings and organisational data.
 
-## Topics Covered
+## Topics covered
 
 - Relational database systems and database management systems (DBMS)
 - Relational data models, schemas and database architecture
@@ -29,7 +31,7 @@ The assignments demonstrate the application of database theory to practical scen
 - Transaction processing and concurrency control
 - Database security, privacy and data protection
 
-## Technologies and Methods
+## Technologies and methods
 
 | Category | Technologies and Techniques |
 |---|---|
@@ -45,7 +47,7 @@ The assignments demonstrate the application of database theory to practical scen
 
 Technologies and techniques vary between assignments.
 
-## Repository Contents
+## Repository contents
 
 The module contains five continuous assessment tasks, organised into four assignment folders.
 
@@ -58,7 +60,7 @@ The module contains five continuous assessment tasks, organised into four assign
 
 ## Coursework
 
-### CA Task 01 - SQL Fundamentals
+### CA task 01 · SQL fundamentals
 
 The first assignment introduced SQL through the creation and manipulation of a relational customer database using MariaDB/MySQL.
 
@@ -81,7 +83,7 @@ The assignment includes the original SQL source and recorded query execution res
 
 **Execution Evidence:** [SQL Query Results](Assignments/Assignment-01-SQL-Fundamentals/Query-Execution-Evidence.pdf)
 
-### CA Task 02 - Functional Dependencies and Normalisation
+### CA task 02 · Functional dependencies and normalisation
 
 The second assignment explored relational database design through a football league management scenario.
 
@@ -101,11 +103,11 @@ The proposed design separates team information, player details and position-spec
 
 **Submission:** [Functional Dependencies and Normalisation](Assignments/Assignment-02-Functional-Dependencies-and-Normalisation/Submission.pdf)
 
-### CA Tasks 03–04 - Relational Database Design and SQL Queries
+### CA tasks 03–04 · Relational database design and SQL queries
 
 The third and fourth continuous assessments examined relational schema design, referential integrity and SQL querying through two database scenarios.
 
-#### CA Task 03 - Airline Reservation Database
+#### CA task 03 · Airline reservation database
 
 This task involved analysing the relationships within an airline reservation system and developing SQL statements to represent its relational schema.
 
@@ -121,7 +123,7 @@ The work focused on:
 
 The resulting SQL statements demonstrate the process of translating a database design into relational table definitions.
 
-#### CA Task 04 - Hotel Booking Database
+#### CA task 04 · Hotel booking database
 
 This task applied SQL querying techniques to a hotel reservation database containing information about hotels, rooms, guests and bookings.
 
@@ -136,7 +138,7 @@ Together, these tasks demonstrate database design and querying across interconne
 
 **Submission:** [Relational Database Design and SQL Queries](Assignments/Assignment-03-04-Relational-Design-and-SQL/Submission.pdf)
 
-### CA Task 05 - Database Integrity Constraints
+### CA task 05 · Database integrity constraints
 
 The final continuous assessment investigated the role of integrity constraints in maintaining consistency within a relational database.
 
@@ -158,16 +160,16 @@ The submission includes SQL schema definitions, sample data and written analysis
 
 **Submission:** [Database Integrity Constraints](Assignments/Assignment-05-Database-Constraints/Submission.pdf)
 
-## Academic Context
+## Academic context
 
 **Institution:** Trinity College Dublin  
 **Degree:** Computer Science  
-**Module:** CSU34041 – Information Management II  
+**Module:** CSU34041 · Information Management II  
 **Academic Year:** 2023–2024  
 **Year:** 3
 
-The repository preserves my original coursework submissions, SQL implementations and database design exercises.
-
-The coursework reflects the assignments completed during the module, with accompanying documentation provided to explain their technical context and organisation.
-
 See [PROVENANCE.md](PROVENANCE.md) for further information about the original coursework and its attribution.
+
+---
+
+<sub>[← Back to Year 3](../README.md) · [All years](../../../README.md)</sub>

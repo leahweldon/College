@@ -66,7 +66,7 @@ A real-time OpenGL rendering of Ireland: heightmap terrain, multi-texturing, a s
 | [Parallel Multi-Kernel Convolution](https://github.com/leahweldon/Parallel-Multi-Kernel-Convolution) | A convolution kernel accelerated with SIMD and multithreading | C, SSE, OpenMP |
 | [Morse Code Game](https://github.com/leahweldon/Microprocessor-Systems-Morse-Code-Game) | An embedded Morse-code learning game on the Raspberry Pi Pico | C, ARM assembly |
 | [Zebra Puzzle Solver](https://github.com/leahweldon/Zebra-Puzzle-Solver) | A constraint-based logic puzzle solver | Java |
-| [Melody Masters](https://github.com/leahweldon/Melody-Masters) | A browser music-guessing game prototype | React |
+| [Melody Masters](https://github.com/leahweldon/Melody-Masters) | A playable 2026 rebuild of my Year 3 group project's music-guessing game | React |
 | [The Trials of the Mind](https://github.com/leahweldon/The-Trials-of-the-Mind) | A branching interactive-fiction game | Twine, SugarCube |
 
 ---

@@ -1,7 +1,9 @@
+<sub>[← Year 3](../README.md) · [All years](../../../README.md)</sub>
 
-# CSU33012 – Software Engineering
+# CSU33012 · Software Engineering
 
-Coursework completed for **CSU33012 – Software Engineering** during Year 3 of Computer Science at **Trinity College Dublin**.
+**Trinity College Dublin · Year 3 · 2023–24**  
+**Java · Spring Boot · REST · JPA · JUnit · React**
 
 ## Overview
 
@@ -11,9 +13,9 @@ The individual coursework focused on building web services with **Java and Sprin
 
 The module also included a collaborative group project, **Melody Masters**, developed by Group 30 as a browser-based music-guessing-game prototype.
 
-This repository preserves the individual coursework implementations, associated tests, Maven configurations and the recovered group-project artifacts. Each component is documented separately to distinguish original implementations, development snapshots, starter infrastructure and retrospective archival documentation.
+This folder contains the individual coursework implementations with their tests and Maven configurations, plus the group project's source and screenshots. Each part has its own README.
 
-## Topics Covered
+## Topics covered
 
 - Software engineering principles and development processes
 - Software architecture and modular application design
@@ -51,7 +53,7 @@ This repository preserves the individual coursework implementations, associated 
 
 Technologies vary between applications.
 
-## Repository Contents
+## Repository contents
 
 The module is organised into two main sections:
 
@@ -60,7 +62,7 @@ The module is organised into two main sections:
 | [Individual Assignments](Assignments/README.md) | Four Java/Spring Boot coursework applications covering microservices and external service integration |
 | [Group Project – Melody Masters](Group-Project/README.md) | Group 30 music-guessing-game prototype, frontend development snapshots, backend scaffold and visual evidence |
 
-### Assignment 01 - Microservices
+### Assignment 01 · Microservices
 
 The first assignment introduced web-service development using Java and Spring Boot through three separate applications.
 
@@ -72,7 +74,7 @@ The coursework progresses from simple HTTP interactions to stateful request hand
 | **Name List** | Stateful HTTP operations, JSON requests, name management and validation | [`namelist/`](Assignments/Assignment-01-Microservices/namelist/README.md) |
 | **Social** | Domain entities, Spring Data repositories, service logic and H2 persistence | [`social/`](Assignments/Assignment-01-Microservices/social/README.md) |
 
-#### Hello World
+#### Hello world
 
 The `helloworld` application introduces the Spring Boot application lifecycle and REST controller design.
 
@@ -86,7 +88,7 @@ The application demonstrates:
 - Structuring a Maven-based Java application.
 - Testing web endpoints using Spring Boot's testing framework.
 
-#### Name List
+#### Name list
 
 The `namelist` application extends the basic web-service model to support interactions with a collection of names.
 
@@ -119,7 +121,7 @@ The project explores:
 
 **Assignment documentation:** [Assignment 01 – Microservices](Assignments/Assignment-01-Microservices/README.md)
 
-### Assignment 02 - External Services
+### Assignment 02 · External services
 
 The second assignment extends Spring Boot development through integration with an external web API.
 
@@ -145,21 +147,21 @@ The application demonstrates how an independently developed backend service can 
 
 **Assignment documentation:** [Assignment 02 – External Services](Assignments/Assignment-02-External-Services/README.md)
 
-### Group Project - Melody Masters
+### Group project · Melody Masters
 
 **Melody Masters** was a collaborative software engineering project developed by **Group 30**.
 
 The project explored a browser-based music-guessing game, with a React frontend and initial backend development using Spring Boot.
 
-The retained material includes two frontend snapshots representing different stages of development, alongside a Java backend scaffold and a recovered interface screenshot.
+The folder includes two frontend snapshots from different stages of development, a Java backend scaffold and an interface screenshot.
 
-**Modern playable remake (2026):** [Melody Masters standalone repository](https://github.com/leahweldon/Melody-Masters) · [Play online](https://leahweldon.github.io/Melody-Masters/). This is a separate, newly developed implementation inspired by the original group concept; it is not part of the historical Group 30 submission.
+**Modern playable remake (2026):** [Melody Masters standalone repository](https://github.com/leahweldon/Melody-Masters) · [Play online](https://leahweldon.github.io/Melody-Masters/). I rebuilt the game from scratch in 2026 as a complete, playable version of the group's original concept; it is separate from the Group 30 submission described here.
 
-#### Project Concept
+#### Project concept
 
 The concept involved a music-based game in which players would enter their names, interact with audio clips, submit guesses and view scores.
 
-The preserved source demonstrates development towards this experience, including:
+The submitted source builds towards this experience, including:
 
 - A styled landing screen.
 - A player name-entry interface.
@@ -168,55 +170,43 @@ The preserved source demonstrates development towards this experience, including
 - An initial scoring routine.
 - A leaderboard component with sample scores.
 
-#### Development and Architecture
+#### Development and architecture
 
 The frontend was developed using React, with individual components for the game's screens.
 
-The archived project contains:
+The project folder contains:
 
 | Component | Description |
 |---|---|
 | [Original Submission](Group-Project/Original-Submission/frontend/README.md) | Earlier React snapshot containing the landing and player-name screens |
 | [Development Snapshot](Group-Project/Development-Snapshot/frontend/README.md) | Expanded interface with audio-player and leaderboard components |
 | [Backend Prototype](Group-Project/Backend-Prototype/README.md) | Initial Java 17 / Spring Boot 3.1.5 project scaffold |
-| [Interface Evidence](Group-Project/Evidence/Melody-Masters-Interface.png) | Screenshot preserved from the original project archive |
+| [Interface Evidence](Group-Project/Evidence/Melody-Masters-Interface.png) | Screenshot of the original interface |
 
 #### Interface
 
 ![Melody Masters interface](Group-Project/Evidence/Melody-Masters-Interface.png)
 
-*Recovered interface evidence from the Group 30 project archive.*
+*The Group 30 interface.*
 
-#### Project Limitations
+#### Project limitations
 
-The later React snapshot includes an audio-player component referencing a local recording that is not redistributed in this archive.
+The later React snapshot's audio player references a local recording that isn't included here.
 
 **Full project documentation:** [Melody Masters – Group 30](Group-Project/README.md)
 
-## Academic Context
+## Academic context
 
 **University:** Trinity College Dublin  
 **Course:** Computer Science  
-**Module:** CSU33012 – Software Engineering  
+**Module:** CSU33012 · Software Engineering  
 **Academic Year:** 2023–2024  
 **Year:** 3
 
 The individual assignments and collaborative project formed part of the practical software engineering coursework undertaken during the academic year.
 
-## Archive Note
-
-This repository preserves original coursework recovered from local project archives and the associated academic development materials.
-
-The individual assignment source files, tests and Maven project structures are retained alongside retrospective documentation explaining their purpose and organisation.
-
-For the group project, the archived application source is preserved without modifying its implementation. Two distinct frontend snapshots are retained to reflect the recovered development history.
-
-Generated dependency directories, compiled outputs, local Git metadata and unrelated third-party example applications have been excluded. Generic Create React App and Spring Initializr documentation has been replaced with project-specific READMEs.
-
-Some integrations, including the external REST Countries API, may behave differently from their 2023 versions.
-
-Melody Masters represents collaborative Group 30 work and should not be interpreted as an individually authored application.
+Melody Masters was a Group 30 project, not individual work. Generated dependencies, build output and unrelated example apps are not included.
 
 ---
 
-> This repository is maintained as a personal academic archive of software engineering coursework completed at Trinity College Dublin.
+<sub>[← Back to Year 3](../README.md) · [All years](../../../README.md)</sub>

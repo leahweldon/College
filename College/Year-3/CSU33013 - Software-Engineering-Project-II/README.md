@@ -1,6 +1,9 @@
-# CSU33013 – Software Engineering Project II
+<sub>[← Year 3](../README.md) · [All years](../../../README.md)</sub>
 
-Coursework completed for **CSU33013 - Software Engineering Project II** during Year 3 of Computer Science at **Trinity College Dublin (2023–2024)**.
+# CSU33013 · Software Engineering Project II
+
+**Trinity College Dublin · Year 3 · 2023–24**  
+**React · Flask · Python · Docker · GitHub Actions · Scrum**
 
 ## Overview
 
@@ -14,7 +17,7 @@ CodeCraft won **first place and the Industry Award at the 2024 Software Engineer
 
 **Project repositories:** [Portfolio fork](https://github.com/leahweldon/CodeCraft) · [Original Group 18 repository](https://github.com/TCD-SWENG-Group-18-2024/CodeCraft)
 
-## Topics Covered
+## Topics covered
 
 - Agile software development and Scrum
 - Requirements gathering, scope definition and stakeholder communication
@@ -30,7 +33,7 @@ CodeCraft won **first place and the Industry Award at the 2024 Software Engineer
 - Docker-based development and deployment workflows
 - Team leadership, interdisciplinary collaboration and project delivery
 
-## Technologies and Methods
+## Technologies and methods
 
 | Area | Technologies and approaches |
 |---|---|
@@ -44,20 +47,20 @@ CodeCraft won **first place and the Industry Award at the 2024 Software Engineer
 
 The table describes technologies and methods used or investigated by the **group**, not components implemented individually by every team member.
 
-## Repository Contents
+## Repository contents
 
 | Material | Description | File |
 |---|---|---|
 | **Requirements and Sprint Documentation** | Collaborative project documentation covering scope, engineering decisions, team organisation, testing and sprint outcomes | [Group report](Project-Materials/Requirements-and-Sprint-Documentation.pdf) |
 | **Group Presentation** | Presentation covering CodeCraft, team workflows, CI/CD and demonstrations | [Presentation](Project-Materials/Group-18-Presentation.pdf) |
 | **Showcase Poster** | Original team poster describing the product, architecture, development process and contributors | [Poster](Project-Materials/Showcase-Poster.pdf) |
-| **Frontend Development Walkthrough** | Historical screen recording of frontend source and development work | [Video](Project-Materials/Frontend-Development-Walkthrough.mp4) |
+| **Frontend Development Walkthrough** | Screen recording of the frontend source and development work | [Video](Project-Materials/Frontend-Development-Walkthrough.mp4) |
 | **Individual Reflection** | My original reflective essay on frontend leadership, implementation and group collaboration | [Reflective essay](Individual-Work/Frontend-Leadership-Reflection.pdf) |
 | **Application Source** | React frontend, Flask backend, automated tests and deployment configuration | [CodeCraft on GitHub](https://github.com/leahweldon/CodeCraft) |
 
-## Project - CodeCraft
+## Featured project: CodeCraft
 
-### Project Concept
+### Project concept
 
 CodeCraft was designed as an AI-assisted software development environment that gave developers a single interface for several common programming tasks:
 
@@ -68,15 +71,15 @@ CodeCraft was designed as an AI-assisted software development environment that g
 
 The interface supported text and file-based submissions, model and use-case selection, and the display of responses from backend services. The original project also explored authentication, conversation history and additional personalisation features, with differing levels of completeness during the sprints.
 
-### Design and Implementation
+### Design and implementation
 
 The team organised the application into a **React frontend** and **Flask backend**. The frontend managed navigation, forms, file submission, selectors, feedback display and user interactions. The backend handled HTTP requests and communication with supported AI services.
 
 Development was coordinated through GitHub issues, branches and team workflows, with automated testing and Docker configuration forming part of the delivery process.
 
-The [original group repository](https://github.com/TCD-SWENG-Group-18-2024/CodeCraft) preserves the shared implementation and commit history. My [personal fork](https://github.com/leahweldon/CodeCraft) presents the project in my technical portfolio while retaining its collaborative provenance.
+The [original group repository](https://github.com/TCD-SWENG-Group-18-2024/CodeCraft) holds the shared implementation and commit history. My [personal fork](https://github.com/leahweldon/CodeCraft) presents the project in my portfolio, with the team credited.
 
-### Development Process
+### Development process
 
 The twelve-week project was organised around four sprints:
 
@@ -87,9 +90,9 @@ The twelve-week project was organised around four sprints:
 | **Sprint 3** | Expanding application functionality, authentication and interface integration |
 | **Sprint 4** | Refinement, integration, testing, deployment and showcase preparation |
 
-The detailed [requirements and sprint report](Project-Materials/Requirements-and-Sprint-Documentation.pdf) preserves the decisions, changing priorities and development progress recorded by the team during the project.
+The detailed [requirements and sprint report](Project-Materials/Requirements-and-Sprint-Documentation.pdf) records the decisions, changing priorities and development progress across the project.
 
-## My Contributions
+## My contributions
 
 I served as **frontend team lead** and later **frontend styling lead**, combining implementation with sprint coordination and cross-team collaboration.
 
@@ -104,23 +107,25 @@ My responsibilities included:
 
 These contributions are documented in my [individual reflective essay](Individual-Work/Frontend-Leadership-Reflection.pdf) and the group sprint documentation. The wider application was **jointly developed by Group 18**; this section does not claim sole authorship of its features.
 
-## Outcome and Recognition
+## Outcome and recognition
 
 In April 2024, **Group 18 received first place and the Industry Award** at Trinity College Dublin's Software Engineering Projects Showcase for CodeCraft. The award recognised the team's technical delivery, adaptability and collaboration. [Munich Re Automation Solutions' announcement](https://www.linkedin.com/posts/munich-re-automation-solutions_congratulations-to-the-trinity-college-activity-7183824602916114433-FbLj)
 
 The project provided practical experience working with an industry client, developing across team boundaries and adapting a complex software scope to a fixed semester timeline.
 
-## Academic Context and Attribution
+## Academic context
 
 **Institution:** Trinity College Dublin  
 **Degree:** Computer Science  
 **Academic year:** 2023–2024  
-**Module:** CSU33013 – Software Engineering Project II  
+**Module:** CSU33013 · Software Engineering Project II  
 **Project:** CodeCraft — Group 18  
 **Industry partner:** IBM
 
 This directory presents my own reflection alongside **group-authored** presentation and project documents. CodeCraft remains a collaborative project; its original source and commit history are linked above.
 
-The application and documentation are preserved in their **2024 academic context**. Historical deployments, API credentials and third-party services are not represented as currently operational.
-
 See [PROVENANCE.md](PROVENANCE.md) for authorship and source attribution.
+
+---
+
+<sub>[← Back to Year 3](../README.md) · [All years](../../../README.md)</sub>

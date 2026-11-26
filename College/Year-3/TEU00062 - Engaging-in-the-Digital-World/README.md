@@ -1,7 +1,9 @@
+<sub>[← Year 3](../README.md) · [All years](../../../README.md)</sub>
 
-# TEU00062 - Engaging in the Digital World: Today and Tomorrow
+# TEU00062 · Engaging in the Digital World: Today and Tomorrow
 
-Coursework completed for **TEU00062 - Engaging in the Digital World: Today and Tomorrow**, a Trinity Elective undertaken during Year 3 of Computer Science at **Trinity College Dublin (2023–2024)**.
+**Trinity College Dublin · Year 3 · 2023–24**  
+**Twine · SugarCube · engagement design · technology ethics**
 
 ## Overview
 
@@ -13,9 +15,9 @@ The module's assessed work comprised two collaborative projects and an individua
 - **Tesla Autopilot:** An individual ethical-risk analysis of an AI-enabled driver-assistance system, assessing potential harms and proposing mitigation measures.
 - **The Trials of the Mind:** A collaborative interactive-fiction game built using **Twine and SugarCube**, exploring how branching narratives, player choice, puzzles and audiovisual design can encourage engagement.
 
-A tutorial exercise examined user engagement on **Spotify**. The original assessment reports, selected contemporary design evidence and tutorial work are preserved below.
+A tutorial exercise examined user engagement on **Spotify**. The assessment reports, design evidence and tutorial work are below.
 
-## Topics Covered
+## Topics covered
 
 - Digital engagement and user-centred design
 - Stakeholder identification, needs and competing objectives
@@ -30,7 +32,7 @@ A tutorial exercise examined user engagement on **Spotify**. The original assess
 - Conditional interactions, inventory concepts and gameplay state
 - Visual design, audio and responsive presentation
 
-## Technologies and Methods
+## Technologies and methods
 
 | Area | Technologies and approaches |
 |---|---|
@@ -43,7 +45,7 @@ A tutorial exercise examined user engagement on **Spotify**. The original assess
 
 The technical implementation was **collaborative**; the table describes methods used by the team, not a claim that every component was developed individually.
 
-## Repository Contents
+## Repository contents
 
 | Coursework | Focus | Files |
 |---|---|---|
@@ -54,7 +56,7 @@ The technical implementation was **collaborative**; the table describes methods 
 
 ## Coursework
 
-### Group Assignment 01 - User Engagement at Uber
+### Group assignment 01 · User engagement at Uber
 
 The first group assignment analysed how Uber engages stakeholders with different expectations of the same digital platform. The report examined rider and driver experiences alongside business partnerships, external stakeholders and regulatory considerations.
 
@@ -64,7 +66,7 @@ Key areas included **personalisation, promotions, incentives, usability, communi
 
 **[Read the original 24-page group report](Assignments/Group-Assignment-01-Uber/Group-Report.pdf)**
 
-### Individual Assignment - Ethical Risks of Tesla Autopilot
+### Individual assignment · Ethical risks of Tesla Autopilot
 
 This individual assessment examined Tesla Autopilot as a digital engagement application with significant safety and ethical implications. It identified direct and indirect stakeholders, considered risks relating to **consumer safety, privacy, algorithmic fairness, labour practices, the environment and governance**, and assessed their potential severity and likelihood.
 
@@ -74,7 +76,7 @@ This document represents a **March 2024 academic analysis**, not a current techn
 
 **[Read the original 15-page individual report](Assignments/Individual-Assignment-Tesla-Autopilot/Tesla-Autopilot-Ethical-Risk-Analysis.pdf)**
 
-### Group Assignment 02 - The Trials of the Mind
+### Group assignment 02 · The Trials of the Mind
 
 **[Play the Game](https://leahweldon.github.io/The-Trials-of-the-Mind/)** · **[View the Standalone Repository](https://github.com/leahweldon/The-Trials-of-the-Mind)**
 
@@ -91,17 +93,17 @@ The team used **Twine with the SugarCube story format**, supported by CSS and Ja
 
 The other team members were **Anthony Rowe, Aoife Hayes, Holly Kennelly, Yuuv Jauhari and Rishi R. Kataria**, whose original contributions are documented in the group report.
 
-The preserved materials distinguish **contemporary design plans from verified implementation**:
+The project materials separate **design plans from the final implementation**:
 
 | Resource | Description |
 |---|---|
 | [Group report](Assignments/Group-Assignment-02-Twine/Group-Report.pdf) | Original eight-page report covering design, implementation, evaluation and contributor roles |
 | [Selected narrative scenes](Assignments/Group-Assignment-02-Twine/Story-Design/Selected-Narrative-Scenes.pdf) | Selected pages from the original story-planning document; not a complete draft |
 | [Passage structure](Assignments/Group-Assignment-02-Twine/Story-Design/Passage-Structure.pdf) | Proposed passage names and narrative relationships |
-| [Narrative map](Assignments/Group-Assignment-02-Twine/NARRATIVE-MAP.md) | Retrospective visual summary of the preserved planning materials |
-| [Project documentation](Assignments/Group-Assignment-02-Twine/README.md) | Further details of the group work, technical approach and archival scope |
+| [Narrative map](Assignments/Group-Assignment-02-Twine/NARRATIVE-MAP.md) | Visual summary of the planning materials, drawn up afterwards |
+| [Project documentation](Assignments/Group-Assignment-02-Twine/README.md) | Further details of the group work and technical approach |
 
-### Tutorial 01 - Spotify Engagement Analysis
+### Tutorial 01 · Spotify engagement analysis
 
 This tutorial considered Spotify from both the **user** and **service-provider** perspectives. It explored personalised recommendations, content discovery, social sharing and retention, together with the measures that could be used to evaluate engagement.
 
@@ -109,14 +111,18 @@ The analysis distinguished **quantitative metrics** such as active users, sessio
 
 **[Read the tutorial response](Tutorials/Tutorial-01-Spotify/Spotify-Engagement-Analysis.pdf)**
 
-## Academic Context and Attribution
+## Academic context
 
 **Institution:** Trinity College Dublin  
 **Degree:** Computer Science  
 **Academic year:** 2023–2024  
-**Module:** TEU00062 – Engaging in the Digital World: Today and Tomorrow  
+**Module:** TEU00062 · Engaging in the Digital World: Today and Tomorrow  
 **Module type:** Trinity Elective
 
-This directory is a **curated archive of original coursework**, not a newly developed case study or a claim of sole ownership over collaborative submissions. Historical reports are preserved with limited privacy-related redactions. Selected narrative pages and the retrospective planning diagram are explicitly identified as such.
+The group assignments were collaborative and all contributors are credited. The reports include small privacy-related redactions.
 
 See **[PROVENANCE.md](PROVENANCE.md)** for source details, editorial decisions, contributor attribution and publication-rights considerations.
+
+---
+
+<sub>[← Back to Year 3](../README.md) · [All years](../../../README.md)</sub>
