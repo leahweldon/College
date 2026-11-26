@@ -1,16 +1,18 @@
-# CS7CS6 - Research & Innovation Methods
+<sub>[← Year 5](../README.md) · [All years](../../../README.md)</sub>
 
-**Trinity College Dublin · Integrated Master's in Computer Science · Year 5 · 2025–2026**
+# CS7CS6 · Research and Innovation Methods
+
+**Trinity College Dublin · Year 5 · 2025–26**  
 
 **Research design · Product discovery · Hypothesis testing · Responsible AI · Critical evaluation · Scientific writing**
 
 From investigating the commercial potential of an AI-assisted programming tutor to designing a rigorous research programme for evaluating AI safety models, this module combines **innovation methods, evidence-based decision-making and academic research practice**.
 
-The portfolio contains four assessed pieces of work: three collaborative Group 36 submissions and an individual research plan.
+The module includes four assessed pieces of work: three collaborative Group 36 submissions and an individual research plan.
 
 ---
 
-## Featured case study · TestMate
+## Featured case study: TestMate
 
 [![TestMate student-facing prototype](02-Group-Innovation-Presentation/assets/student-prototype.jpg)](01-Group-Innovation-Plan/README.md)
 
@@ -18,7 +20,7 @@ The portfolio contains four assessed pieces of work: three collaborative Group 3
 
 **TestMate** was a proposed learning-focused software-testing assistant for novice programmers. Building on Prathamesh Sai Sankar's *TestPilot: An LLM Code Test Assistant for Novice Programmers*, the group explored how automatic unit-test generation could be paired with explanations, guided discovery and feedback to help students understand *why* tests are useful—not only produce them.
 
-The concept combined an envisaged VS Code extension with an educator-facing analytics dashboard. High-fidelity interface mock-ups were created for research and demonstration; these were **prototypes of a proposed product, not evidence of a deployed extension or finished testing engine**.
+The concept combined an envisaged VS Code extension with an educator-facing analytics dashboard. High-fidelity interface mock-ups were created for research and demonstration; they show a proposed product rather than a built extension.
 
 | Research dimension | What the group developed |
 |---|---|
@@ -67,7 +69,7 @@ TestMate was developed as a seven-person collaborative research project. The wid
 | **[03 · Group Dissertation Critique](03-Group-Dissertation-Critique/README.md)** | Rubric-based critical appraisal of the original TestPilot dissertation | [7-page critique](03-Group-Dissertation-Critique/TestPilot-Group-Dissertation-Critique.pdf) |
 | **[04 · Individual Research Plan](04-Individual-Research-Plan/README.md)** | Research design for fairness, robustness and calibration in toxicity-focused risk detection models | [17-page plan](04-Individual-Research-Plan/Fairness-and-Robustness-Research-Plan.pdf) |
 
-## Individual research · Fairness and robustness in risk detection models
+## Individual research: fairness and robustness in risk detection models
 
 My individual research proposal examines the trade-offs in evaluating NLP-based toxicity and content-risk classifiers. Its central question is whether current models behave fairly and robustly across **social groups, linguistic styles and distribution shifts**, and how choices about thresholds and calibration influence false positive and false negative outcomes.
 
@@ -77,7 +79,7 @@ The plan develops a proposed methodology covering classification metrics, subgro
 
 **[Explore the research plan](04-Individual-Research-Plan/README.md)**
 
-The document is an **academic research proposal**, not a completed experimental evaluation.
+This plan became my [MSc dissertation](../CS7092%20-%20Dissertation/README.md).
 
 ---
 
@@ -125,8 +127,8 @@ Assignments 1–3 were collaboratively authored by **Group 36**: Dylan Thompson,
 
 The reports and slides are **public-display copies with student identification numbers removed**; the group innovation report also has selected interviewee names and legacy survey URLs obscured.
 
-For exact authorship, changes to displayed files and preservation boundaries, see **[Provenance & Attribution](PROVENANCE.md)**.
+For authorship details and the changes made to the published files, see **[Provenance and attribution](PROVENANCE.md)**.
 
 ---
 
-*Coursework in research methodology, evidence-led innovation and responsible AI - Trinity College Dublin, 2025–2026.*
+<sub>[← Back to Year 5](../README.md) · [All years](../../../README.md)</sub>
