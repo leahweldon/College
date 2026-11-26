@@ -1,9 +1,11 @@
-# TinDev - Recruitment-platform interaction design
+<sub>[← CSU44051 · Human Factors](../README.md) · [Year 4](../../README.md)</sub>
 
-**CSU44051 Human Factors · Group 15 · 2024–2025**  
+# TinDev · Recruitment-platform interaction design
+
+**CSU44051 · Human Factors · Trinity College Dublin · Year 4 · 2024–25 · Group 15**  
 **Design case study · user scenarios · hierarchical task analysis · low-/high-fidelity prototyping · heuristic evaluation**
 
-TinDev is a **conceptual recruitment interface for software-sector roles**. The project investigated how jobseekers might find, compare, save and apply for jobs, while recruiters could publish openings, monitor applications and assess candidates. The deliverables were **design documents, prototype screens and interaction-flow diagrams**—not a functioning website or application.
+TinDev is a **conceptual recruitment interface for software-sector roles**. The project investigated how jobseekers might find, compare, save and apply for jobs, while recruiters could publish openings, monitor applications and assess candidates. The deliverables were **design documents, prototype screens and interaction-flow diagrams**, not a working app.
 
 ## At a glance
 
@@ -19,7 +21,7 @@ TinDev is a **conceptual recruitment interface for software-sector roles**. The 
 
 Software jobseekers need to find relevant opportunities without becoming overwhelmed by listings; recruiters need to publish suitable vacancies and make sense of applicant information. The project framed these as related but distinct workflows. The first report compared **LinkedIn**, a professional networking and recruitment platform, with **Tinder**, a deliberately different example of rapid card-based browsing.
 
-The concept combines **filterable job listings, saved opportunities, job detail views and application flows** with a recruiter-facing dashboard and vacancy-management tools. Its card-swipe idea is a **prototype interaction hypothesis**, not evidence that swiping is proven to be better for recruitment.
+The concept combines **filterable job listings, saved opportunities, job detail views and application flows** with a recruiter-facing dashboard and vacancy-management tools. The card-swipe idea is a **design hypothesis** to be tested, not a claim that swiping works better for recruitment.
 
 ## From requirements to prototypes
 
@@ -33,7 +35,7 @@ The jobseeker scenario and HTA credited to **Leah Weldon** focus on finding soft
 
 ### 2. Low-fidelity exploration
 
-The team produced paper-based layouts for the principal jobseeker and recruiter screens and a corresponding early interaction flow. The photograph below is retained as an original team design artefact; the report provides the full set of low-fidelity screens and section-level credits.
+The team produced paper-based layouts for the principal jobseeker and recruiter screens and a corresponding early interaction flow. The photograph below shows one of the team's paper prototypes; the report has the full set of low-fidelity screens and who made each.
 
 [![Paper-based TinDev design exploration](assets/low-fidelity-paper-prototype.jpg)](assets/low-fidelity-paper-prototype.jpg)
 
@@ -47,7 +49,7 @@ The prototyping report reviews the early screens using **Nielsen's usability heu
 - **Recognition and efficiency:** improvements to saved-filter workflows, important actions and visual hierarchy.
 - **Accessibility:** opportunities for better text-size options and screen-reader compatibility.
 
-These are a documented **heuristic review and team reflections**; the submitted materials do not establish formal participant-based usability testing or quantitative UX improvements.
+These findings come from the team's **heuristic review**; the project didn't include usability testing with participants.
 
 ### 4. High-fidelity screens
 
@@ -63,7 +65,7 @@ The team translated the concept into digital mock-ups spanning onboarding, job d
 
 Additional screens: [Welcome](assets/welcome-screen.png) · [Create a job posting](assets/recruiter-new-job-posting.png).
 
-The report explicitly credits **Leah Weldon** for the two jobseeker listing variations and the individual job-details screen. Other mock-ups are retained to give the shared project context and are not claimed as Leah's individual designs.
+The report explicitly credits **Leah Weldon** for the two jobseeker listing variations and the individual job-details screen. The other mock-ups are teammates' work, included to show the whole design.
 
 ### 5. Interaction flows
 
@@ -75,7 +77,7 @@ The high-fidelity report credits **Leah Weldon** with the jobseeker and recruite
 
 ## Contributions and authorship
 
-The **submitted reports assign authorship at the scenario, HTA, screen and flow level**. These credits are preserved rather than representing the complete project as individual work.
+The **submitted reports credit each scenario, HTA, screen and flow to its author**, summarised below.
 
 | Contributor | Documented project areas |
 |---|---|
@@ -84,13 +86,11 @@ The **submitted reports assign authorship at the scenario, HTA, screen and flow 
 | **Martha Ryan** | Tinder comparison (with Leah); recruiter job-posting scenario and HTA; posting-management screens; low-fidelity interaction flows |
 | **Ingrid Bustnes** | LinkedIn comparison (with Faith); recruiter review-of-applicants scenario and HTA; applicant-review screens |
 
-The tables reflect the **section assignments written in the reports**; they should not be interpreted as an independent audit of time spent or individual contributions to every shared design decision.
-
 ## Limitations and next iterations
 
-This is a **design exercise**, not a validated product. The artefacts show screens and flow diagrams but no deployable backend or implemented search/matching logic. The reports contain team heuristic analysis and proposed improvements.
+TinDev is a **design concept**: the project produced screens and flow diagrams, not a backend or working search and matching logic.
 
-The most meaningful next research steps would be to test **grid versus swipe interaction** on realistic job-finding tasks, measure completion time and decision accuracy, assess accessibility with assistive technology, and revisit error prevention in recruiter actions. These are suggestions for future evaluation, not work claimed to have been conducted.
+The most useful next steps would be to test **grid versus swipe browsing** on realistic job-finding tasks, measuring completion time and decision accuracy; to check accessibility with assistive technology; and to revisit error prevention in recruiter actions.
 
 ## Source files
 
@@ -98,4 +98,8 @@ The most meaningful next research steps would be to test **grid versus swipe int
 - [Prototyping and Evaluation — Group 15](reports/02-prototyping-and-evaluation.pdf) — 28 pages; low- and high-fidelity screens, heuristic review, flows and reflection.
 - [`assets/`](assets/) — selected original screen exports, two high-fidelity flow diagrams and a paper-prototype photograph.
 
-The reports retain the four credited group-member names while omitting the cover-page university email addresses and student numbers. [Preservation details](../PROVENANCE.md) describe the changes and exclusions.
+The published reports keep the four team members' names but leave out the cover-page email addresses and student numbers. See the [provenance notes](../PROVENANCE.md) for details.
+
+---
+
+<sub>[← Back to Human Factors](../README.md) · [Year 4](../../README.md)</sub>

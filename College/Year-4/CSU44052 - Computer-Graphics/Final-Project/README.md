@@ -1,11 +1,13 @@
-# Final project — Toward a Futuristic Emerald Isle
+<sub>[← CSU44052 · Computer Graphics](../README.md) · [Year 4](../../README.md)</sub>
 
-**CSU44052 · Computer Graphics · Trinity College Dublin · 2024–2025**  
+# Final project · Toward a Futuristic Emerald Isle
+
+**CSU44052 · Computer Graphics · Trinity College Dublin · Year 4 · 2024–25**  
 **C++ · OpenGL · terrain rendering · image-based texturing · camera interaction · particle animation**
 
 A real-time graphics scene built around **the recognisable outline of Ireland**, rendered from a heightmap with terrain textures, an enclosing skybox and a water plane. The project adds a freely navigable camera, a moving luminous orb and a simple rain-particle effect.
 
-![Ireland terrain, archived final render](assets/06-final-scene.jpg)
+![The final rendered scene of Ireland](assets/06-final-scene.jpg)
 
 **[Read the four-page academic project report](Final-Project-Report.pdf)** · **[See the 2026 rebuild](https://github.com/leahweldon/emerald-isle)** · [Return to Computer Graphics](../README.md)
 
@@ -21,7 +23,7 @@ A real-time graphics scene built around **the recognisable outline of Ireland**,
 | Simple shadow | `src/main.cpp` | A translucent circular ground marker follows the orb; **not** geometrically calculated shadow mapping |
 | Rain effect | `src/raindrop.cpp` | 500 line-based particles updated by velocity and periodically recycled |
 
-The rain source uses a **positive vertical velocity** and recycles particles after crossing an upper threshold; it is a stylised effect, not a gravity-based falling-rain simulation. The academic report describes the wider design intent, while the table above describes what is directly established by the retained code.
+The rain source uses a **positive vertical velocity** and recycles particles after crossing an upper threshold; it is a stylised effect, not a gravity-based falling-rain simulation. The report describes the wider design intent; the table above describes what the code does.
 
 ## Development progression
 
@@ -31,16 +33,20 @@ The report documents an iterative development path: initial skybox, adding a wat
 |:---:|:---:|:---:|
 | ![Early skybox scene](assets/01-skybox.jpg) | ![Island seen from above](assets/05-island-overview.jpg) | ![Later integrated view](assets/07-final-scene-alternative.jpg) |
 
-Additional archived screenshots are retained in [`assets/`](assets/). They are historical development captures.
+More development screenshots are in [`assets/`](assets/).
 
 ## Implementation and build notes
 
 The original source code is not published. The build was originally configured for a macOS environment with OpenGL/GLUT, GLEW and an externally installed SOIL library.
 
-## Academic artefacts and scope
+## Report and links
 
-- [Original project report, publication copy](Final-Project-Report.pdf) — four pages, student identifier removed from the title line; other pages preserved.
-- [emerald-isle](https://github.com/leahweldon/emerald-isle) — a ground-up rebuild of this project, 2026.
-- [`assets/`](assets/) — original screenshots demonstrating development stages.
+- [Project report](Final-Project-Report.pdf): four pages, with my student number removed from the title line.
+- [emerald-isle](https://github.com/leahweldon/emerald-isle): a ground-up rebuild of this project, started in 2026.
+- [`assets/`](assets/): screenshots from each stage of development.
 
-This is an **academic graphics project** and portfolio case study, not a maintained rendering engine or a claim of physically realistic simulation. See [module provenance](../PROVENANCE.md) for source provenance, attribution and archive boundaries.
+See the [module provenance notes](../PROVENANCE.md) for sources and attribution.
+
+---
+
+<sub>[← Back to Computer Graphics](../README.md) · [Year 4](../../README.md)</sub>

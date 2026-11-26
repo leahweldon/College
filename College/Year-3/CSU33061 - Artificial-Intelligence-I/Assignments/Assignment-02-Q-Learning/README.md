@@ -1,51 +1,52 @@
-# Assignment 02 - Q-Learning in a Grid World
+<sub>[← CSU33061 · Artificial Intelligence I](../../README.md) · [Year 3](../../../README.md)</sub>
 
-**CSU33061 · Artificial Intelligence I · March 2024**
+# Assignment 02 · Q-learning in a grid world
 
-## Overview
+**CSU33061 · Artificial Intelligence I · Trinity College Dublin · Year 3 · March 2024**
+**Python · Tkinter · NumPy · pandas · Matplotlib**
 
-This assignment uses **tabular Q-learning** to train an agent in a **5 × 5 grid world**. The agent starts in the top-left area, moves up/down/left/right, avoids two negative-reward holes and attempts to reach a positive-reward goal.
+This assignment trains an agent with **tabular Q-learning** in a **5 × 5 grid world**. The agent starts near the top-left corner, moves up, down, left or right, avoids two holes with negative reward, and tries to reach a goal with positive reward.
 
-The retained material includes a course-supplied/adapted Python framework, the completed multiple-choice homework response sheet and a figure captured from the coursework submission.
+The folder contains the course's Python framework with my completed exercise code, my submitted answer sheet and the training figure from the submission.
 
 ## Files
 
 | File | Description |
 |---|---|
-| [`hw2.py`](hw2.py) | Historical Python/Tkinter Q-learning exercise file, with the original attribution and licence notice preserved |
-| [`Homework-02-Answers-Redacted.pdf`](Homework-02-Answers-Redacted.pdf) | Submitted answer sheet and embedded training chart; name and student number redacted for public sharing |
-| [`results/steps-to-success.png`](results/steps-to-success.png) | Crop of the original submitted training figure for easier GitHub viewing |
+| [`hw2.py`](hw2.py) | The Python/Tkinter Q-learning program, with the starter code's original licence notice |
+| [`Homework-02-Answers-Redacted.pdf`](Homework-02-Answers-Redacted.pdf) | My submitted answer sheet with the training chart; name and student number redacted |
+| [`results/steps-to-success.png`](results/steps-to-success.png) | The training figure from the submission, cropped for viewing on GitHub |
 
-## Algorithm and exercise
+## Algorithm
 
-The provided program combines a graphical `Grid` environment with a `QLearningTable` agent. Its update is based on the temporal-difference learning rule:
+The program combines a graphical `Grid` environment with a `QLearningTable` agent, which learns with the temporal-difference update:
 
 ```text
 Q(s,a) <- Q(s,a) + alpha * (r + gamma * max_a' Q(s',a') - Q(s,a))
 ```
 
-For terminal transitions, the implementation uses the immediate reward as its target. The script declares a 50-episode training loop, with parameters for discounting, learning-rate decay and exploration-rate decay.
+For terminal transitions, the target is the immediate reward. Training runs for 50 episodes, with parameters for discounting, learning-rate decay and exploration-rate decay.
 
-**Question 7** explicitly required filling the policy-selection branches of `choose_action`. The retained code uses a maximum-Q choice (randomising ties) in the exploitation branch and samples a random action in the exploration branch.
+**Question 7** asked for the policy-selection branches of `choose_action`. My solution picks the action with the highest Q-value (breaking ties at random) when exploiting, and a random action when exploring. The answer sheet covers the remaining questions.
 
-The original answer sheet also records the other coursework responses. It includes a graph labelled **“Steps needed for win”** across the training episodes.
+## Training results
 
-## Archived training figure
+![Steps needed to win in each training episode](results/steps-to-success.png)
 
-![Historical Q-learning coursework plot of steps per successful episode](results/steps-to-success.png)
+The number of steps the agent needs to reach the goal falls sharply over the early episodes as it learns an efficient route, then stays low.
 
-## Running the archived program
+## Running the program
 
-The original code imports `tkinter`, `numpy`, `pandas` and `matplotlib` and requires a graphical desktop. To inspect it:
+The program uses `tkinter`, `numpy`, `pandas` and `matplotlib`, and needs a graphical desktop for its Tkinter window. To check that it compiles:
 
 ```bash
 python -m py_compile hw2.py
 ```
 
-The script **parses successfully**, but full execution has not been validated with current dependency versions. Running it requires a functioning Tkinter graphical environment.
-
 ## Authorship and credit
 
-The majority of `hw2.py` is a teaching framework adapted by **Beiran Chen** from a project by **Morvan Zhou**. Its embedded MIT licence statement and both acknowledgements are retained verbatim. The presence of the file does **not** imply independent authorship of the environment or Q-learning implementation. The retained coursework demonstrates completion of designated exercise code and associated responses.
+Most of `hw2.py` is starter code provided by the course, adapted from an open-source tutorial and credited in the file. My work is the `choose_action` exercise code and the written answers. See the [provenance notes](../PROVENANCE.md).
 
-See [the archive provenance statement](../PROVENANCE.md).
+---
+
+<sub>[← Back to Artificial Intelligence I](../../README.md) · [Year 3](../../../README.md)</sub>

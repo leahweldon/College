@@ -1,49 +1,46 @@
-# Melody Masters — Group 30 Software Engineering Project
+<sub>[← CSU33012 · Software Engineering](../README.md) · [Year 3](../../README.md)</sub>
 
-**Module:** CSU33012 — Software Engineering  
-**Institution:** Trinity College Dublin  
-**Academic year:** 2023–2024  
-**Team:** Group 30  
-**Project type:** Collaborative music-guessing-game prototype
+# Melody Masters · Group 30 project
 
-## Overview
+**CSU33012 · Software Engineering · Trinity College Dublin · Year 3 · 2023–24**
+**React 18 · JavaScript · CSS · Java 17 · Spring Boot 3.1.5 · Maven**
 
-Melody Masters was a Group 30 prototype exploring a browser-based music guessing game. The archived frontend was developed with React and Create React App, with a separate Spring Boot starter project retained for backend exploration. The materials demonstrate early user-interface development, navigation between screens, work on an audio-guessing interaction and a leaderboard mock-up.
+Melody Masters was Group 30's prototype for a browser-based music-guessing game. The frontend was built in React with Create React App, alongside a Spring Boot project for the backend. The code shows the game's screens and navigation, an audio-guessing interaction with a first scoring routine, and a leaderboard mock-up.
 
-This is a **historical academic archive**, not a claim of a finished, production-ready game or a fully integrated full-stack application.
+It was a prototype rather than a finished game, and the frontend and backend were not fully connected. In 2026 I rebuilt it from scratch as a complete, playable game: **[Melody-Masters](https://github.com/leahweldon/Melody-Masters)**.
 
-## Archive contents
+## What's in this folder
 
 | Folder | Description |
 |---|---|
-| [`Original-Submission/frontend/`](Original-Submission/frontend/README.md) | Earlier React frontend snapshot preserved under the original `Group Project Submission` directory. It includes the home screen and name-entry screen. |
-| [`Development-Snapshot/frontend/`](Development-Snapshot/frontend/README.md) | More extensive React frontend snapshot with home, name-entry, audio-player and leaderboard components. |
-| [`Backend-Prototype/`](Backend-Prototype/README.md) | Spring Boot 3.1.5/Java 17 initial project structure, Maven configuration and a generated application test. |
-| [`Evidence/Melody-Masters-Interface.png`](Evidence/Melody-Masters-Interface.png) | Screenshot recovered from the original project archive. It depicts the Melody Masters interface but should not be treated as evidence that every advertised feature was implemented. |
+| [`Original-Submission/frontend/`](Original-Submission/frontend/README.md) | The earlier React frontend, from the group's submission folder: the home and name-entry screens. |
+| [`Development-Snapshot/frontend/`](Development-Snapshot/frontend/README.md) | A later, fuller React frontend with home, name-entry, audio-player and leaderboard components. |
+| [`Backend-Prototype/`](Backend-Prototype/README.md) | The Spring Boot 3.1.5 / Java 17 project structure, Maven configuration and a generated application test. |
+| [`Evidence/Melody-Masters-Interface.png`](Evidence/Melody-Masters-Interface.png) | A screenshot of the interface from the original project. |
 
-The `testing/` folder contained third-party examples/experiments and is intentionally excluded to avoid presenting external work as original group coursework.
+The group's `testing/` folder held third-party examples and experiments, so it isn't included.
+
+## Features in the code
+
+- A styled landing page with navigation buttons.
+- A player name-entry form with basic client-side validation.
+- An audio-player screen with a first answer-checking and scoring routine (in the later frontend).
+- A leaderboard screen showing example scores.
 
 ## Technology
 
-- **Frontend:** React 18, JavaScript, JSX, CSS, Create React App / React Scripts
-- **Backend exploration:** Java 17, Spring Boot 3.1.5, Maven
-- **Testing:** Default scaffolded React/Spring test infrastructure; no verified comprehensive test suite for the game
+- **Frontend:** React 18, JavaScript, JSX, CSS, Create React App
+- **Backend:** Java 17, Spring Boot 3.1.5, Maven
+- **Testing:** the default React and Spring test scaffolding
 
-## Features visible in the recovered code
+## Running the frontends
 
-- A styled game landing page with navigation buttons.
-- A player name-entry form with basic client-side validation.
-- An audio-player screen and an initial user-answer/scoring routine in the expanded frontend.
-- A leaderboard screen displaying hard-coded example scores.
+Each frontend folder contains its original `package.json`, `package-lock.json`, `public/` and `src/` files. Install the dependencies and run `npm start`. The audio player expects a local `test.mp3` file, which isn't included because the recording's licence couldn't be confirmed, so gameplay audio won't play without adding your own file. The backend builds with its original Maven configuration.
 
-## Known limitations
+## Authorship
 
-- The audio player relies on a local `test.mp3` fixture, omitted here because redistribution rights for the recording could not be verified. The gameplay audio is therefore unavailable in this curated copy.
+Melody Masters was collaborative Group 30 coursework. The application source files are unchanged from the group's project; dependency folders (`node_modules`), local Git metadata and build output are not included. The READMEs in this folder were written afterwards to explain the project, replacing the generic Create React App and Spring Initializr placeholders.
 
-## Reproducing the snapshots
+---
 
-Each frontend folder contains its original `package.json`, `package-lock.json`, `public/` and `src/` files. The normal Create React App development command is `npm start` after installing dependencies. The backend contains the original Maven build configuration.
-
-## Provenance and academic integrity
-
-The files were extracted from the retained 2023 group-project archive and it is collaborative Group 30 coursework. All original application source files included here are preserved **byte-for-byte**. Third-party example applications, dependency folders (`node_modules`), local Git metadata and build outputs are excluded. The editorial project and component READMEs and `.gitignore` were created retrospectively for archival clarity; the generic generated Create React App READMEs and Spring Initializr `HELP.md` were replaced with project-specific documentation. All included application source files and configuration are unchanged.
+<sub>[← Back to Software Engineering](../README.md) · [Year 3](../../README.md)</sub>

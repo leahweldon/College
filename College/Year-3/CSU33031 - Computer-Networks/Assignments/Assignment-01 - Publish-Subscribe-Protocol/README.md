@@ -1,14 +1,13 @@
-# Assignment 01 – UDP Multimedia Publish–Subscribe Protocol
+<sub>[← CSU33031 · Computer Networks](../../README.md) · [Year 3](../../../README.md)</sub>
 
-**CSU33031 – Computer Networks · Trinity College Dublin · October 2023**
+# Assignment 01 · UDP multimedia publish–subscribe protocol
 
-## Overview
+**CSU33031 · Computer Networks · Trinity College Dublin · Year 3 · October 2023**
+**Python · UDP sockets · Docker · Pillow · Wireshark**
 
-This assignment investigates a UDP-based publish–subscribe protocol for distributing text, video-frame and audio data between three types of network participants: producers, a central broker and consumers. The archived implementation is written in Python using datagram sockets, with a Dockerfile from the original development environment.
+A custom publish–subscribe protocol, built directly on UDP, for streaming text, video frames and audio between three kinds of participant: **producers**, a central **broker** and **consumers**. Producers publish content under a producer ID and stream number; consumers subscribe to a single stream or to every stream from a producer; the broker tracks subscriptions and forwards content to the right consumers.
 
-The producer publishes content under a producer identifier and stream number. Consumers subscribe to an individual stream or to all streams from a producer. The broker maintains the subscription records and forwards received content to the corresponding consumers.
-
-This directory preserves the **historical coursework implementation** and its submitted 19-page report. It has not been rewritten into a modern networking framework or represented as a production-ready streaming system.
+The folder contains my Python implementation and the 19-page report I submitted.
 
 ## Architecture
 
@@ -20,63 +19,54 @@ Consumer(s) -- UDP subscriptions / cancellations -+
 Consumer(s) <-- UDP forwarded content ------------+
 ```
 
-The three main components are:
+- **Producer (`producer.py`):** registers a stream with the broker, builds content headers, and sends text, audio chunks or successive video frames.
+- **Broker (`broker.py`):** receives datagrams, tracks producers and subscriptions, acknowledges control messages and forwards content to subscribers.
+- **Consumer (`consumer.py`):** sends subscribe and unsubscribe requests, processes incoming datagrams, displays text and collects audio chunks for playback.
 
-- **Producer (`producer.py`):** Registers a stream with the broker, constructs content headers, and sends text, audio chunks or successive video frames.
-- **Broker (`broker.py`):** Receives UDP datagrams, tracks producers and stream subscriptions, acknowledges control messages and forwards content to subscribed consumers.
-- **Consumer (`consumer.py`):** Sends subscription/unsubscription requests, processes incoming datagrams, displays text and accumulates audio chunks for local output.
+All three use UDP port **50000**, and expect the broker to be reachable at the hostname `broker`, as set up in the coursework's container network.
 
-The producer and broker use a UDP port of **50000**. The original programs expect the broker to be accessible through the hostname `broker`, as provided in the coursework's container-network setup.
+## Protocol design
 
-## Protocol Design
-
-The source implements compact application-level headers rather than relying on a built-in publish–subscribe protocol.
+Rather than using an existing publish–subscribe system, the protocol defines its own compact application-level headers:
 
 | Field | Size | Purpose |
 |---|---:|---|
-| Producer identifier | 6 bytes | Identifies the publisher; the implementation assumes a six-byte encoded identifier |
-| Stream number | 1 byte | Selects a stream; `0xFF` denotes all streams for subscriptions |
-| Packet type | 1 byte | Distinguishes control messages and multimedia content |
-| Timestamp | 4 bytes | Included in content headers; the archived producer currently defaults this field to zero |
-| Payload | Variable | Contains text, audio bytes or video-frame bytes where applicable |
+| Producer ID | 6 bytes | Identifies the publisher |
+| Stream number | 1 byte | Selects a stream; `0xFF` means all of a producer's streams |
+| Packet type | 1 byte | Distinguishes control messages from text, audio and video content |
+| Timestamp | 4 bytes | Part of the content header (currently always set to zero by the producer) |
+| Payload | Variable | Text, audio bytes or video-frame bytes |
 
-Subscription and unsubscription messages use the initial **8-byte control header**. Publication and content packets are constructed with a **12-byte header** including the timestamp field.
+Subscribe and unsubscribe messages use the first **8 bytes** as a control header; publications and content packets use the full **12-byte** header. Packet types include unsubscribe (`0x00`), subscribe (`0x01`), publish (`0x02`), video (`0x06`), text (`0x07`) and audio (`0x08`).
 
-The relevant packet-type constants include subscription (`0x01`), publication (`0x02`), video (`0x06`), text (`0x07`) and audio (`0x08`). Unsubscription is represented by `0x00`.
-
-## Repository Contents
+## Files
 
 | File | Description |
 |---|---|
-| [`Source/producer.py`](Source/producer.py) | Producer implementation, content selection, header construction and multimedia transmission |
-| [`Source/broker.py`](Source/broker.py) | Central UDP broker, subscription management and content forwarding |
-| [`Source/consumer.py`](Source/consumer.py) | Subscription controls, message processing and audio-chunk accumulation |
-| [`Source/Dockerfile`](Source/Dockerfile) | Preserved Dockerfile from the original coursework environment |
-| [`Source/Text.txt`](Source/Text.txt) | Small text payload used by the producer's text-transmission path |
-| [`Report/Assignment-01-Publish-Subscribe-Protocol-Report.pdf`](Report/Assignment-01-Publish-Subscribe-Protocol-Report.pdf) | Submitted report documenting background research, protocol design, implementation, packet captures, evaluation and reflection |
+| [`Source/producer.py`](Source/producer.py) | Producer: content selection, header construction and multimedia transmission |
+| [`Source/broker.py`](Source/broker.py) | Broker: subscription management and content forwarding |
+| [`Source/consumer.py`](Source/consumer.py) | Consumer: subscription controls, message handling and audio-chunk collection |
+| [`Source/Dockerfile`](Source/Dockerfile) | The container definition from the original development environment |
+| [`Source/Text.txt`](Source/Text.txt) | A small text payload for the producer's text option |
+| [`Report/Assignment-01-Publish-Subscribe-Protocol-Report.pdf`](Report/Assignment-01-Publish-Subscribe-Protocol-Report.pdf) | The submitted report: background research, protocol design, implementation, packet captures, evaluation and reflection |
 
-## Development and Testing Context
+## Running it
 
-The original project uses Python's `socket` module. Image handling depends on **Pillow**; the consumer also imports **pydub**. The submitted report discusses the network topology, Docker environment, protocol headers and observed network traffic.
+The programs use Python's `socket` module, **Pillow** for images and **pydub** in the consumer. Start the broker, then one or more consumers, subscribe to a stream, and start the matching producer, which offers text, video, audio or combined audio/video.
 
-For historical context, the intended workflow was to start the broker, start one or more consumers, subscribe to a producer/stream and then start the corresponding producer. The producer provides interactive options for text, video, audio and combined audio/video transmission.
+To run it today you would need to recreate the container network so that `broker` resolves, and supply your own media files: the original audio and video samples aren't included because their licences couldn't be confirmed.
 
-**This curated archive is not a turnkey runnable release.** In particular:
+## Design limitations
 
-- The original Dockerfile refers to media directories which are not present in this public archive, and its package-installation steps have not been validated against a current container image.
-- The source expects the hostname `broker` to resolve within an appropriate network or container configuration.
-- The original multimedia samples and extracted video frames were omitted because their redistribution rights are not established.
-- The current producer sends raw pixel bytes for video frames, while the consumer does not reconstruct those frames into a playable stream.
-- The application does not implement comprehensive sequence reordering, loss recovery or an explicit congestion/flow-control protocol.
+These are discussed in the report:
 
-These are limitations of the retained historical implementation, **not claims that the assignment was retested or modernised** during archiving. The submitted report should be consulted for the original design rationale, experimental screenshots and evaluation.
+- Video frames are sent as raw pixel bytes, and the consumer doesn't reassemble them into a playable stream.
+- There is no sequence reordering, loss recovery, or congestion and flow control.
 
-## Provenance and Scope
+## Provenance
 
-The Python code, Dockerfile, text fixture and report have been retained from the original coursework archives.
-
-Third-party media samples, extracted video frames, duplicate files, lecture-provided templates and unrelated packet captures are excluded from the public package. 
+The Python code, Dockerfile, text file and report are from my original submission. Third-party media samples, extracted video frames, lecture templates and unrelated packet captures are not included.
 
 ---
 
-> This project is part of a personal academic archive. It documents a student implementation of a UDP publish–subscribe protocol developed for Computer Networks in 2023; it is not intended to be a production streaming service.
+<sub>[← Back to Computer Networks](../../README.md) · [Year 3](../../../README.md)</sub>

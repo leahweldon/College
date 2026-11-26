@@ -1,11 +1,13 @@
-# Final Project — Transformer-Based Melody Generation
+<sub>[← CSU44061 · Machine Learning](../README.md) · [Year 4](../../README.md)</sub>
 
-**CSU44061 — Machine Learning · Trinity College Dublin · Year 4 · 2024–2025**  
+# Final project · Transformer-based melody generation
+
+**CSU44061 · Machine Learning · Trinity College Dublin · Year 4 · 2024–25**  
 **Python · PyTorch · decoder-only Transformer · symbolic music · MIDI**
 
 This final assignment adapts a character-level GPT teaching model to **generate monophonic symbolic melodies**. It begins with a baseline Transformer trained on a simplified musical alphabet, then explores a larger architecture, different optimisation settings and melody-data augmentation. The project also includes a written discussion of four broader machine-learning topics: ROC analysis, regression limitations, SVM/CNN kernels and cross-validation.
 
-The repository brings together the two model implementations, the original academic report, the course-specific training text and retained musical output. The model architecture derives from teaching code; the assessed contribution is in its application, experimentation and analysis, not a claim to have invented the Transformer.
+The folder contains both model implementations, the submitted report, the course training data and the generated music. The model architecture comes from teaching code; my work is in adapting it to music, the experiments and the analysis.
 
 ## Project at a glance
 
@@ -22,7 +24,7 @@ The repository brings together the two model implementations, the original acade
 | Training iterations | 5,000 | 5,000 |
 | **Validation cross-entropy in the submitted report** | **1.5578** | **1.0093** |
 
-The parameter counts were calculated by instantiating the retained PyTorch architectures with the 14-character source alphabet. The loss values are **historical results recorded in the submitted report**, not results independently reproduced by this archive. They are not a controlled comparison because the recorded experiments used different data preprocessing and evaluation distributions.
+Parameter counts come from instantiating both PyTorch models with the 14-character alphabet. The loss values are the ones **recorded in the submitted report**. They aren't a strictly controlled comparison, because the two experiments used different data preprocessing.
 
 ## Symbolic music representation
 
@@ -42,27 +44,27 @@ The training programs map characters to integer IDs, learn next-token probabilit
 
 The provided dataset had already undergone musical pitch-transposition augmentation. Both runnable scripts read that course-issued file directly; the extended model does **not** apply additional ASCII-character shifts to notes. This keeps the training vocabulary within the intended musical token representation.
 
-The retained experiments use a 90/10 **sequential character-level** training/validation split. Because the source includes augmented and related melodies, this split should not be interpreted as a rigorous song-disjoint generalisation benchmark. A stronger follow-up experiment would group related melodies before splitting, apply training-only augmentation and reserve held-out songs for final evaluation.
+Both experiments use a 90/10 **sequential character-level** training/validation split. Because the data includes augmented and related melodies, this isn't a strict song-disjoint test of generalisation. A stronger follow-up would group related melodies before splitting, apply augmentation to the training set only, and hold out whole songs for final evaluation.
 
 ## Experiments and results
 
 ### Task 1 — Repurposing a GPT model
 
-[`Part1Task1.py`](Part1Task1.py) retains the original 6-layer Transformer configuration. Its only data-specific architectural requirement is a vocabulary sized for the melody corpus rather than natural-language text. The submitted report records an initial train/validation loss of **2.6962 / 2.6865** and final values of **0.4624 / 1.5578**. The gap suggests memorisation or overfitting, although a song-disjoint test was not performed.
+[`Part1Task1.py`](Part1Task1.py) keeps the original 6-layer Transformer configuration. Its only data-specific architectural requirement is a vocabulary sized for the melody corpus rather than natural-language text. The submitted report records an initial train/validation loss of **2.6962 / 2.6865** and final values of **0.4624 / 1.5578**. The gap between training and validation loss points to overfitting.
 
 ### Task 2 — Extending the model
 
 [`Part1Task2.py`](Part1Task2.py) increases depth and model width, uses eight attention heads, introduces GELU activations and increases dropout while lowering the learning rate. The report records an initial train/validation loss of **3.1883 / 3.1878** and final values of **0.9644 / 1.0093**.
 
-The submitted report also describes an extra character-shifting augmentation step. Literal character-code shifts are not valid musical transposition and can introduce symbols outside the note vocabulary. The runnable extended script therefore uses the original course-prepared, musically augmented input directly. **The historical loss figures should not be attributed to the revised input pipeline without rerunning the training experiments.** No trained model checkpoints or logs were retained that would independently establish the originally reported result.
+The submitted report also describes an extra character-shifting augmentation step. Literal character-code shifts are not valid musical transposition and can introduce symbols outside the note vocabulary. The extended script here therefore reads the course's musically augmented input directly, without the character shift. The loss figures above are from the submitted version, which included the shift.
 
-### Retained melody and MIDI output
+### Generated melody and MIDI output
 
-The submission includes a generated 500-character sample, [`myMelody-original.txt`](outputs/myMelody-original.txt), and the historical MIDI rendering [`myConvertedMelody-original.mid`](outputs/myConvertedMelody-original.mid). The text sample has two nonempty lines affected by the character-offset augmentation described in the report.
+The submission includes a generated 500-character sample, [`myMelody-original.txt`](outputs/myMelody-original.txt), and its MIDI rendering [`myConvertedMelody-original.mid`](outputs/myConvertedMelody-original.mid). The text sample has two nonempty lines affected by the character-offset augmentation described in the report.
 
 The conversion utility [`text2midi.py`](text2midi.py) recognises the two offsets, restores a valid sequence and exports the result without silently dropping unrecognised note symbols. The resulting [decoded text](outputs/myMelody-decoded.txt) contains **499 note/rest tokens** (439 sounded notes and 60 rests), plus a melody separator, and is also provided as a [playable MIDI file](outputs/myMelody-decoded.mid).
 
-These rendered outputs derive from the **retained historical sample**, not a newly trained model or a claim of newly measured musical quality. A pitch-class-only sequence also does not express timing, note length, velocity or harmonic context beyond the fixed playback conventions used by the converter.
+Because the tokens only encode pitch class, the MIDI files use fixed note lengths and velocities; timing, dynamics and harmony aren't represented.
 
 ## Written machine-learning analysis
 
@@ -75,7 +77,7 @@ The original 19-page [final-project report](Final-Project-Report.pdf) contains t
 | **2(iii)** | Kernel functions in SVMs versus convolution kernels in CNNs |
 | **2(iv)** | Cross-validation, resampling, generalisation and when ordinary k-fold validation is unsuitable |
 
-The original [assignment questions](Final-Project-Questions.pdf) are retained separately as instructor-authored course material.
+The [assignment questions](Final-Project-Questions.pdf) are included for context; they were written by the lecturer.
 
 ## Running the project
 
@@ -94,9 +96,9 @@ python Part1Task1.py
 python Part1Task2.py
 ```
 
-Both scripts train a model from scratch, print periodic losses and generate a text sequence. **Their default settings are computationally expensive:** the extended model has more than 25 million parameters, and the original scripts select CUDA where available or fall back to CPU. Full 5,000-iteration training has not been rerun for this archive.
+Both scripts train a model from scratch, print periodic losses and generate a text sequence. **Training is computationally expensive:** the extended model has more than 25 million parameters, and the scripts use CUDA where available and fall back to the CPU.
 
-To regenerate the playable MIDI from the retained sample:
+To regenerate the playable MIDI from the generated sample:
 
 ```bash
 python text2midi.py
@@ -108,7 +110,7 @@ For another input file, use:
 python text2midi.py path/to/melody.txt --output path/to/melody.mid --decoded-text path/to/decoded.txt
 ```
 
-The converter requires tokens from the specified symbolic alphabet. It can reverse the unique one- or two-character offsets found in the archived generated sample; it rejects lines that cannot be decoded unambiguously. It is not a general-purpose MIDI transcriber.
+The converter requires tokens from the specified symbolic alphabet. It reverses the one- or two-character offsets found in the generated sample and rejects any line it can't decode unambiguously.
 
 ## Repository contents
 
@@ -136,6 +138,8 @@ Final-Project-Melody-Generation/
 
 The base GPT implementation is adapted from **Andrej Karpathy's** educational [`ng-video-lecture`](https://github.com/karpathy/ng-video-lecture) code, via the teaching materials provided by **Giovanni Di Liberto** for Trinity College Dublin. The melody processing and MIDI conventions originate in the associated course utilities. Attribution and the upstream MIT licence notice are provided in [`THIRD-PARTY-NOTICES.md`](THIRD-PARTY-NOTICES.md).
 
-The input text and assignment brief were distributed through the course and are not claimed as original student-created resources; their separate public redistribution status has not been established. The large underlying third-party MIDI collection, submission declarations and unrelated instructional materials are not included. The report is retained as historical assessment evidence, with its first-page identifying header omitted from the publication copy.
+The training text and assignment brief were provided by the course. The underlying MIDI collection and submission declarations are not included, and the report's first-page header with my details is removed from the published copy.
 
-The source files are arranged for inspection and runnable from this directory. The archive documents an educational experiment and does not represent a trained-model release or a fully reproduced comparison of musical generalisation.
+---
+
+<sub>[← Back to Machine Learning](../README.md) · [Year 4](../../README.md)</sub>
