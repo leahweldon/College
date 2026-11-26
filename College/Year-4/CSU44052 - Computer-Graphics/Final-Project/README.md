@@ -7,11 +7,11 @@ A real-time graphics scene built around **the recognisable outline of Ireland**,
 
 ![Ireland terrain, archived final render](assets/06-final-scene.jpg)
 
-**[Explore the source repository](https://github.com/leahweldon/CSU44052-Computer-Graphics-Final-Project)** · **[Read the four-page academic project report](Final-Project-Report.pdf)** · [Return to Computer Graphics](../README.md)
+**[Read the four-page academic project report](Final-Project-Report.pdf)** · **[See the 2026 rebuild](https://github.com/leahweldon/emerald-isle)** · [Return to Computer Graphics](../README.md)
 
 ## Implemented features
 
-| Subsystem | Evidence in the source repository | Design approach |
+| Subsystem | Source file in the original project | Design approach |
 |---|---|---|
 | Heightmap terrain | `src/terrain.cpp` | Elevation sampling from grayscale heightmap and quad-based mesh construction |
 | Texture mapping | `src/terrain.cpp`, `images/` | Ireland base texture, additional detail texture and image loading through SOIL |
@@ -35,12 +35,12 @@ Additional archived screenshots are retained in [`assets/`](assets/). They are h
 
 ## Implementation and build notes
 
-The [standalone repository](https://github.com/leahweldon/CSU44052-Computer-Graphics-Final-Project) contains the C++ sources, CMake configuration and application textures. Its code uses classic fixed-function OpenGL drawing with compatibility-oriented APIs, GLM for transformations and SOIL for textures. The build was originally configured for a macOS environment with OpenGL/GLUT, GLEW and an externally installed SOIL library.
+The original source code is not published. The build was originally configured for a macOS environment with OpenGL/GLUT, GLEW and an externally installed SOIL library.
 
 ## Academic artefacts and scope
 
 - [Original project report, publication copy](Final-Project-Report.pdf) — four pages, student identifier removed from the title line; other pages preserved.
-- [Project source repository](https://github.com/leahweldon/CSU44052-Computer-Graphics-Final-Project) — canonical implementation and source assets, kept separate to avoid duplicating the application in the College module.
+- [emerald-isle](https://github.com/leahweldon/emerald-isle) — a ground-up rebuild of this project, 2026.
 - [`assets/`](assets/) — original screenshots demonstrating development stages.
 
 This is an **academic graphics project** and portfolio case study, not a maintained rendering engine or a claim of physically realistic simulation. See [module provenance](../PROVENANCE.md) for source provenance, attribution and archive boundaries.
