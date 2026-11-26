@@ -1,7 +1,9 @@
+<sub>[← Year 2](../README.md) · [All years](../../../README.md)</sub>
 
-# STU22005 – Applied Probability II
+# STU22005 · Applied Probability II
 
-Coursework completed for **STU22005 – Applied Probability II** during Year 2 of Computer Science at **Trinity College Dublin**.
+**Trinity College Dublin · Year 2 · 2022–23**  
+**R · sampling distributions · confidence intervals · simulation**
 
 ## Overview
 
@@ -11,7 +13,7 @@ The laboratory work investigates how samples drawn from different probability di
 
 The repository contains three R laboratory exercises, including the datasets used in Lab 1 and accompanying written solutions for Labs 2 and 3. The exercises progress from descriptive statistical analysis to Monte Carlo investigations of sampling distributions and confidence interval coverage.
 
-## Topics Covered
+## Topics covered
 
 - Probability theory and statistical inference
 - Discrete and continuous random variables
@@ -41,9 +43,9 @@ The repository contains three R laboratory exercises, including the datasets use
 - **Statistical Methods:** Descriptive statistics, random sampling, sampling distributions, confidence intervals and Monte Carlo simulation
 - **Techniques:** Reproducible random-number generation, statistical estimation, numerical experimentation and graphical interpretation
 
-## Repository Contents
+## Repository contents
 
-### Laboratory Exercises
+### Laboratory exercises
 
 The laboratory exercises investigate fundamental statistical concepts using R, combining mathematical reasoning with numerical analysis and computational simulation.
 
@@ -53,7 +55,7 @@ The laboratory exercises investigate fundamental statistical concepts using R, c
 | **2 – Sampling Distributions** | [`Lab-02.R`](Labs/Lab-02/Lab-02.R) · [`Lab-02-Solutions.md`](Labs/Lab-02/Lab-02-Solutions.md) | Simulating samples from normal and exponential distributions, investigating sample means and comparing sampling distributions across different sample sizes |
 | **3 – Confidence Intervals** | [`Lab-03.R`](Labs/Lab-03/Lab-03.R) · [`Lab-03-Solutions.md`](Labs/Lab-03/Lab-03-Solutions.md) | Constructing confidence intervals, comparing manual calculations with R functions and evaluating empirical coverage through repeated simulation |
 
-### Lab 1 – Statistical Analysis in R
+### Lab 1 · Statistical analysis in R
 
 Lab 1 introduces practical statistical analysis using R and two supplied CSV datasets.
 
@@ -76,7 +78,7 @@ The laboratory provides the foundation for the simulation-based exercises in sub
 - [`Lab1a.csv`](Labs/Lab-01/Lab1a.csv) — First supplied dataset.
 - [`Lab1b.csv`](Labs/Lab-01/Lab1b.csv) — Second supplied dataset.
 
-### Lab 2 – Sampling Distributions
+### Lab 2 · Sampling distributions
 
 Lab 2 investigates the statistical properties of sample means through repeated random sampling from different probability distributions.
 
@@ -114,7 +116,7 @@ The laboratory demonstrates how repeated sampling can be used to investigate the
 - [`Lab-02.R`](Labs/Lab-02/Lab-02.R) — R implementation of the sampling distribution simulations and visualisations.
 - [`Lab-02-Solutions.md`](Labs/Lab-02/Lab-02-Solutions.md) — Written solutions, mathematical explanations and interpretations of the experimental results.
 
-### Lab 3 – Confidence Intervals
+### Lab 3 · Confidence intervals
 
 Lab 3 explores statistical estimation through the construction and evaluation of confidence intervals for population means.
 
@@ -158,7 +160,7 @@ The exercise illustrates the frequentist interpretation of confidence intervals:
 - [`Lab-03.R`](Labs/Lab-03/Lab-03.R) — R implementation of confidence interval calculations and simulation-based coverage experiments.
 - [`Lab-03-Solutions.md`](Labs/Lab-03/Lab-03-Solutions.md) — Written mathematical solutions and explanations of confidence interval behaviour.
 
-## Running the Laboratory Exercises
+## Running the laboratory exercises
 
 The scripts use base R and do not require additional R package dependencies.
 
@@ -193,19 +195,15 @@ The script performs confidence interval calculations and repeated-sampling exper
 
 The largest coverage experiment involves one million simulated samples and may require additional execution time depending on the machine.
 
-## Academic Context
+## Academic context
 
 **University:** Trinity College Dublin  
 **Course:** Computer Science  
-**Module:** STU22005 – Applied Probability II  
+**Module:** STU22005 · Applied Probability II  
 **Academic Year:** 2022–2023  
 **Year:** 2  
 **Semester:** 2
 
-## Archive Note
-
-The numerical experiments use random sampling and simulation to illustrate statistical concepts. Their conclusions depend on the assumptions of the underlying probability models, and simulation-based estimates are subject to sampling variability.
-
 ---
 
-> This repository is maintained as a personal academic archive. The coursework reflects the concepts studied and computational methods explored during the module.
+<sub>[← Back to Year 2](../README.md) · [All years](../../../README.md)</sub>

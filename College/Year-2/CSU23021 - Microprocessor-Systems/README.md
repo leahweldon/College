@@ -1,7 +1,9 @@
+<sub>[← Year 2](../README.md) · [All years](../../../README.md)</sub>
 
-# CSU23021 – Microprocessor Systems
+# CSU23021 · Microprocessor Systems
 
-Coursework completed for **CSU23021 – Microprocessor Systems** during Year 2 of Computer Science at **Trinity College Dublin**.
+**Trinity College Dublin · Year 2 · 2022–23**  
+**C · ARM assembly · Raspberry Pi Pico (RP2040) · PIO · CMake**
 
 ## Overview
 
@@ -13,9 +15,9 @@ Through ten laboratory exercises and two programming assignments, the coursework
 
 The module culminated in the development of an interactive **Morse Code Learning Game**, created collaboratively using C and ARM assembly for the MAKER-PI-PICO development board.
 
-This repository preserves the laboratory source code, assembly implementations, build configurations, recorded experimental results and assignment files. The collaborative Morse Code project is also maintained as a standalone repository, preserving its original Git history and team contributions.
+This folder contains the lab source code, assembly implementations, build configurations, recorded results and assignment files. The collaborative Morse Code project also has its own repository, with the team's Git history.
 
-## Topics Covered
+## Topics covered
 
 - Microprocessor and microcontroller architecture
 - Raspberry Pi RP2040 architecture
@@ -60,13 +62,13 @@ This repository preserves the laboratory source code, assembly implementations, 
 - **Hardware Interfaces:** GPIO, UART, ADC and PIO
 - **Techniques:** Embedded programming, interrupt handling, processor-level debugging, multicore execution and performance analysis
 
-## Repository Contents
+## Repository contents
 
-### Laboratory Exercises
+### Laboratory exercises
 
 The repository contains ten laboratory exercises exploring microprocessor programming, processor architecture and embedded hardware interaction.
 
-Each laboratory directory preserves its associated source files, CMake configuration and README documentation. Additional recorded results and written analysis are included where available.
+Each laboratory folder contains its source files, CMake configuration and README documentation. Additional recorded results and written analysis are included where available.
 
 | Lab | Files | Focus |
 |---|---|---|
@@ -81,11 +83,11 @@ Each laboratory directory preserves its associated source files, CMake configura
 | **09 – Peripheral Interfaces** | [Lab 09](Labs/lab09/) | ADC-related exercises and programmable I/O |
 | **10 – Embedded Systems Programming** | [Lab 10](Labs/lab10/) | C and ARM assembly source development for the RP2040 |
 
-### Lab 01 – Introduction to Pico Programming
+### Lab 01 · Introduction to Pico programming
 
 Lab 1 introduces the Raspberry Pi Pico development environment and the fundamentals of building and executing embedded C applications.
 
-The archived materials include a C source file, CMake build configuration and a Wokwi circuit configuration.
+The folder includes a C source file, CMake build configuration and a Wokwi circuit configuration.
 
 Key concepts include:
 
@@ -97,7 +99,7 @@ Key concepts include:
 
 **Files:** [`lab01`](Labs/lab01/)
 
-### Lab 02 – Embedded C and Serial Communication
+### Lab 02 · Embedded C and serial communication
 
 Lab 2 continues the development of embedded C applications, introducing additional interaction with the Pico SDK and serial communication configuration.
 
@@ -113,7 +115,7 @@ Key concepts include:
 
 **Files:** [`lab02`](Labs/lab02/)
 
-### Lab 03 – Introduction to ARM Assembly
+### Lab 03 · Introduction to ARM assembly
 
 Lab 3 introduces the integration of C and ARM assembly within a single embedded application.
 
@@ -130,11 +132,11 @@ Key concepts include:
 
 **Files:** [`lab03`](Labs/lab03/)
 
-### Lab 04 – Processor Registers and Debugging
+### Lab 04 · Processor registers and debugging
 
 Lab 4 investigates processor execution at the instruction and register level using the Raspberry Pi Pico hardware development environment.
 
-The retained results include GDB register output, disassembled ARM instructions and written observations.
+The results include GDB register output, disassembled ARM instructions and written observations.
 
 Key concepts include:
 
@@ -151,7 +153,7 @@ The recorded output provides examples of how source-level instructions are repre
 
 **Recorded results:** [`lab04_rslt.txt`](Labs/lab04/lab04_rslt.txt)
 
-### Lab 05 – ARM Assembly and Hardware Control
+### Lab 05 · ARM assembly and hardware control
 
 Lab 5 continues the practical application of ARM assembly alongside C, focusing on embedded programming and hardware interaction.
 
@@ -167,7 +169,7 @@ Key concepts include:
 
 **Files:** [`lab05`](Labs/lab05/)
 
-### Lab 06 – Multicore Processing and Parallel Execution
+### Lab 06 · Multicore processing and parallel execution
 
 Lab 6 investigates the performance characteristics of sequential and parallel computation using the RP2040's dual-core processor.
 
@@ -182,13 +184,13 @@ Key investigations include:
 - Investigating the performance differences between floating-point precisions.
 - Interpreting observed changes in execution time.
 
-The archived results preserve the original measurements and written analysis from the laboratory.
+The results folder holds the original measurements and written analysis.
 
 **Files:** [`lab06`](Labs/lab06/)
 
 **Recorded results:** [`lab06_rslt.txt`](Labs/lab06/lab06_rslt.txt)
 
-### Lab 07 – Cache Memory and Execution Performance
+### Lab 07 · Cache memory and execution performance
 
 Lab 7 examines the effect of cache memory on application execution performance.
 
@@ -209,7 +211,7 @@ The recorded results demonstrate how processor performance can depend on memory 
 
 **Recorded results:** [`lab07_rslt.txt`](Labs/lab07/lab07_rslt.txt)
 
-### Lab 08 – Cache Memory Organisation and Analysis
+### Lab 08 · Cache memory organisation and analysis
 
 Lab 8 investigates the design, organisation and management of processor cache memory.
 
@@ -232,11 +234,11 @@ The written analysis compares the expected behaviour of a short assembly loop wi
 
 **Written analysis:** [`lab08_rslt.md`](Labs/lab08/lab08_rslt.md)
 
-### Lab 09 – Peripheral Interfaces and Programmable I/O
+### Lab 09 · Peripheral interfaces and programmable I/O
 
 Lab 9 includes C, ARM assembly and Programmable I/O source files for the Raspberry Pi Pico.
 
-The retained coursework also references analogue-to-digital conversion and the interpretation of raw ADC readings as floating-point temperature values.
+The coursework also covers analogue-to-digital conversion and the interpretation of raw ADC readings as floating-point temperature values.
 
 Key concepts include:
 
@@ -247,13 +249,13 @@ Key concepts include:
 - Using programmable I/O in embedded applications.
 - Combining C, ARM assembly and PIO source files.
 
-The available repository files preserve the implementation material. A complete original written results document for the ADC calculations was not recovered.
+The written results for the ADC calculations are not included.
 
 **Files:** [`lab09`](Labs/lab09/)
 
-### Lab 10 – Embedded Systems Programming
+### Lab 10 · Embedded systems programming
 
-Lab 10 preserves the final laboratory source files from the module.
+Lab 10 contains the final laboratory source files from the module.
 
 The exercise includes C and ARM assembly implementations alongside the relevant CMake build configuration.
 
@@ -261,7 +263,7 @@ The laboratory contributes to the module's progression from introductory embedde
 
 **Files:** [`lab10`](Labs/lab10/)
 
-### Programming Assignments
+### Programming assignments
 
 The repository also contains two programming assignments developed using C, ARM assembly and the Raspberry Pi Pico SDK.
 
@@ -270,9 +272,9 @@ The repository also contains two programming assignments developed using C, ARM 
 | **Assignment 01** | [`assign01`](Assignments/assign01/) | Embedded application source code combining C and ARM assembly |
 | **Assignment 02** | [`assign02`](Assignments/assign02/) | Morse Code learning game integrating application logic, ARM assembly input handling and PIO-controlled RGB feedback |
 
-The [`Assignments/`](Assignments/) directory preserves the source code and CMake build configurations associated with both assignments.
+The [`Assignments/`](Assignments/) folder contains the source code and CMake build configurations for both assignments.
 
-### Assignment 02 – Morse Code Learning Game
+### Assignment 02 · Morse code learning game
 
 Assignment 2 was developed collaboratively by **Group 14** as an interactive educational game for the MAKER-PI-PICO board.
 
@@ -301,7 +303,7 @@ My documented responsibilities included:
 - Testing integrated implementations across three development versions.
 - Performing code cleanup and contributing implementation documentation.
 
-The original Git history, complete project source code, collaborative report and individual contribution documentation are retained in a separate repository.
+The full source, Git history, group report and individual contribution notes are in a separate repository.
 
 **Standalone project:**
 
@@ -311,9 +313,9 @@ The original Git history, complete project source code, collaborative report and
 
 [CSU23021-GRP14](https://github.com/IngridBustnes/CSU23021-GRP14)
 
-The standalone repository preserves the original team's contributions and development history rather than presenting the collaborative work as an individual implementation.
+The standalone repository keeps the whole team's contributions and history; it was a group project, not individual work.
 
-## Building and Running the Projects
+## Building and running the projects
 
 The laboratory and assignment applications target the Raspberry Pi Pico and require an embedded development environment configured for the RP2040.
 
@@ -328,7 +330,7 @@ The laboratory and assignment applications target the Raspberry Pi Pico and requ
 
 Some laboratory exercises also support simulation using Wokwi, as described in their individual README files.
 
-### Build Configuration
+### Build configuration
 
 The laboratory and assignment directories contain separate CMake configurations.
 
@@ -349,42 +351,28 @@ CSU23021 - Microprocessor-Systems/
 
 The CMake files define project targets, source files and dependencies used by the original Pico development environment.
 
-The archived configurations may depend on the original parent-project structure or SDK setup. Rebuilding individual projects may therefore require adapting the development environment to the original configuration.
+The CMake files expect the original parent-project and Pico SDK layout, so rebuilding a single project means recreating that setup.
 
-### Firmware Generation
+### Firmware generation
 
 When correctly configured, the Pico build system can generate firmware outputs such as `.elf` and `.uf2` files.
 
 A `.uf2` image can be transferred to a Raspberry Pi Pico using its USB mass-storage bootloader.
 
-Generated binaries, downloaded SDK files and intermediate build outputs are excluded from this module repository to keep the archive focused on source code and reproducible project configuration.
+Generated binaries, SDK files and build outputs are not included.
 
 ### Verification
 
-The archived laboratory results contain recorded measurements, debugging output and written analysis from the original coursework.
+The laboratory results folders contain the measurements, debugging output and written analysis recorded during the labs.
 
-The preserved results should be understood as historical coursework evidence rather than newly reproduced benchmark measurements.
-
-## Academic Context
+## Academic context
 
 **University:** Trinity College Dublin  
 **Course:** Computer Science  
-**Module:** CSU23021 – Microprocessor Systems  
+**Module:** CSU23021 · Microprocessor Systems  
 **Academic Year:** 2022–2023  
 **Year:** 2
 
-## Archive Note
-
-This repository preserves the recovered source code, build configurations, laboratory documentation and experimental results associated with CSU23021 – Microprocessor Systems.
-
-The material has been organised into ten laboratory directories and two assignment directories, retaining the original C, ARM assembly and PIO implementations where available.
-
-Historical laboratory results and written answers have been preserved alongside their corresponding source files.
-
-The original development environment included the Raspberry Pi Pico SDK, supporting applications and generated build files. These dependencies and build artifacts have been excluded from the module archive to avoid unnecessary duplication.
-
-The Group 14 Morse Code Learning Game is also maintained as a standalone project, preserving the original collaborative Git history, team attribution and supporting documentation.
-
 ---
 
-> This repository is maintained as a personal academic archive. The coursework reflects the concepts studied, technical implementations developed and experimental methods explored during the module.
+<sub>[← Back to Year 2](../README.md) · [All years](../../../README.md)</sub>

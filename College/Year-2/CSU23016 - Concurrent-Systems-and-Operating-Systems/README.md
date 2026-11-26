@@ -1,7 +1,9 @@
+<sub>[← Year 2](../README.md) · [All years](../../../README.md)</sub>
 
-# CSU23016 – Concurrent Systems and Operating Systems
+# CSU23016 · Concurrent Systems and Operating Systems
 
-Coursework completed for **CSU23016 – Concurrent Systems and Operating Systems** during Year 2 of Computer Science at **Trinity College Dublin**.
+**Trinity College Dublin · Year 2 · 2022–23**  
+**C · POSIX threads · Promela · SPIN model checking**
 
 ## Overview
 
@@ -11,7 +13,7 @@ The practical work introduced concurrent programming using POSIX threads in C, t
 
 Through three practical exercises, the coursework demonstrates the challenges of nondeterministic execution, the need for correct synchronisation and the use of model checking to reason about concurrent system behaviour.
 
-## Topics Covered
+## Topics covered
 
 - Operating systems and concurrent execution
 - Processes and threads
@@ -40,9 +42,9 @@ Through three practical exercises, the coursework demonstrates the challenges of
 - **Environment:** Unix-like command-line environment
 - **Concepts:** Multithreading, shared-memory synchronisation, nondeterministic execution and concurrent system verification
 
-## Repository Contents
+## Repository contents
 
-### Practical Exercises
+### Practical exercises
 
 The repository contains three practical exercises covering multithreaded programming, synchronisation and formal modelling.
 
@@ -52,7 +54,7 @@ The repository contains three practical exercises covering multithreaded program
 | **2 – Thread Synchronisation** | [`practical2.c`](Practicals/Practical-02/practical2.c) · [`cond.c`](Practicals/Practical-02/cond.c) · [`1to10.txt`](Practicals/Practical-02/1to10.txt) · [`1to20.txt`](Practicals/Practical-02/1to20.txt) | Coordinating concurrent execution using synchronisation mechanisms |
 | **3 – Formal Model Checking** | [`pthreads.pml`](Practicals/Practical-03/pthreads.pml) · [`writer-and-readers.pml`](Practicals/Practical-03/writer-and-readers.pml) | Modelling and analysing concurrent behaviour using Promela and SPIN |
 
-### Practical 1 – POSIX Threads and Race Conditions
+### Practical 1 · POSIX threads and race conditions
 
 Practical 1 introduces multithreaded execution using POSIX threads in C.
 
@@ -66,14 +68,14 @@ Key concepts include:
 - Understanding how unsynchronised access can produce race conditions.
 - Examining recorded program output to identify differences between executions.
 
-The archived execution log provides an example of the behaviour observed during the practical.
+The execution log shows the behaviour observed during the practical.
 
 **Files:**
 
 - [`sumofhellos.c`](Practicals/Practical-01/sumofhellos.c) — C source code for the multithreaded program.
 - [`p1.log`](Practicals/Practical-01/p1.log) — Recorded execution output.
 
-### Practical 2 – Thread Synchronisation
+### Practical 2 · Thread synchronisation
 
 Practical 2 explores synchronisation and coordination between concurrently executing threads.
 
@@ -97,7 +99,7 @@ The practical includes two text datasets that can be used to exercise the progra
 - [`1to10.txt`](Practicals/Practical-02/1to10.txt) — Input dataset containing values from 1 to 10.
 - [`1to20.txt`](Practicals/Practical-02/1to20.txt) — Input dataset containing values from 1 to 20.
 
-### Practical 3 – Concurrent System Modelling with SPIN
+### Practical 3 · Concurrent system modelling with SPIN
 
 Practical 3 introduces formal modelling and verification of concurrent systems using Promela and the SPIN model checker.
 
@@ -119,7 +121,7 @@ Unlike conventional testing, which observes selected executions, model checking 
 - [`pthreads.pml`](Practicals/Practical-03/pthreads.pml) — Promela model associated with the threading exercises.
 - [`writer-and-readers.pml`](Practicals/Practical-03/writer-and-readers.pml) — Promela model exploring reader-writer concurrency.
 
-## Running the Practical Exercises
+## Running the practical exercises
 
 The C practicals require a compiler with POSIX threads support. The Promela models require SPIN.
 
@@ -163,20 +165,16 @@ spin writer-and-readers.pml
 
 Further verification may be performed with SPIN's verification workflow, depending on the properties being investigated.
 
-## Academic Context
+## Academic context
 
 **University:** Trinity College Dublin  
 **Course:** Computer Science  
-**Module:** CSU23016 – Concurrent Systems and Operating Systems  
+**Module:** CSU23016 · Concurrent Systems and Operating Systems  
 **Academic Year:** 2022–2023  
 **Year:** 2
 
-## Archive Note
-
-This repository preserves the recovered source code, input datasets and execution evidence associated with the three practical exercises.
-
-Generated binaries, intermediate SPIN verification files and duplicate source archives have been excluded to keep the repository focused on readable, reproducible source material.
+Generated binaries and intermediate SPIN verification files are not included.
 
 ---
 
-> This repository is maintained as a personal academic archive. The coursework reflects the concepts studied and practical techniques explored during the module.
+<sub>[← Back to Year 2](../README.md) · [All years](../../../README.md)</sub>

@@ -1,7 +1,9 @@
+<sub>[← Year 2](../README.md) · [All years](../../../README.md)</sub>
 
-# STU22004 – Applied Probability I
+# STU22004 · Applied Probability I
 
-Coursework completed for **STU22004 – Applied Probability I** during Year 2 of Computer Science at **Trinity College Dublin**.
+**Trinity College Dublin · Year 2 · 2022–23**  
+**R · Excel · Monte Carlo simulation · probabilistic modelling**
 
 ## Overview
 
@@ -11,7 +13,7 @@ The coursework explores probability distributions, random variables, expected va
 
 The repository contains three laboratory workbooks and a group-project report, alongside the R implementation and mathematical workings for my individual contribution.
 
-## Topics Covered
+## Topics covered
 
 - Probability theory and statistical modelling
 - Discrete random variables and probability distributions
@@ -33,9 +35,9 @@ The repository contains three laboratory workbooks and a group-project report, a
 - **Testing and Analysis:** Spreadsheet calculations, Monte Carlo experiments and analytical probability calculations
 - **Techniques:** Random sampling, simulation, statistical estimation and mathematical modelling
 
-## Repository Contents
+## Repository contents
 
-### Laboratory Exercises
+### Laboratory exercises
 
 | Lab | Workbook | Focus |
 |---|---|---|
@@ -43,7 +45,7 @@ The repository contains three laboratory workbooks and a group-project report, a
 | 2 – Applied Probability | [`ST2004_lab2.xlsx`](Labs/Lab-02/ST2004_lab2.xlsx) | Applied probability exercises and numerical calculations |
 | 3 – Applied Probability | [`ST2004_lab3.xlsx`](Labs/Lab-03/ST2004_lab3.xlsx) | Probability modelling and spreadsheet-based problem solving |
 
-### Group Project – Monte Carlo Simulation
+### Group project · Monte Carlo simulation
 
 The group project investigated four probability problems through mathematical analysis and computational experimentation:
 
@@ -60,7 +62,7 @@ The project was completed collaboratively, with individual responsibility for di
 | Question 3 – R Simulation | [`Gamblers-Ruin-Simulation.R`](Group-Project/Question-03/Gamblers-Ruin-Simulation.R) | My Monte Carlo implementation of the gambler's ruin experiment |
 | Question 3 – Mathematical Analysis | [`Question-3-Working.docx`](Group-Project/Question-03/Question-3-Working.docx) | Supporting mathematical reasoning and written analysis for my assigned question |
 
-#### Individual Contribution - Gambler's Ruin
+#### Individual contribution · Gambler's ruin
 
 My contribution focused on a fair-coin gambling process in which a player begins with $20 and wins or loses $10 per flip, continuing until their balance reaches either $0 or $100.
 
@@ -71,20 +73,18 @@ The investigation combined mathematical reasoning with an R-based Monte Carlo si
 
 The theoretical probability of reaching the target is 0.2. The original simulation used 100,000 repeated games to estimate the relevant probabilities and compare the results with mathematical expectations.
 
-The original coursework implementation and written analysis are preserved in the [`Question-03/`](Group-Project/Question-03/) directory.
+My implementation and written analysis are in the [`Question-03/`](Group-Project/Question-03/) directory.
 
-## Academic Context
+## Academic context
 
 **University:** Trinity College Dublin  
 **Course:** Computer Science  
-**Module:** STU22004 – Applied Probability I  
+**Module:** STU22004 · Applied Probability I  
 **Academic Year:** 2022–2023  
 **Year:** 2
 
-## Archive Note
-
-The laboratory workbooks and group-project materials are retained as part of the original coursework archive. The group report credits the individual contributors, and the separate Question 3 files identify my own work.
+The group report credits each contributor, and the Question 3 files are my own work.
 
 ---
 
-> This repository is maintained as a personal academic archive. The coursework reflects the concepts studied and implementations developed during the module.
+<sub>[← Back to Year 2](../README.md) · [All years](../../../README.md)</sub>

@@ -35,10 +35,10 @@ A stack-based bench calculator with infix-to-postfix conversion, plus bit-vector
 <sub><a href="CSU22014%20-%20Systems-Programming-I/README.md">Write-up</a></sub>
 </td>
 <td width="50%" valign="top">
-<a href="CSU2013%20-%20Software-Engineering-Project-I/README.md"><img src="../../assets/years/y2-mersus.png" alt="VR Training Analytics for Mersus Technologies"></a>
+<a href="CSU22013%20-%20Software-Engineering-Project-I/README.md"><img src="../../assets/years/y2-mersus.png" alt="VR Training Analytics for Mersus Technologies"></a>
 <br><b>VR Training Analytics for Mersus Technologies</b><br>
 Front-end developer on a React dashboard that turns interaction data captured in a Unity VR environment into visual analytics, built for an industry client.<br>
-<sub><a href="CSU2013%20-%20Software-Engineering-Project-I/README.md">Write-up</a></sub>
+<sub><a href="CSU22013%20-%20Software-Engineering-Project-I/README.md">Write-up</a></sub>
 </td>
 </tr>
 </table>
@@ -49,7 +49,7 @@ Front-end developer on a React dashboard that turns interaction data captured in
 
 | Module | What I did |
 |---|---|
-| **[CSU2013 · Software Engineering Project I](CSU2013%20-%20Software-Engineering-Project-I/README.md)** | Front-end developer on a VR training analytics dashboard for Mersus Technologies, an industry client |
+| **[CSU22013 · Software Engineering Project I](CSU22013%20-%20Software-Engineering-Project-I/README.md)** | Front-end developer on a VR training analytics dashboard for Mersus Technologies, an industry client |
 | **[CSU22011 · Algorithms and Data Structures I](CSU22011%20-%20Algorithms-and-Data-Structures-I/README.md)** | Java assignments on collinear points, a generic doubly linked list and binary search trees |
 | **[CSU22012 · Algorithms and Data Structures II](CSU22012%20-%20Algorithms-and-Data-Structures-II/README.md)** | Sorting experiments and testing in Java, plus a standalone Zebra Puzzle constraint solver |
 | **[CSU22014 · Systems Programming I](CSU22014%20-%20Systems-Programming-I/README.md)** | Pointers, dynamic memory and data structures in C, including a stack-based calculator, Bloom filters and hash tables |

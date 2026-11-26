@@ -1,7 +1,9 @@
+<sub>[← Year 2](../README.md) · [All years](../../../README.md)</sub>
 
-# CSU22041 – Information Management I
+# CSU22041 · Information Management I
 
-Coursework completed for **CSU22041 – Information Management I** during Year 2 of Computer Science at **Trinity College Dublin**.
+**Trinity College Dublin · Year 2 · 2022–23**  
+**UML · XML · XQuery · RDF · requirements analysis**
 
 ## Overview
 
@@ -9,11 +11,11 @@ This module developed an understanding of information management and information
 
 The coursework introduced Unified Modeling Language (UML) for analysing system requirements and representing software behaviour and structure, alongside XML, XQuery and foundational Semantic Web concepts for working with structured and interconnected information.
 
-The repository preserves a collaborative UML design project undertaken in October 2022, in which Group 28 designed a conceptual information-management system for a local sports club. The project explores membership registration, referee applications, identity verification, payment processing, training participation and club administration through use-case, class and activity diagrams.
+The main piece of work is a collaborative UML design project from October 2022, in which Group 28 designed a conceptual information-management system for a local sports club. The project explores membership registration, referee applications, identity verification, payment processing, training participation and club administration through use-case, class and activity diagrams.
 
-The original group report and my individual registration activity diagram are retained alongside supporting documentation describing the system design, registration workflow and division of work.
+The group report and my individual registration activity diagram are included, with documentation describing the system design, registration workflow and division of work.
 
-## Topics Covered
+## Topics covered
 
 - Information management and information-system design
 - Requirements analysis, domain modelling and system specification
@@ -39,9 +41,9 @@ The original group report and my individual registration activity diagram are re
 - **Documentation:** Google Docs, Google Slides and PDF
 - **Techniques:** Requirements analysis, use-case modelling, class modelling, activity modelling, workflow design and system evaluation
 
-## Repository Contents
+## Repository contents
 
-### Group Project – Local Sports Club Management System
+### Group project · Local sports club management system
 
 The group project involved analysing the requirements of a local sports club and designing a conceptual information-management system to support its principal administrative and operational processes.
 
@@ -56,17 +58,17 @@ The group developed complementary UML models to describe the system from differe
 
 The group also investigated ethical considerations and evaluated the strengths and limitations of its system models.
 
-#### Project Files
+#### Project files
 
 | Resource | Files | Description |
 |---|---|---|
 | Group UML Design Report | [`Group-28-UML-Design-Report.pdf`](Group-Project/Reports/Group-28-UML-Design-Report.pdf) | Original collaborative report containing background research, ethical considerations, UML diagrams, workflow explanations, design evaluation and individual contributions |
 | Registration Activity Diagram | [`Registration-Activity-Diagram.jpeg`](Group-Project/UML/Registration-Activity-Diagram.jpeg) | Original UML activity diagram representing the online registration process, developed as my principal individual contribution |
-| Project Overview | [`Group-28-Project-Overview.md`](Group-Project/Documentation/Group-28-Project-Overview.md) | Retrospective documentation summarising the application domain, project objectives and proposed information system |
+| Project Overview | [`Group-28-Project-Overview.md`](Group-Project/Documentation/Group-28-Project-Overview.md) | Summary of the application domain, project objectives and proposed information system |
 | Registration Workflow | [`Registration-Workflow.md`](Group-Project/Documentation/Registration-Workflow.md) | Supporting explanation of the registration process, including its principal stages, conditional branches and stakeholder responsibilities |
-| Contributions and Provenance | [`Contributions-and-Provenance.md`](Group-Project/Documentation/Contributions-and-Provenance.md) | Documentation distinguishing the original collaborative coursework, individual contributions and subsequently prepared archive materials |
+| Contributions and Provenance | [`Contributions-and-Provenance.md`](Group-Project/Documentation/Contributions-and-Provenance.md) | Who did what in the group project, and which documents were added later |
 
-#### Individual Contribution – Online Registration Activity Diagram
+#### Individual contribution · Online registration activity diagram
 
 My principal contribution focused on designing a UML activity diagram for a local sports club's **online registration system**.
 
@@ -109,7 +111,7 @@ The original group report attributes the following responsibilities to me:
 
 The remaining system diagrams and project components were developed collaboratively, with the contributions of individual group members recorded in the original report.
 
-#### Design Evaluation
+#### Design evaluation
 
 The original group report discussed both the strengths and limitations of the proposed information system and its UML representations.
 
@@ -132,19 +134,17 @@ The original group report discussed both the strengths and limitations of the pr
 
 These observations formed part of the project's critical evaluation and highlighted the practical trade-offs involved in modelling a complex information system.
 
-## Academic Context
+## Academic context
 
 **University:** Trinity College Dublin  
 **Course:** Computer Science  
-**Module:** CSU22041 – Information Management I  
+**Module:** CSU22041 · Information Management I  
 **Academic Year:** 2022–2023  
 **Year:** 2  
 **Semester:** 1
 
-## Archive Note
-
-The Group 28 UML Design Report and Registration Activity Diagram are preserved as historical coursework from October 2022. The report documents the group's collaborative work and identifies the individual contributions of its members.
+The group report credits each member's contribution.
 
 ---
 
-> This repository is maintained as a personal academic archive. The coursework reflects the concepts studied and designs developed during the module.
+<sub>[← Back to Year 2](../README.md) · [All years](../../../README.md)</sub>

@@ -1,6 +1,9 @@
-# CSU22014 – Systems Programming I
+<sub>[← Year 2](../README.md) · [All years](../../../README.md)</sub>
 
-Coursework completed for **CSU22014 – Systems Programming I** during Year 2 of Computer Science at **Trinity College Dublin**.
+# CSU22014 · Systems Programming I
+
+**Trinity College Dublin · Year 2 · 2022–23**  
+**C · GCC · Make · pointers · dynamic memory · hashing**
 
 ## Overview
 
@@ -8,7 +11,7 @@ This module developed practical skills in systems programming with C, focusing o
 
 The repository contains four laboratory exercises and a string-list exam exercise, organised alongside their supporting source files, header files, test harnesses and build instructions.
 
-## Topics Covered
+## Topics covered
 
 - C programming, pointers and dynamic memory management
 - Linked lists and dynamically allocated data structures
@@ -28,9 +31,9 @@ The repository contains four laboratory exercises and a string-list exam exercis
 - **Testing:** C test drivers, supplied input/output fixtures and regression tests
 - **Techniques:** Dynamic memory allocation, pointer manipulation, bitwise operations, hashing and data-structure implementation
 
-## Repository Contents
+## Repository contents
 
-### Laboratory Exercises
+### Laboratory exercises
 
 | Lab | Source and tests | Focus |
 |---|---|---|
@@ -39,26 +42,22 @@ The repository contains four laboratory exercises and a string-list exam exercis
 | 3 – Bit Vector Sets and Bloom Filters | [`Bit-Vector-Sets-and-Bloom-Filters/`](Labs/Bit-Vector-Sets-and-Bloom-Filters/) | Integer set operations using bit vectors and probabilistic membership testing using Bloom filters |
 | 4 – Hash Tables | [`Hash-Tables/`](Labs/Hash-Tables/) | String-set hash tables using linked-list buckets for collision handling, lookup, insertion and removal |
 
-### Exam Exercise
+### Exam exercise
 
 | Exercise | Source and tests | Focus |
 |---|---|---|
 | String List | [`String-List-Exam-Exercise/`](Exam/String-List-Exam-Exercise/) | Linked-list string representation, including construction, copying, concatenation, reversal, substring searching and memory management |
 
-Each exercise is organised in its own directory, with supporting documentation and available tests retained alongside the implementation.
+Each exercise is organised in its own directory, with its own documentation and tests alongside the implementation.
 
-## Academic Context
+## Academic context
 
 **University:** Trinity College Dublin  
 **Course:** Computer Science  
-**Module:** CSU22014 – Systems Programming I  
+**Module:** CSU22014 · Systems Programming I  
 **Academic Year:** 2022–2023  
 **Year:** 2
 
-## Archive Note
-
-Individual exercise READMEs document compilation instructions, test coverage and any relevant implementation details.
-
 ---
 
-> This repository is maintained as a personal academic archive. The coursework reflects the concepts studied and implementations developed during the module.
+<sub>[← Back to Year 2](../README.md) · [All years](../../../README.md)</sub>

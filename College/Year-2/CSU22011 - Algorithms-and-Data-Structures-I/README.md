@@ -1,6 +1,9 @@
-# CSU22011 – Algorithms and Data Structures I
+<sub>[← Year 2](../README.md) · [All years](../../../README.md)</sub>
 
-Coursework completed for **CSU22011 – Algorithms and Data Structures I** during Year 2 of Computer Science at **Trinity College Dublin**.
+# CSU22011 · Algorithms and Data Structures I
+
+**Trinity College Dublin · Year 2 · 2022–23**  
+**Java · JUnit · linked lists · binary search trees**
 
 ## Overview
 
@@ -8,7 +11,7 @@ This module developed skills in algorithm design, data structures and testing th
 
 The repository presents the Java implementations alongside the corresponding test classes, organised by assignment.
 
-## Topics Covered
+## Topics covered
 
 - Algorithm design and comparative approaches to a problem
 - Searching and the use of binary search
@@ -25,7 +28,7 @@ The repository presents the Java implementations alongside the corresponding tes
 - **Testing:** Java test classes using JUnit
 - **Methods:** Algorithm implementation, data-structure operations and functional testing
 
-## Repository Contents
+## Repository contents
 
 | Assignment | Java files | Focus |
 |---|---|---|
@@ -33,19 +36,17 @@ The repository presents the Java implementations alongside the corresponding tes
 | **2 – Doubly Linked List** | [`DoublyLinkedList.java`](Assignments/Assignment-02-Doubly-Linked-List/DoublyLinkedList.java) · [`DoublyLinkedListTest.java`](Assignments/Assignment-02-Doubly-Linked-List/DoublyLinkedListTest.java) | Generic doubly linked list operations, including insertion, removal, reversal, stacks and queues |
 | **3 – Binary Search Tree** | [`BST.java`](Assignments/Assignment-03-Binary-Search-Tree/BST.java) · [`BSTTest.java`](Assignments/Assignment-03-Binary-Search-Tree/BSTTest.java) | Ordered key-value storage, tree operations, deletion and median selection |
 
-## Academic Context
+## Academic context
 
 **University:** Trinity College Dublin  
 **Course:** Computer Science  
-**Module:** CSU22011 – Algorithms and Data Structures I  
+**Module:** CSU22011 · Algorithms and Data Structures I  
 **Academic Year:** 2022–2023  
 **Year:** 2  
 **Semester:** 1
 
-## Archive Note
-
-The files may require an appropriate JUnit dependency to run the tests.
+The tests need JUnit on the classpath to run.
 
 ---
 
-> This repository is maintained as a personal academic archive. The coursework reflects the concepts studied and implementations developed during the module.
+<sub>[← Back to Year 2](../README.md) · [All years](../../../README.md)</sub>
