@@ -1,6 +1,8 @@
-# CS7NS5 - Security & Privacy
+<sub>[← Year 5](../README.md) · [All years](../../../README.md)</sub>
 
-**Trinity College Dublin · Integrated Master's in Computer Science · Year 5 · 2025–2026**
+# CS7NS5 · Security and Privacy
+
+**Trinity College Dublin · Year 5 · 2025–26**  
 
 **Threat Modelling · Adversarial ML · Supply-Chain Security · Privacy Engineering · GDPR · EU AI Act**
 
@@ -78,9 +80,9 @@ CS7NS5 - Security-and-Privacy/
 
 ---
 
-## Academic Context
+## Academic context
 
-**Module:** CS7NS5 - Security & Privacy  
+**Module:** CS7NS5 · Security and Privacy  
 **Institution:** Trinity College Dublin  
 **Programme:** Integrated Master's in Computer Science  
 **Academic Year:** 2025–2026  
@@ -88,4 +90,8 @@ CS7NS5 - Security-and-Privacy/
 
 The assignment is individual work, submitted in April 2026. Lecture material, past papers and other course documents are not included.
 
-For further details, see [Provenance and Attribution](PROVENANCE.md).
+For further details, see [Provenance and attribution](PROVENANCE.md).
+
+---
+
+<sub>[← Back to Year 5](../README.md) · [All years](../../../README.md)</sub>
