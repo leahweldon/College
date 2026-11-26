@@ -8,10 +8,6 @@
   .global fp_enc
 
 @ CSU11022 Assignment 6 - IEEE-754 decomposition and encoding
-@ Restored/corrected in 2026 from Leah's 2022 implementation and the original
-@ assignment interface. The representation used by the assignment treats the
-@ returned fraction as a signed fixed-point value with the radix point between
-@ bits 22 and 23.
 
 @ Obtain the unbiased exponent of a normal IEEE-754 single-precision value.
 @ R0: IEEE-754 bit pattern
