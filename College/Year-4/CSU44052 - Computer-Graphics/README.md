@@ -34,7 +34,7 @@ The project brings together techniques explored throughout the module, with part
 
 The project uses a lightweight, fixed-function OpenGL rendering approach. Its shadow is a visual approximation rather than calculated shadow mapping, while its rain effect uses simple particle motion rather than a physically accurate weather simulation.
 
-**[Explore the Final Project](Final-Project/README.md)** · **[View the C++ Source Code](https://github.com/leahweldon/CSU44052-Computer-Graphics-Final-Project)** · **[Read the Project Report](Final-Project/Final-Project-Report.pdf)**
+**[Explore the Final Project](Final-Project/README.md)** · **[Read the Project Report](Final-Project/Final-Project-Report.pdf)** · **[See the 2026 rebuild](https://github.com/leahweldon/emerald-isle)**
 
 ### Development and Visual Progression
 
@@ -130,7 +130,7 @@ CSU44052 - Computer-Graphics/
 
 Each laboratory directory contains a dedicated README, retained C++ and shader source files, original build configuration for reference and a `media/` directory containing visual evidence of the exercise.
 
-The final project's application code, CMake configuration and runtime assets are maintained in the separate [Toward a Futuristic Emerald Isle repository](https://github.com/leahweldon/CSU44052-Computer-Graphics-Final-Project).
+The final project's original source code is not published; the report and screenshots here document it. I'm rebuilding the project from the ground up in a separate public repository, [emerald-isle](https://github.com/leahweldon/emerald-isle).
 
 ---
 
@@ -148,7 +148,7 @@ The final terrain project uses OpenGL with GLUT, GLEW, GLM and SOIL for texture 
 
 The laboratory source is preserved for technical inspection and is not presented as a self-contained release. Some examples require course-provided dependencies or external assets that are not included in this repository.
 
-For the final application, consult the [standalone project's documentation](https://github.com/leahweldon/CSU44052-Computer-Graphics-Final-Project) for its implementation and build requirements.
+For the rebuilt version of the final project, see [emerald-isle](https://github.com/leahweldon/emerald-isle).
 
 ---
 

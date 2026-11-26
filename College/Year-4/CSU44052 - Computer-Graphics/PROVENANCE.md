@@ -20,15 +20,13 @@ The source files reflect work developed within the university's teaching environ
 
 ### Final project — Toward a Futuristic Emerald Isle
 
-The final project is an individually developed OpenGL terrain-visualisation application inspired by the Irish landscape.
+The final project is an individually submitted OpenGL terrain-visualisation application inspired by the Irish landscape.
 
 Its implementation brings together heightmap-based terrain generation, multi-texturing, a skybox, animated water, particle-based rain, interactive camera navigation and dynamic lighting.
 
-The complete application is maintained separately:
+The original source code is not published. This module archive provides the project report, development screenshots and technical context.
 
-**[Toward a Futuristic Emerald Isle — Source Repository](https://github.com/leahweldon/CSU44052-Computer-Graphics-Final-Project)**
-
-This module archive provides the accompanying project report, development screenshots and technical context, with the standalone repository serving as the primary location for the C++ implementation.
+A ground-up rebuild is in a separate public repository: **[emerald-isle](https://github.com/leahweldon/emerald-isle)**.
 
 ## Source Materials and Dependencies
 
@@ -66,6 +64,6 @@ Performance observations in the original report describe the historical coursewo
 
 This repository prioritises original technical work, useful supporting evidence and clear attribution.
 
-Generated binaries, build caches, IDE-specific files, duplicate archives, lecture materials and unnecessary third-party distributions have been excluded to keep the repository focused and maintainable.
+Generated binaries, build caches, IDE-specific files, lecture materials and unnecessary third-party distributions have been excluded to keep the repository focused and maintainable.
 
 The archive is published as a record of academic development and practical graphics programming experience, with authorship, dependencies and technical limitations documented transparently.
