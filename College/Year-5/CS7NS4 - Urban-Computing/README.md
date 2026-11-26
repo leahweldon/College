@@ -1,19 +1,20 @@
+<sub>[← Year 5](../README.md) · [All years](../../../README.md)</sub>
 
-# CS7NS4 - Urban Computing
+# CS7NS4 · Urban Computing
 
-**Trinity College Dublin | M.C.S. Computer Science | Year 5 | 2025–2026**
+**Trinity College Dublin · Year 5 · 2025–26**  
 
 **Vue 3 · TypeScript · Firebase · Geospatial Analytics · Mobile Sensing · Data Visualisation**
 
 Exploring how data can be collected, integrated and analysed to better understand urban environments.
 
-This repository contains four assignments completed for **CS7NS4 - Urban Computing**, progressing from the investigation of smart-city systems to the development of a browser-based urban sensing and mobility analytics application.
+This module covers four assignments for **CS7NS4 Urban Computing**, progressing from the investigation of smart-city systems to the development of a browser-based urban sensing and mobility analytics application.
 
 The central engineering project, **Urban Data Logger**, evolves across three assignments: capturing smartphone sensor readings, integrating weather and cloud storage, and developing an interactive analytics dashboard.
 
 ---
 
-## Featured Project - Urban Data Logger
+## Featured project: Urban Data Logger
 
 [![Urban Data Logger — Mobility Analytics Dashboard](04-Urban-Mobility-Analytics/assets/dashboard-metrics.jpg)](04-Urban-Mobility-Analytics/README.md)
 
@@ -25,7 +26,7 @@ Built using **Vue 3 and TypeScript**, it combines smartphone geolocation and mot
 
 The final iteration transforms individual sensor readings into session-level statistics, annotated movement events, visualisations and summary insights.
 
-### Key Features
+### Key features
 
 | Area | Implementation |
 |---|---|
@@ -39,13 +40,13 @@ The final iteration transforms individual sensor readings into session-level sta
 | **Mobility dashboard** | Interactive charts, route visualisation, session summaries and event lists |
 | **Data export** | CSV export for recorded sensor measurements |
 
-The analytics use explicit rules and thresholds to explore movement patterns. Their risk classifications and driving-style indicators are **educational heuristics**, not independently validated measures of transport or driver safety.
+The analytics use explicit rules and thresholds to explore movement patterns; the risk and driving-style indicators are rule-based heuristics rather than validated safety measures.
 
-**[Explore the Final Application](04-Urban-Mobility-Analytics/README.md)** · **[View the Analysis Engine](04-Urban-Mobility-Analytics/app/src/analysis.ts)** · **[View the Dashboard Implementation](04-Urban-Mobility-Analytics/app/src/Dashboard.vue)**
+**[Explore the final application](04-Urban-Mobility-Analytics/README.md)** · **[View the analysis engine](04-Urban-Mobility-Analytics/app/src/analysis.ts)** · **[View the dashboard implementation](04-Urban-Mobility-Analytics/app/src/Dashboard.vue)**
 
 ---
 
-## Coursework Portfolio
+## Coursework
 
 The four assignments combine urban computing research with practical data engineering and application development.
 
@@ -56,7 +57,7 @@ The four assignments combine urban computing research with practical data engine
 | **[03 — Cloud Data Ingestion](03-Cloud-Data-Ingestion/README.md)** | Real-time database integration, session storage and weather observations | Firebase-connected application and data-flow diagrams |
 | **[04 — Urban Mobility Analytics](04-Urban-Mobility-Analytics/README.md)** | Geospatial computation, event detection and interactive dashboards | Final application, analysis engine and visual evidence |
 
-### Assignment 01 - Copenhagen Smart-City Case Study
+### Assignment 01 · Copenhagen smart-city case study
 
 An investigation of Copenhagen's smart-city initiatives, examining the relationship between urban infrastructure, sustainability, data collection and public services.
 
@@ -64,13 +65,13 @@ The collaborative study considers initiatives in urban mobility, energy, waste m
 
 **Deliverables:**
 
-- [Group 9 Research Report — 12 pages](01-Smart-City-Case-Study/Copenhagen-Smart-City-Case-Study-Group-9.pdf)
-- [Group 9 Presentation — 9 slides](01-Smart-City-Case-Study/Copenhagen-Smart-City-Presentation-Group-9.pdf)
-- [Research Overview and Attribution](01-Smart-City-Case-Study/README.md)
+- [Group 9 research report (12 pages)](01-Smart-City-Case-Study/Copenhagen-Smart-City-Case-Study-Group-9.pdf)
+- [Group 9 presentation (9 slides)](01-Smart-City-Case-Study/Copenhagen-Smart-City-Presentation-Group-9.pdf)
+- [Research overview and attribution](01-Smart-City-Case-Study/README.md)
 
-This was a collaborative investigation by six students. The work is credited to the group rather than represented as an individual research project.
+This was a six-person group project; all contributors are credited in the assignment folder.
 
-### Assignment 02 - Mobile Sensor Data Collection
+### Assignment 02 · Mobile sensor data collection
 
 The first Urban Data Logger implementation establishes a browser-based sensor acquisition and visualisation workflow.
 
@@ -80,15 +81,15 @@ Using the **Geolocation** and **DeviceMotion** APIs, the application captures lo
 
 **Technical focus:** Browser permissions, sampling intervals, asynchronous sensor events, data structures, charts, mapping and local export.
 
-[Explore Assignment 02](02-Sensor-Data-Collection/README.md) · [Review the Data Schema](02-Sensor-Data-Collection/DATA-SCHEMA.md)
+[Explore Assignment 02](02-Sensor-Data-Collection/README.md) · [Review the data schema](02-Sensor-Data-Collection/DATA-SCHEMA.md)
 
-### Assignment 03 - Cloud Data Ingestion
+### Assignment 03 · Cloud data ingestion
 
 The second implementation extends the data logger with **Firebase Realtime Database**, allowing sensor readings to be organised and persisted as recording sessions.
 
 An additional integration retrieves current weather observations from **Open-Meteo**, creating a complementary environmental dataset for subsequent analysis.
 
-| Sensor Data Pipeline | Weather Data Pipeline |
+| Sensor data pipeline | Weather data pipeline |
 |:---:|:---:|
 | ![Sensor data ingestion](03-Cloud-Data-Ingestion/assets/sensor-upload.png) | ![Weather data ingestion](03-Cloud-Data-Ingestion/assets/weather-upload.png) |
 
@@ -96,7 +97,7 @@ An additional integration retrieves current weather observations from **Open-Met
 
 [Explore Assignment 03](03-Cloud-Data-Ingestion/README.md)
 
-### Assignment 04 - Urban Mobility Analytics
+### Assignment 04 · Urban mobility analytics
 
 The final implementation introduces an analytical layer and interactive dashboard.
 
@@ -109,15 +110,15 @@ It processes stored sessions to calculate distance and speed statistics, classif
 | [`Dashboard.vue`](04-Urban-Mobility-Analytics/app/src/Dashboard.vue) | Charts, route mapping, event lists and mobility insights |
 | [`firebase.ts`](04-Urban-Mobility-Analytics/app/src/firebase.ts) | Firebase client initialization and database connection |
 
-The analytical processing runs **client-side in the browser**. Computed results are subsequently persisted to Firebase, rather than being processed by a separate server-side analytics service.
+The analysis runs **client-side in the browser**, and the computed results are written back to Firebase.
 
 [![Urban mobility event list](04-Urban-Mobility-Analytics/assets/event-list.png)](04-Urban-Mobility-Analytics/README.md)
 
-[Explore the Final Implementation](04-Urban-Mobility-Analytics/README.md)
+[Explore the final implementation](04-Urban-Mobility-Analytics/README.md)
 
 ---
 
-## System Architecture
+## System architecture
 
 The progression from sensor acquisition to analytics can be represented as:
 
@@ -135,29 +136,29 @@ The application evolved through three implementation stages:
 
 1. **Collect:** Acquire and visualise live mobile sensor measurements.
 2. **Integrate:** Store structured sessions alongside external weather observations.
-3. **Analyse:** Process historical sessions and present mobility insights through an interactive dashboard.
+3. **Analyse:** Process stored sessions and present mobility insights through an interactive dashboard.
 
-The retained source snapshots document this progression, rather than representing three independently deployed products.
+Each assignment folder holds the version of the app submitted at that stage.
 
 ---
 
-## Engineering Highlights
+## Engineering highlights
 
-### Sensor Acquisition and Data Modelling
+### Sensor acquisition and data modelling
 
 - Browser-based GPS and device-motion acquisition.
 - Timestamped measurements with accuracy and movement information.
 - Configurable sampling and permission handling.
 - Structured recording sessions and CSV export.
 
-### Cloud and External Data Integration
+### Cloud and external data integration
 
 - Firebase Realtime Database integration.
 - Asynchronous sensor-data persistence and retrieval.
 - Weather observations obtained through Open-Meteo.
 - Session-oriented data organisation and summary storage.
 
-### Geospatial and Motion Analysis
+### Geospatial and motion analysis
 
 - Haversine-based distance calculations.
 - Average and maximum speed statistics.
@@ -165,7 +166,7 @@ The retained source snapshots document this progression, rather than representin
 - Acceleration-derived event detection and one-axis jerk estimation.
 - Timestamp-based association of weather and movement observations.
 
-### Data Visualisation
+### Data visualisation
 
 - Leaflet-based interactive maps.
 - Chart.js graphs and sensor visualisations.
@@ -174,7 +175,7 @@ The retained source snapshots document this progression, rather than representin
 
 ---
 
-## Technology Stack
+## Technology stack
 
 | Category | Technologies |
 |---|---|
@@ -188,7 +189,7 @@ The retained source snapshots document this progression, rather than representin
 
 ---
 
-## Repository Structure
+## Repository structure
 
 ```text
 CS7NS4 - Urban-Computing/
@@ -219,11 +220,11 @@ CS7NS4 - Urban-Computing/
     └── assets/
 ```
 
-Each programming assignment preserves a distinct version of the application with its own dependencies, source code and supporting documentation.
+Each programming assignment contains its own version of the application, with its own dependencies, source code and documentation.
 
 ---
 
-## Running the Applications
+## Running the applications
 
 The source for each programming assignment is located in its respective `app/` directory.
 
@@ -245,20 +246,18 @@ cp .env.example .env.local
 
 Configure `.env.local` for an isolated Firebase project before starting the development server with `npm run dev`.
 
-**Important considerations:**
+**Notes:**
 
 - Browser sensor access depends on device capabilities, permissions and secure-context requirements.
 - Firebase-connected functionality requires appropriate database configuration and security rules.
-- No live backend, hosted demonstration or production deployment is provided.
-- The historical source has not been independently rebuilt or subjected to a new end-to-end test.
 
-See [Security and Privacy](SECURITY.md) for the requirements and limitations associated with handling location data.
+See [Security and privacy](SECURITY.md) for how location data is handled.
 
 ---
 
-## Academic Context
+## Academic context
 
-**Module:** CS7NS4 - Urban Computing  
+**Module:** CS7NS4 · Urban Computing  
 **Institution:** Trinity College Dublin  
 **Programme:** Integrated Master's in Computer Science  
 **Academic Year:** 2025–2026  
@@ -266,15 +265,15 @@ See [Security and Privacy](SECURITY.md) for the requirements and limitations ass
 
 The coursework brings together urban systems research, mobile application development, cloud data integration and geospatial analysis.
 
-Assignment 1 is collaborative research, with all six contributors credited in its accompanying documentation. Assignments 2–4 preserve individual programming submissions developed over the semester.
+Assignment 1 is collaborative research, with all six contributors credited in its accompanying documentation. Assignments 2–4 are individual programming submissions developed over the semester.
 
-The repository contains historical academic implementations and selected supporting artefacts. Original location datasets, device identifiers and project-specific backend configuration are excluded from the public archive.
+Original location data, device identifiers and Firebase configuration are not included.
 
 For further details, see:
 
-- [Provenance and Attribution](PROVENANCE.md)
-- [Security and Privacy](SECURITY.md)
+- [Provenance and attribution](PROVENANCE.md)
+- [Security and privacy](SECURITY.md)
 
 ---
 
-*Exploring the intersection of urban environments, mobile sensing and data-driven application development.*
+<sub>[← Back to Year 5](../README.md) · [All years](../../../README.md)</sub>
