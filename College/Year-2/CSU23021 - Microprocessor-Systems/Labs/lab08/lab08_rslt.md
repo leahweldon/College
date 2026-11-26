@@ -1,3 +1,4 @@
+<sub>[← CSU23021 · Microprocessor Systems](../../README.md) · [Year 2](../../../README.md)</sub>
 
 # Lab 08 – Cache Memory
 
@@ -98,3 +99,7 @@ Code executes 10 times:
 Code executes 10 times:
 
 **10 × 50 = 500 ns**
+
+---
+
+<sub>[← Back to Microprocessor Systems](../../README.md) · [Year 2](../../../README.md)</sub>

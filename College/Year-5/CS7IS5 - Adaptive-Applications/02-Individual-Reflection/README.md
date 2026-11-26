@@ -1,4 +1,6 @@
-# Assignment 02 - Individual Project Reflection
+<sub>[← CS7IS5 · Adaptive Applications](../README.md) · [Year 5](../../README.md)</sub>
+
+# Assignment 02 · Individual Project Reflection
 
 **Individual coursework · CS7IS5 · April 2026**
 
@@ -20,4 +22,6 @@ A critical evaluation of [Clarity Layer](../01-Clarity-Layer/README.md) through 
 
 > In adaptive applications, explainability and reversibility are not optional refinements but core design requirements.
 
-[← Return to module overview](../README.md)
+---
+
+<sub>[← Back to Adaptive Applications](../README.md) · [Year 5](../../README.md)</sub>

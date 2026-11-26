@@ -1,124 +1,51 @@
+<sub>[← CS7NS4 · Urban Computing](README.md) · [Year 5](../README.md)</sub>
 
-# Provenance & Attribution
+# Provenance
 
-**CS7NS4 - Urban Computing**  
-Trinity College Dublin | 2025–2026
+**CS7NS4 · Urban Computing · Trinity College Dublin · Year 5 · 2025–26**
 
-## Overview
-
-This repository documents coursework undertaken for CS7NS4 - Urban Computing as part of the Integrated Master's in Computer Science at Trinity College Dublin.
-
-It contains a collaborative smart-city research assignment and three successive implementations of a mobile sensing and urban analytics application.
-
-The original coursework has been organised for technical inspection, with appropriate attribution, preservation of historical source material and safeguards for sensitive data.
+A group smart-city research project and three versions of a mobile sensing and analytics app.
 
 ## Authorship
 
-### Assignment 01 - Copenhagen Smart-City Case Study
+### Assignment 1 · Copenhagen smart-city case study
 
-Assignment 1 was completed collaboratively as **Group 9** by:
+A **Group 9** project by Ellen Clarke, Sinead King, Lea Maier, Petra Marcokova, Martha Ryan and Leah Weldon. The report and presentation are joint work; the report includes its references, contributor credits and academic declarations.
 
-- Ellen Clarke
-- Sinead King
-- Lea Maier
-- Petra Marcokova
-- Martha Ryan
-- Leah Weldon
+### Assignments 2–4 · Urban Data Logger
 
-The submitted report investigates Copenhagen's smart-city initiatives, associated infrastructure and potential applications of urban data.
+My individual programming assignments, building one app over the semester:
 
-The report and presentation are identified as jointly authored academic work.
+1. Location and motion sensing in the browser
+2. Firebase storage and live weather
+3. Geospatial analysis and an interactive dashboard
 
-The original written report preserves its academic declarations, references and contributor credits.
+Each assignment folder has the version I submitted for it.
 
-### Assignments 02–04 - Urban Data Logger
+## Changes for GitHub
 
-Assignments 2, 3 and 4 originate from Leah Weldon's individual programming coursework.
+- **Code:** as submitted, except `firebase.ts` in Assignments 3 and 4, which now reads the Firebase settings from environment variables instead of containing them.
+- **Case study:** the full 12-page report, unchanged.
+- **Presentation:** the nine-slide deck, compressed for the web.
+- **Screenshots:** diagrams and screenshots from the project. The dashboard screenshot is cropped so it doesn't show a real route.
 
-The three implementations document the progression of Urban Data Logger through:
+## Libraries and services
 
-1. Browser-based location and motion sensing.
-2. Firebase data persistence and external weather integration.
-3. Geospatial analysis and interactive mobility visualisation.
+Vue, Vite, TypeScript, Firebase Realtime Database, Leaflet, Chart.js and Open-Meteo.
 
-Each assignment preserves a separate implementation snapshot to document the development of the application over the semester.
+## Privacy
 
-The source uses established libraries, APIs and development frameworks, which remain attributable to their respective maintainers.
+The app records location and motion, which can reveal where someone lives, works and goes. So the repository doesn't include:
 
-## Source Preservation
+- GPS traces or sensor CSV exports
+- device or participant identifiers
+- screenshots or videos showing real routes
+- the Firebase project settings
+- the full assignment reports, which contain location and backend details
+- build output and duplicate files
 
-The implementation files are preserved from their original submission versions, except for the Firebase initialization files in Assignments 3 and 4.
+See [SECURITY.md](SECURITY.md) for how the app handles data.
 
-Those two files were adapted to read configuration from local environment variables rather than embedding the original Firebase project values.
+---
 
-This change supports safer publication.
-
-### Assignment 1 Report
-
-The included **12-page Copenhagen Smart-City Case Study** is preserved from the original Group 9 submission, including its substantive content, references, authorship information and academic declarations.
-
-### Assignment 1 Presentation
-
-The accompanying **nine-slide presentation** is a compressed public-display version of the original group deck.
-
-### Visual Evidence
-
-The retained architecture diagrams and selected application screenshots originate from the coursework materials.
-
-The final dashboard preview was cropped to focus on the interface and analytical metrics without displaying the underlying personal GPS route.
-
-No new application outputs, benchmarking results or experimental findings are represented as historical submission evidence.
-
-## Third-Party Technologies and Materials
-
-The application uses established open-source libraries and external services, including:
-
-- Vue and Vite
-- TypeScript
-- Firebase Realtime Database
-- Leaflet
-- Chart.js
-- Open-Meteo
-
-Their inclusion does not imply independent authorship of those technologies.
-
-## Data Privacy and Publication Decisions
-
-The original coursework involved collection and analysis of location and motion data.
-
-Such datasets may contain precise coordinates, timestamps, device identifiers, session identifiers and movement patterns capable of identifying individuals or revealing personal routines.
-
-To protect that information, the public repository excludes:
-
-- Original GPS traces and sensor-data CSV exports.
-- Device- and participant-identifying datasets.
-- Screenshots containing identifiable movement routes.
-- Original Firebase project connection values.
-- Full demonstrations containing private location data.
-- Assignment reports containing unredacted participant or backend information.
-- Generated build artefacts, duplicate archives and unnecessary development files.
-
-Selected architecture diagrams and privacy-reviewed screenshots are retained to demonstrate the implementation without reproducing the original journey data.
-
-## Technical Scope and Verification
-
-The application was developed as academic coursework and is presented in that context.
-
-The retained code establishes implementations of sensor acquisition, cloud integration, session analysis and visualisation. It does not establish a currently maintained production application or an independently verified deployment.
-
-In particular:
-
-- Assignment 2 implements local sensor collection and CSV export.
-- Assignment 3 extends the application with Firebase persistence and weather observations.
-- Assignment 4 performs analytical calculations in the browser and stores results in Firebase.
-- Risk scores and driving-style indicators are heuristic outputs rather than validated transport-safety measures.
-
-## Publication Scope
-
-This repository is maintained as an academic record of applied programming, data integration and urban computing.
-
-Its purpose is to make the technical work understandable and accessible while preserving the distinction between original implementations, collaborative research and third-party dependencies.
-
-The accompanying documentation provides context for the coursework without introducing unsupported claims about deployment, performance or functionality.
-
-Further information on data handling and technical safeguards is provided in [SECURITY.md](SECURITY.md).
+<sub>[← Back to Urban Computing](README.md) · [Year 5](../README.md)</sub>

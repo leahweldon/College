@@ -1,3 +1,5 @@
+<sub>[← CS7IS2 · Artificial Intelligence](README.md) · [Year 5](../README.md)</sub>
+
 # Provenance & Attribution
 
 **CS7IS2 - Artificial Intelligence**  
@@ -42,4 +44,6 @@ Individual work by **Leah Weldon**, submitted in April 2026. Source code: [Adver
 - The research papers reviewed in Assignment 2.
 - Demo videos, trained models and bulk experiment outputs.
 
-[Return to module overview](README.md)
+---
+
+<sub>[← Back to Artificial Intelligence](README.md) · [Year 5](../README.md)</sub>

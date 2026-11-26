@@ -1,4 +1,6 @@
-# Laboratory 3 — Confidence Intervals: Answers
+<sub>[← STU22005 · Applied Probability II](../../README.md) · [Year 2](../../../README.md)</sub>
+
+# Laboratory 3 · Confidence Intervals: Answers
 
 The sample histogram supports a broadly unimodal, roughly symmetric description, though a sample of only 13 observations cannot establish normality. `t.test()` uses a Student t confidence interval because the population variance is unknown.
 
@@ -9,3 +11,7 @@ For Questions 1–3, `Lab-03.R` computes 99% and 90% t intervals for the specifi
 For Question 4, independent normal samples of size 20 are drawn from N(50, 16), and a two-sided 95% t interval is evaluated for each sample. The script uses seed 9498 separately for each requested simulation length (1,000; 10,000; 100,000; and 1,000,000), allowing each run to be reproducible. As the number of repetitions increases, observed coverage generally stabilises near the theoretical 95% value; it need not approach 95% monotonically. Under the model assumptions, using a t critical value gives exact 95% theoretical coverage.
 
 The optional fifth question explores another normal population mean and a larger sample size. Changing the mean does not change theoretical coverage under the correctly specified normal model. A larger sample size narrows the expected interval width.
+
+---
+
+<sub>[← Back to Applied Probability II](../../README.md) · [Year 2](../../../README.md)</sub>

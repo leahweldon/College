@@ -1,5 +1,11 @@
-# Course Examples
+<sub>[← CSU11022 · Introduction to Computing II](../README.md) · [Year 1](../../README.md)</sub>
 
-These files are **course-provided examples from CSU11022 – Introduction to Computing II** and are retained here for academic context and reference.
+# Course examples
 
-They are not presented as original work authored by Leah Weldon. The assessed assignments and exercises elsewhere in this module are separated from these examples to make authorship clear.
+**CSU11022 · Introduction to Computing II · Trinity College Dublin · Year 1 · 2021–22**
+
+Examples provided by the course, included for reference. My own assignments and exercises are in the other folders of this module.
+
+---
+
+<sub>[← Back to Introduction to Computing II](../README.md) · [Year 1](../../README.md)</sub>

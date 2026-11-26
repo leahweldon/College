@@ -1,11 +1,14 @@
-# Lecture Problems
+<sub>[← CSU11010 · Introduction to Programming Semester 2](../README.md) · [Year 1](../../README.md)</sub>
 
-Lecture examples and in-class programming demonstrations for **CSU11010 – Introduction to Programming: Semester 2**.
+# Lecture problems
 
-The collection covers classes and objects, encapsulation, arrays, interfaces, method overloading, constructors, access modifiers, collections, file I/O, static members, inheritance and polymorphism.
+**CSU11010 · Introduction to Programming, Semester 2 · Trinity College Dublin · Year 1 · 2021–22**
+**Java**
 
-## Teaching Examples
+Examples written along with the lectures, covering classes and objects, encapsulation, arrays, interfaces, method overloading, constructors, access modifiers, collections, file I/O, static members, inheritance and polymorphism.
 
-Several examples are intentionally written to demonstrate a Java compiler or access-control error, including private/default-access restrictions, uninitialised variables and invalid method overloading. These files are retained deliberately because the error itself formed part of the teaching example; they are not accidental unfinished code.
+Some examples are meant not to compile: they show what Java does with private or default access, uninitialised variables and invalid overloading. Where there are several versions of an example, such as different file-stream approaches or constructor variants, each one shows a different idea.
 
-Distinct versions of similar examples are also retained where they demonstrate different concepts, such as multiple file-stream implementations or constructor variants.
+---
+
+<sub>[← Back to Introduction to Programming Semester 2](../README.md) · [Year 1](../../README.md)</sub>

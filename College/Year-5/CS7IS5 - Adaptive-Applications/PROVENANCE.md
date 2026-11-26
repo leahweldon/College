@@ -1,3 +1,5 @@
+<sub>[← CS7IS5 · Adaptive Applications](README.md) · [Year 5](../README.md)</sub>
+
 # Provenance & Attribution
 
 **CS7IS5 - Adaptive Applications**  
@@ -37,4 +39,6 @@ Individual work by **Leah Weldon**, submitted in April 2026.
 - Previous years' student projects shared as examples.
 - Demo videos, meeting documents and the team's working notes.
 
-[Return to module overview](README.md)
+---
+
+<sub>[← Back to Adaptive Applications](README.md) · [Year 5](../README.md)</sub>

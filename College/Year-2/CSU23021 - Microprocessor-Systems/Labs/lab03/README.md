@@ -1,19 +1,26 @@
+<sub>[← CSU23021 · Microprocessor Systems](../../README.md) · [Year 2](../../../README.md)</sub>
 
-# LAB03 NOTES
+# Lab 03 · Mixing C and ARM assembly
 
-## Repository Files
+**CSU23021 · Microprocessor Systems · Trinity College Dublin · Year 2 · 2022–23**  
+**C · ARM Thumb assembly · Pico SDK**
+
+The main loop is written in ARM assembly. It reads a button on GPIO 21 and, while the button isn't pressed, toggles the LED on GPIO 25 every 500 ms. The assembly calls the Pico SDK's GPIO functions through small C wrapper functions.
+
+## Files
 
 - [`CMakeLists.txt`](CMakeLists.txt)
 - [`lab03.c`](lab03.c)
 - [`lab03.S`](lab03.S)
 - [`diagram.json`](diagram.json)
 
-## Lab Notes
+## Running it in Wokwi
 
-Example code for this lab has been tested on both the Raspberry Pi Pico hardware platform as well as the Wokwi online simulator for the Raspberry Pi Pico. There are some differences between using the Wokwi online simulator and the real Raspberry Pi Pico hardware however.
+1. Start a new Raspberry Pi Pico project in the [Wokwi simulator](https://wokwi.com/).
+2. Rename `sketch.ino` to `lab03.c` and paste in this folder's `lab03.c`. Add a new file called `lab03.S` (with a capital S) and paste in the assembly.
+3. Replace the project's `diagram.json` with the one in this folder.
+4. If the code doesn't run, set the `wokwi-pi-pico` part's `env` option to `arduino-community` in `diagram.json`.
 
-The `wokwi-pi-pico` component environment option in the `diagram.json` file may also need to be set to use `arduino-community` for the code to work correctly (probably a quirk of the simulator).
+---
 
-To run the demo on the simulator, rename the default `sketch.ino` file to be called `lab03.c` and overwrite the default content with the content of the `lab03.c` file in this repository. Create a new file and call it `lab03.S` (capital S in the extension is important) for the assembly code. Finally, make sure to update the `diagram.json` if required (but do not change the name).
-
-> The original lab instructions were distributed through Trinity College Dublin Blackboard and are not included in this public archive.
+<sub>[← Back to Microprocessor Systems](../../README.md) · [Year 2](../../../README.md)</sub>

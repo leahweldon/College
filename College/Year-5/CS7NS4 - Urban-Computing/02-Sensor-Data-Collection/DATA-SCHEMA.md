@@ -1,6 +1,8 @@
+<sub>[← Assignment 2](README.md) · [CS7NS4 · Urban Computing](../README.md) · [Year 5](../../README.md)</sub>
+
 # Recorded data schema
 
-The original CSV export included both metadata comment rows and a shared header for GPS/motion samples. **The original data rows are intentionally not distributed.**
+The CSV export starts with metadata comment rows, then a shared header for the GPS and motion samples. Recorded data isn't included, for privacy.
 
 | Field(s) | Meaning |
 |---|---|
@@ -15,4 +17,6 @@ The original CSV export included both metadata comment rows and a shared header 
 
 Rows need not contain every measurement: GPS and motion sensors update asynchronously.
 
-[← Assignment 2](README.md)
+---
+
+<sub>[← Back to Assignment 2](README.md) · [Urban Computing](../README.md) · [Year 5](../../README.md)</sub>

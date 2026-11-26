@@ -1,18 +1,25 @@
+<sub>[← CSU23021 · Microprocessor Systems](../../README.md) · [Year 2](../../../README.md)</sub>
 
-# LAB02 NOTES
+# Lab 02 · Calculating π in single and double precision
 
-## Repository Files
+**CSU23021 · Microprocessor Systems · Trinity College Dublin · Year 2 · 2022–23**  
+**C · Pico SDK**
+
+Two versions of the Wallis product for π, one in `float` and one in `double`, each run for 100,000 iterations. The program prints both results over serial, along with how far each is from the real value, to compare the two precisions.
+
+## Files
 
 - [`CMakeLists.txt`](CMakeLists.txt)
 - [`lab02.c`](lab02.c)
 - [`diagram.json`](diagram.json)
 
-## Lab Notes
+## Running it in Wokwi
 
-Example code for this lab has been tested on both the Raspberry Pi Pico hardware platform as well as the Wokwi online simulator for the Raspberry Pi Pico. There are some differences between using the Wokwi online simulator and the real Raspberry Pi Pico hardware however.
+1. Start a new Raspberry Pi Pico project in the [Wokwi simulator](https://wokwi.com/).
+2. Rename `sketch.ino` to `lab02.c` and paste in this folder's `lab02.c`. In the simulator, comment out the `pico/stdlib` include and the `stdio_uart_init()` call.
+3. Replace the project's `diagram.json` with the one in this folder.
+4. If the code doesn't run, set the `wokwi-pi-pico` part's `env` option to `arduino-community` in `diagram.json`.
 
-If using the simulator, the `pico/stdlib` include and the `stdio_uart_init()` function need to be commented out from the `lab02.c` file in order for the code to compile cleanly. The `wokwi-pi-pico` component environment option in the `diagram.json` file may also need to be set to use `arduino-community` for the code to work correctly (probably a quirk of the simulator).
+---
 
-To run the demo on the simulator, rename the default `sketch.ino` file to be called `lab02.c` and overwrite the default content with the content of the `lab02.c` file in this repository. Also, make sure to update the `diagram.json` (but do not change the name).
-
-> The original lab instructions were distributed through Trinity College Dublin Blackboard and are not included in this public archive.
+<sub>[← Back to Microprocessor Systems](../../README.md) · [Year 2](../../../README.md)</sub>

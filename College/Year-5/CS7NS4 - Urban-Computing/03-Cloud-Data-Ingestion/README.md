@@ -1,41 +1,44 @@
-# Assignment 3 - Real-Time Sensor and Weather Ingestion
+<sub>[← CS7NS4 · Urban Computing](../README.md) · [Year 5](../../README.md)</sub>
 
-**Individual implementation · November 2025**
+# Assignment 3 · Real-time sensor and weather ingestion
 
-The second version extends the Urban Data Logger with **Firebase Realtime Database** persistence and an external weather feed. Browser-collected GPS and motion measurements are grouped by session; the application periodically retrieves current conditions from Open-Meteo and stores these observations separately.
+**CS7NS4 · Urban Computing · Trinity College Dublin · Year 5 · November 2025**
+**Vue · TypeScript · Firebase Realtime Database · Open-Meteo**
+
+The second version of Urban Data Logger adds **Firebase Realtime Database** storage and live weather. GPS and motion readings are grouped into sessions and uploaded as they're recorded, and the app fetches the current weather from Open-Meteo every couple of minutes and stores it alongside.
 
 ## Architecture
 
-**Device measurements → Firebase**
+**Device readings → Firebase**
 
-![Original sensor ingestion diagram](assets/sensor-upload.png)
+![Sensor upload flow](assets/sensor-upload.png)
 
 **Open-Meteo → Firebase**
 
-![Original weather ingestion diagram](assets/weather-upload.png)
+![Weather upload flow](assets/weather-upload.png)
 
 ## Code
 
-| Component | Responsibility |
+| File | Role |
 |---|---|
-| [`src/App.vue`](app/src/App.vue) | Sensor acquisition, CSV export, session uploads and weather requests |
-| [`src/firebase.ts`](app/src/firebase.ts) | Firebase initialization using local environment values |
+| [`src/App.vue`](app/src/App.vue) | Sensor capture, CSV export, session uploads and weather requests |
+| [`src/firebase.ts`](app/src/firebase.ts) | Firebase set-up from environment variables |
 | [`package.json`](app/package.json) | Vue, Vite, Chart.js, Leaflet and Firebase dependencies |
 
-The submission describes a mobile collection session involving approximately **2,622 uploaded sensor rows**, plus weather updates around two-minute intervals.
+My submitted report describes a recording session that uploaded about **2,622 sensor readings**, with a weather update roughly every two minutes.
 
-## Local setup
+## Running it
 
 ```bash
 cd app
 npm ci
 cp .env.example .env.local
-# Set your own isolated Firebase project values in .env.local.
+# Add your own Firebase project's settings to .env.local
 npm run dev
 ```
 
-Database access must be protected with appropriate authentication and security rules. See [security notes](../SECURITY.md) before using any live project.
+Firebase settings are read from `.env.local`, so no project keys are stored in the repository. Use your own Firebase project with authentication and database rules set up; see the [security notes](../SECURITY.md).
 
-The archived project contained the original Firebase web-configuration values; this publication copy replaces only that configuration with environment-variable lookups. The source does not include the original Firebase project details, real journey CSV, or Firebase console screenshots showing location records.
+---
 
-[← Module overview](../README.md)
+<sub>[← Back to Urban Computing](../README.md) · [Year 5](../../README.md)</sub>

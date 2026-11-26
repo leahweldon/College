@@ -1,3 +1,5 @@
+<sub>[← CS7092 · Dissertation](README.md) · [Year 5](../README.md)</sub>
+
 # Provenance & Attribution
 
 **CS7092 - Dissertation**  
@@ -25,4 +27,6 @@ Individual research by **Leah Weldon**, supervised by **Associate Professor Eoin
 
 All datasets, models and prior work are credited in the dissertation's bibliography.
 
-[Return to Year 5](../)
+---
+
+<sub>[← Back to Dissertation](README.md) · [Year 5](../README.md)</sub>

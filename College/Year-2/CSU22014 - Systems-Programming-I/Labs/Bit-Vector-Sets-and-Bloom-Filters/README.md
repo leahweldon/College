@@ -1,14 +1,19 @@
-# Bit Vector Sets and Bloom Filters
+<sub>[← CSU22014 · Systems Programming I](../../README.md) · [Year 2](../../../README.md)</sub>
 
-C coursework for **CSU22014 – Systems Programming I** at Trinity College Dublin. This lab implements integer sets and a Bloom filter using two hash functions.
+# Bit-vector sets and Bloom filters
 
-## Contents
+**CSU22014 · Systems Programming I · Trinity College Dublin · Year 2 · 2022–23**  
+**C · GCC · Make**
 
-- `bitset.c` / `bitset.h`: set creation, membership, insertion, removal, union, intersection and cardinality
-- `bloom.c` / `bloom.h`: Bloom filter construction, insertion, lookup and set operations
-- `test_files/`: the supplied C test driver, input fixtures and expected outputs
-- `Makefile`: original lab build/test workflow
-- `bloom-regression-test.c`: additional check for the two-hash membership condition
+Integer sets stored as bit vectors, and a Bloom filter built on top of them using two hash functions.
+
+## Files
+
+- `bitset.c` / `bitset.h`: creating sets, membership, insertion, removal, union, intersection and cardinality
+- `bloom.c` / `bloom.h`: building a Bloom filter, adding items, lookups and set operations
+- `test_files/`: the course's test driver, inputs and expected outputs
+- `Makefile`: the build and test workflow
+- `bloom-regression-test.c`: an extra test of the two-hash membership check
 
 ## Build and test
 
@@ -16,7 +21,7 @@ C coursework for **CSU22014 – Systems Programming I** at Trinity College Dubli
 make
 ```
 
-For a stricter compilation and the additional regression test:
+All the bitset and Bloom filter tests pass (checked in 2026). For a strict build with all warnings as errors, plus the extra test:
 
 ```sh
 gcc -Wall -Wextra -Werror -std=c11 -o filter test_files/main.c bitset.c bloom.c -I. -lm
@@ -24,6 +29,8 @@ gcc -Wall -Wextra -Werror -std=c11 -o bloom-regression-test bloom-regression-tes
 ./bloom-regression-test
 ```
 
-## Maintenance note
+A lookup reports an item as present only if both of its hash positions are set. The hash function uses unsigned 32-bit arithmetic.
 
-The Bloom lookup requires both hash positions to be present, and the hash calculation preserves the original 32-bit result mapping using defined unsigned arithmetic to avoid signed-overflow undefined behaviour.
+---
+
+<sub>[← Back to Systems Programming I](../../README.md) · [Year 2](../../../README.md)</sub>

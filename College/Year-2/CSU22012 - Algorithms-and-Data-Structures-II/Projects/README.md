@@ -1,13 +1,15 @@
-# Projects – CSU22012 Algorithms and Data Structures II
+<sub>[← CSU22012 · Algorithms and Data Structures II](../README.md) · [Year 2](../../README.md)</sub>
 
-This directory indexes the larger programming projects completed as part of CSU22012 at Trinity College Dublin.
+# Projects
+
+**CSU22012 · Algorithms and Data Structures II · Trinity College Dublin · Year 2 · 2022–23**
 
 ## Zebra Puzzle Solver
 
-**[View Zebra Puzzle Solver →](https://github.com/leahweldon/Zebra-Puzzle-Solver)**
+**[Zebra-Puzzle-Solver on GitHub →](https://github.com/leahweldon/Zebra-Puzzle-Solver)**
 
-A Java constraint-programming project that solves the Zebra Puzzle using constraint propagation, domain reduction and recursive backtracking.
+A Java constraint solver for the Zebra Puzzle, using constraint propagation, domain reduction and recursive backtracking. The repository has the code, JUnit tests, the puzzle data, the expected solution and instructions for running it.
 
-The standalone repository contains the Java implementation, JUnit tests, puzzle data, expected solution and instructions for compiling and running the solver.
+---
 
-The project is maintained separately from the coursework archive to give it its own dedicated GitHub repository.
+<sub>[← Back to Algorithms and Data Structures II](../README.md) · [Year 2](../../README.md)</sub>

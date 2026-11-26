@@ -1,4 +1,6 @@
-# Assignment 02 - TREC News Retrieval
+<sub>[← CS7IS3 · Information Retrieval and Web Search](../README.md) · [Year 5](../../README.md)</sub>
+
+# Assignment 02 · TREC News Retrieval
 
 **Query Potter and the Order of the Index · Group 27 · December 2025**
 
@@ -45,4 +47,6 @@ My focus was retrieval and query optimisation. I implemented pseudo-relevance fe
 
 The five-page paper covers the system design, experimental setup, results, ablation and discussion.
 
-[← Return to module overview](../README.md)
+---
+
+<sub>[← Back to Information Retrieval and Web Search](../README.md) · [Year 5](../../README.md)</sub>

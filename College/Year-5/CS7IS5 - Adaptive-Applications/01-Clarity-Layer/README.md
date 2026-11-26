@@ -1,4 +1,6 @@
-# Assignment 01 - Clarity Layer
+<sub>[← CS7IS5 · Adaptive Applications](../README.md) · [Year 5](../../README.md)</sub>
+
+# Assignment 01 · Clarity Layer
 
 **Team Kojack · Five-person group project · CS7IS5 · February–April 2026**
 
@@ -39,4 +41,6 @@ I set up the repository and built the front-end proof of concept (Vite, React, T
 
 Tanmay Birari · Liam Byrne · Petra Marcokova (team lead) · Martha Ryan · Leah Weldon. See the [contributions record](https://github.com/leahweldon/Clarity-Layer/blob/main/CONTRIBUTIONS.md) for each member's role.
 
-[← Return to module overview](../README.md)
+---
+
+<sub>[← Back to Adaptive Applications](../README.md) · [Year 5](../../README.md)</sub>

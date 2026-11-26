@@ -1,3 +1,5 @@
+<sub>[← CS7IS3 · Information Retrieval and Web Search](README.md) · [Year 5](../README.md)</sub>
+
 # Provenance & Attribution
 
 **CS7IS3 - Information Retrieval & Web Search**  
@@ -11,7 +13,7 @@ This folder contains the two assessed pieces of coursework for CS7IS3. It holds 
 
 ### Assignment 01 - Cranfield Retrieval Evaluation
 
-Individual work by **Leah Weldon**, submitted in October 2025. The code was demonstrated live on a course virtual machine, as the assignment required, and wasn't retained after the module; the report documents the method and results in full.
+Individual work by **Leah Weldon**, submitted in October 2025. The code was demonstrated live on a course virtual machine, as the assignment required, and wasn't kept after the module; the report documents the method and results in full.
 
 ### Assignment 02 - TREC News Retrieval
 
@@ -38,4 +40,6 @@ The research paper and source code are joint work. The Query Potter repository p
 - Assignment briefs, lecture material and other course documents.
 - The group's internal project journal, which contains student numbers and meeting logistics.
 
-[Return to module overview](README.md)
+---
+
+<sub>[← Back to Information Retrieval and Web Search](README.md) · [Year 5](../README.md)</sub>

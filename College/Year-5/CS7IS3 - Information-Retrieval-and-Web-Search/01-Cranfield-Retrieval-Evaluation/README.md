@@ -1,4 +1,6 @@
-# Assignment 01 - Cranfield Retrieval Evaluation
+<sub>[← CS7IS3 · Information Retrieval and Web Search](../README.md) · [Year 5](../../README.md)</sub>
+
+# Assignment 01 · Cranfield Retrieval Evaluation
 
 **Individual coursework · CS7IS3 · October 2025**
 
@@ -32,4 +34,6 @@ The report closed by proposing three extensions: tuning k1 and b, adding pseudo-
 
 The code was demonstrated live on a course VM as the assignment required, and wasn't kept after the module; the report covers the method and results in full.
 
-[← Return to module overview](../README.md)
+---
+
+<sub>[← Back to Information Retrieval and Web Search](../README.md) · [Year 5](../../README.md)</sub>

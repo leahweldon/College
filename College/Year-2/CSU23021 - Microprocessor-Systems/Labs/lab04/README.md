@@ -1,17 +1,23 @@
+<sub>[← CSU23021 · Microprocessor Systems](../../README.md) · [Year 2](../../../README.md)</sub>
 
-# LAB04 NOTES
+# Lab 04 · Registers and debugging with GDB
 
-## Repository Files
+**CSU23021 · Microprocessor Systems · Trinity College Dublin · Year 2 · 2022–23**  
+**C · ARM assembly · GDB**
+
+Stepping through a program on the Pico hardware with GDB, inspecting the processor's registers and disassembling the compiled instructions.
+
+## Files
 
 - [`CMakeLists.txt`](CMakeLists.txt)
 - [`lab04.c`](lab04.c)
 - [`lab04.S`](lab04.S)
 - [`lab04_rslt.txt`](lab04_rslt.txt)
 
-## Lab Notes
+## Results
 
-To complete this lab, you will need to use the hardware lab kit that was handed out during week 3 lab sessions.
+[`lab04_rslt.txt`](lab04_rslt.txt) has my register values, disassembly output and written answers. This lab used the Pico hardware kit rather than the simulator.
 
-The [`lab04_rslt.txt`](lab04_rslt.txt) file contains the retained laboratory results, including ARM register values, disassembly output and written observations.
+---
 
-> The original lab instructions were distributed through Trinity College Dublin Blackboard and are not included in this public archive.
+<sub>[← Back to Microprocessor Systems](../../README.md) · [Year 2](../../../README.md)</sub>

@@ -1,4 +1,6 @@
-# Assignment 01 - Dissertation Security & Privacy Assessment
+<sub>[← CS7NS5 · Security and Privacy](../README.md) · [Year 5](../../README.md)</sub>
+
+# Assignment 01 · Dissertation Security & Privacy Assessment
 
 **Individual coursework · CS7NS5 Security & Privacy · April 2026**
 
@@ -32,4 +34,6 @@ Document the security and privacy considerations of your own dissertation. Mine,
 
 Threat modelling · adversarial machine learning · ML supply-chain security · privacy risk analysis · GDPR, EU AI Act and DSA · responsible disclosure · technical writing (LaTeX)
 
-[← Return to module overview](../README.md)
+---
+
+<sub>[← Back to Security and Privacy](../README.md) · [Year 5](../../README.md)</sub>

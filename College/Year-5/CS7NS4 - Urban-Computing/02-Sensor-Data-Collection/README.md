@@ -1,22 +1,25 @@
-# Assignment 2 - Browser-Based Urban Sensor Collection
+<sub>[← CS7NS4 · Urban Computing](../README.md) · [Year 5](../../README.md)</sub>
 
-**Individual implementation · October 2025**
+# Assignment 2 · Collecting urban sensor data in the browser
 
-The initial *Urban Data Logger* captures GPS positions and motion measurements through browser APIs on a smartphone. It displays a live Leaflet map, sensor charts and a recent-readings table, then exports the session as a CSV file. This version stores data in browser memory during capture and does **not** upload readings to Firebase.
+**CS7NS4 · Urban Computing · Trinity College Dublin · Year 5 · October 2025**
+**Vue · TypeScript · Vite · Leaflet · Chart.js**
 
-![Original architecture diagram: device sensors to in-memory collection and CSV export](assets/data-flow.png)
+The first version of **Urban Data Logger**, a web app that records GPS position and motion from a phone's browser APIs. It shows a live Leaflet map, sensor charts and a table of recent readings, and exports each session as a CSV file. In this version the data is held in the browser during capture; cloud upload comes in [Assignment 3](../03-Cloud-Data-Ingestion/README.md).
 
-## Implementation
+![Data flow: device sensors to in-memory collection and CSV export](assets/data-flow.png)
 
-| Component | Role |
+## Code
+
+| File | Role |
 |---|---|
-| [`src/App.vue`](app/src/App.vue) | Sensor permissions, sampling, live visualisation and data export |
-| [`src/main.ts`](app/src/main.ts) | Vue application entry point |
+| [`src/App.vue`](app/src/App.vue) | Sensor permissions, sampling, live map and charts, and CSV export |
+| [`src/main.ts`](app/src/main.ts) | Vue entry point |
 | [`package.json`](app/package.json) | Vite, Vue, Leaflet and Chart.js dependencies |
 
-The [recorded CSV schema](DATA-SCHEMA.md) contains timestamps, location and accuracy measurements, speed, accelerometer data, a pseudonymous device ID and optional user annotations. The original assignment report documents a roughly 20-minute capture session (768 GPS and 5,546 motion records). These counts come from the **historical submitted report**, not a new verification run.
+The [CSV schema](DATA-SCHEMA.md) covers timestamps, location and accuracy, speed, accelerometer readings, a pseudonymous device ID and optional notes. My submitted report describes a 20-minute recording session that captured 768 GPS and 5,546 motion readings.
 
-## Run locally
+## Running it
 
 ```bash
 cd app
@@ -24,10 +27,12 @@ npm ci
 npm run dev
 ```
 
-Visit the local address printed by Vite. On mobile devices, geolocation and motion permissions require suitable browser and secure-context support; a local desktop browser may not expose all sensors.
+Open the address Vite prints. On a phone, location and motion access need browser permission and a secure (HTTPS or local) connection; a desktop browser may not have all the sensors.
 
-## Data handling
+## Privacy
 
-**Raw exported journeys are deliberately not included.** Precise GPS paths, timestamps and device/session identifiers can be personally identifying even when a person's name is omitted. The public archive preserves the application and its data schema, not the real route.
+The recorded journeys aren't included: GPS paths, timestamps and device IDs can identify a person even without a name. The repository has the app and the data schema, not the route. See the [security notes](../SECURITY.md).
 
-[← Module overview](../README.md) · [Security notes](../SECURITY.md)
+---
+
+<sub>[← Back to Urban Computing](../README.md) · [Year 5](../../README.md)</sub>

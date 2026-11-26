@@ -1,8 +1,11 @@
-# Tutorial Problems
+<sub>[← CSU11010 · Introduction to Programming Semester 2](../README.md) · [Year 1](../../README.md)</sub>
 
-Weekly tutorial work for **CSU11010 – Introduction to Programming: Semester 2**.
+# Tutorial problems
 
-The exercises document progression from introductory object-oriented programming through recursion, collections, file I/O and fundamental data structures.
+**CSU11010 · Introduction to Programming, Semester 2 · Trinity College Dublin · Year 1 · 2021–22**  
+**Java**
+
+Weekly tutorial work, building from object-oriented basics through recursion, collections and file I/O to data structures.
 
 ## Coverage
 
@@ -15,3 +18,7 @@ The exercises document progression from introductory object-oriented programming
 - **Week 9** – singly linked-list implementation
 - **Week 10** – inheritance using `Person`, `Student` and `Employee`
 - **Week 11** – interfaces, abstract classes and a shape hierarchy
+
+---
+
+<sub>[← Back to Introduction to Programming Semester 2](../README.md) · [Year 1](../../README.md)</sub>

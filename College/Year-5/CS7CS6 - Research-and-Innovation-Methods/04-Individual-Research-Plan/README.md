@@ -1,51 +1,48 @@
-# Assignment 04 · Individual Research Plan
+<sub>[← CS7CS6 · Research and Innovation Methods](../README.md) · [Year 5](../../README.md)</sub>
 
-**Fairness and Robustness in Risk Detection Models**  
-**Individual coursework · CS7CS6 · 2025–2026**
+# Assignment 04 · Individual research plan
+
+**CS7CS6 · Research and Innovation Methods · Trinity College Dublin · Year 5 · December 2025**
+**Fairness and Robustness in Risk Detection Models**
 
 [**Read the 17-page research plan (PDF)**](Fairness-and-Robustness-Research-Plan.pdf)
 
+This plan became my MSc dissertation: see **[CS7092 · Dissertation](../../CS7092%20-%20Dissertation/README.md)**.
+
 ## Research focus
 
-
-Automated toxicity and content-risk classifiers can misidentify benign text or fail to recognise harmful language, with potential consequences for different social groups and linguistic communities.
-
-For this individual assignment, I developed a research proposal investigating the fairness and robustness of existing risk detection models. The proposed study focuses on systematic evaluation, subgroup performance, distribution shifts and calibration rather than developing a new classification model.
+Automated toxicity and content-risk classifiers can flag harmless text or miss harmful language, and these mistakes can fall unevenly on different social groups and communities. The plan sets out a study of how fair and robust existing risk detection models are: evaluating them systematically by subgroup, under distribution shift and for calibration, rather than building a new classifier.
 
 ### Research question
 
 > How fair and robust are current risk detection models when evaluated across different social groups, linguistic styles, and distribution shifts, and what trade-offs emerge between false positives, false negatives, and calibration under realistic deployment settings?
 
-The question is taken from the original submitted research plan.
+## Planned method
 
-## Proposed methodology
-
-| Workstream | Planned evaluation |
+| Workstream | Evaluation |
 |---|---|
-| **Baseline assessment** | Precision, recall, F1 and area under the ROC curve on established risk-detection datasets |
-| **Group fairness** | Subgroup false-positive/false-negative differences and counterfactual group-swapping tests |
-| **Robustness** | Paraphrasing, contextual variation, adversarial perturbation and distribution-shift assessments |
-| **Threshold selection** | Decision-threshold sweeps and the trade-off between over-flagging and missed harms |
-| **Calibration** | Calibration curves and how predicted confidence relates to observed outcomes |
-| **Responsible evaluation** | Dataset documentation, ethical limitations and careful interpretation of subgroup results |
+| **Baseline** | Precision, recall, F1 and ROC AUC on established risk-detection datasets |
+| **Group fairness** | False-positive and false-negative gaps between subgroups, and counterfactual identity-swap tests |
+| **Robustness** | Paraphrasing, changes of context, adversarial perturbations and distribution shift |
+| **Thresholds** | Threshold sweeps and the trade-off between over-flagging and missed harm |
+| **Calibration** | Calibration curves: how well predicted confidence matches outcomes |
+| **Responsible evaluation** | Dataset documentation, ethics and careful interpretation of subgroup results |
 
-### Literature review strategy
+### Literature search
 
-The plan compares two approaches to finding and selecting relevant research:
+The plan compares two ways of finding related work:
 
-1. **Keyword-based discovery:** More targeted, reproducible searches shaped by explicit inclusion and exclusion criteria.
-2. **AI-assisted discovery:** Wider identification of related work, followed by independent verification of sources, venues and relevance.
+1. **Keyword search:** targeted, repeatable searches with explicit inclusion and exclusion criteria.
+2. **AI-assisted search:** wider discovery of related work, with every source then checked for venue and relevance.
 
-The source document reports the strengths and limitations of each method and retains the academic disclosure of the tools used during literature discovery.
+The plan weighs up the two approaches and discloses the tools used.
 
-## Research planning
+## Workplan
 
-![Proposed dissertation workplan](assets/research-workplan.png)
+![The proposed dissertation workplan](assets/research-workplan.png)
 
-The submission includes an original workplan and records how the proposed research scope changed after feedback: from a broad investigation of LLM risks to fairness and robustness in toxicity-oriented detection, with greater emphasis on rigorous evaluation, calibration and false-positive trade-offs.
+The plan also records how the scope narrowed after feedback: from LLM risks in general to fairness and robustness in toxicity detection, with more focus on rigorous evaluation, calibration and false-positive trade-offs.
 
-## Scope and status
+---
 
-This is an **individual, 17-page academic research proposal submitted in December 2025**, not the finished dissertation. No model weights, research datasets or experimental results are included in this module folder.
-
-[Back to the module](../README.md) · [Provenance and attribution](../PROVENANCE.md)
+<sub>[← Back to Research and Innovation Methods](../README.md) · [Year 5](../../README.md)</sub>

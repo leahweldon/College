@@ -1,4 +1,6 @@
-# Assignment 03 - Adversarial Search and Reinforcement Learning
+<sub>[← CS7IS2 · Artificial Intelligence](../README.md) · [Year 5](../../README.md)</sub>
+
+# Assignment 03 · Adversarial Search and Reinforcement Learning
 
 **Individual coursework · CS7IS2 · April 2026**
 
@@ -26,4 +28,6 @@ When should a game-playing agent search, and when can a learned policy compete? 
 
 The 54-page report covers the algorithms, experimental design, all results, discussion and code appendices.
 
-[← Return to module overview](../README.md)
+---
+
+<sub>[← Back to Artificial Intelligence](../README.md) · [Year 5](../../README.md)</sub>

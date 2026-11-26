@@ -1,17 +1,19 @@
+<sub>[← CSU23021 · Microprocessor Systems](../../README.md) · [Year 2](../../../README.md)</sub>
 
-# LAB09 NOTES
+# Lab 09 · ADC, timer interrupts and PIO
 
-## Repository Files
+**CSU23021 · Microprocessor Systems · Trinity College Dublin · Year 2 · 2022–23**  
+**C · ARM Thumb assembly · PIO**
+
+Reading the RP2040's on-chip temperature sensor through the ADC, on a timer alarm interrupt set up in assembly, and changing the colour of an RGB LED with the temperature, driven by a Programmable I/O (PIO) program. The `put_pixel` helper comes from the Pico SDK's `ws2812` example.
+
+## Files
 
 - [`CMakeLists.txt`](CMakeLists.txt)
 - [`lab09.c`](lab09.c)
 - [`lab09.S`](lab09.S)
 - [`lab09.pio`](lab09.pio)
 
-## Lab Notes
+---
 
-The archived laboratory materials include C source code, ARM assembly and a Programmable I/O (PIO) source file for the Raspberry Pi Pico.
-
-The retained written exercise instructions also reference analogue-to-digital converter (ADC) readings, floating-point temperature conversions and hexadecimal representations.
-
-> The original lab instructions were distributed through Trinity College Dublin Blackboard and are not included in this public archive.
+<sub>[← Back to Microprocessor Systems](../../README.md) · [Year 2](../../../README.md)</sub>

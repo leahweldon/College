@@ -1,26 +1,29 @@
+<sub>[← CSU23021 · Microprocessor Systems](../../README.md) · [Year 2](../../../README.md)</sub>
 
-# LAB08 NOTES
+# Lab 08 · Cache memory
 
-## Repository Files
+**CSU23021 · Microprocessor Systems · Trinity College Dublin · Year 2 · 2022–23**  
+**Written exercise · ARM assembly**
+
+A written lab on how caches work, with timing estimates for an ARM assembly loop.
+
+## Files
 
 - [`CMakeLists.txt`](CMakeLists.txt)
 - [`lab08.c`](lab08.c)
 - [`lab08.S`](lab08.S)
 - [`lab08_rslt.md`](lab08_rslt.md)
 
-## Lab Notes
+## Answers
 
-This laboratory explores cache memory organisation, performance and management.
+[`lab08_rslt.md`](lab08_rslt.md) has my answers on:
 
-The accompanying written exercise covers:
+- why software developers should care about caches
+- write-through and write-back caching
+- direct-mapped, fully associative and N-way set-associative caches
+- cache management and replacement
+- how long an assembly loop takes with a cold cache, a warm cache and no cache
 
-- The importance of CPU caches for software performance.
-- Write-through and write-back caching strategies.
-- Direct-mapped, fully associative and N-way set-associative cache organisations.
-- Cache management and replacement considerations.
-- ARM assembly loop execution under different cache conditions.
-- Estimated execution times for cold caches, warm caches and disabled caches.
+---
 
-See [`lab08_rslt.md`](lab08_rslt.md) for the original written answers, assembly example and performance calculations.
-
-> The original lab instructions were distributed through Trinity College Dublin Blackboard and are not included in this public archive.
+<sub>[← Back to Microprocessor Systems](../../README.md) · [Year 2](../../../README.md)</sub>

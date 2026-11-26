@@ -1,18 +1,27 @@
-# String List — Exam Exercise
+<sub>[← CSU22014 · Systems Programming I](../../README.md) · [Year 2](../../../README.md)</sub>
 
-A linked-list representation of strings in C, retained from the CSU22014 Systems Programming I exam materials.
+# String list · Exam exercise
+
+**CSU22014 · Systems Programming I · Trinity College Dublin · Year 2 · 2022–23**  
+**C · GCC · Make**
+
+Strings stored as linked lists of characters, written for the module's exam.
 
 ## Operations
 
-- Allocate an empty list string or convert a C string to a linked list
-- Copy and concatenate strings without sharing node ownership
-- Reverse a string and search for substrings
-- Release all allocated nodes and the list wrapper
+- Create an empty string, or convert a C string into a list
+- Copy and concatenate strings, each with its own nodes
+- Reverse a string and search for a substring
+- Free every node and the list itself
 
-## Build and verify
+## Build and test
 
-Run `make test` to compile and execute the supplied `mystring_main.c` checks. The curated version returned `0 errors encountered`. It also ran successfully under AddressSanitizer and UndefinedBehaviorSanitizer (leak detection disabled for the supplied test driver).
+```bash
+make test
+```
 
-## Provenance and maintenance
+The test driver reports `0 errors encountered`, and the code also runs cleanly under AddressSanitizer and UndefinedBehaviorSanitizer. The header and test driver were written by David Gregg, the module's lecturer, and carry his credit.
 
-The header and test driver carry their original David Gregg attribution.
+---
+
+<sub>[← Back to Systems Programming I](../../README.md) · [Year 2](../../../README.md)</sub>

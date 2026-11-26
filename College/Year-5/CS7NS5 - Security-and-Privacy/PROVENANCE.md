@@ -1,3 +1,5 @@
+<sub>[← CS7NS5 · Security and Privacy](README.md) · [Year 5](../README.md)</sub>
+
 # Provenance & Attribution
 
 **CS7NS5 - Security & Privacy**  
@@ -24,4 +26,6 @@ The report discusses experiments from the dissertation; those experiments and th
 
 The report cites published research, public model repositories, standards and EU legislation; all are credited in its bibliography.
 
-[Return to module overview](README.md)
+---
+
+<sub>[← Back to Security and Privacy](README.md) · [Year 5](../README.md)</sub>

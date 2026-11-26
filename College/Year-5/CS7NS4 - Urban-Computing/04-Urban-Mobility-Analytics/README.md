@@ -1,12 +1,15 @@
-# Assignment 4 - Urban Mobility Analytics Dashboard
+<sub>[← CS7NS4 · Urban Computing](../README.md) · [Year 5](../../README.md)</sub>
 
-**Individual final implementation · December 2025**
+# Assignment 4 · Urban mobility analytics dashboard
 
-The final course iteration combines a mobile logger, Firebase session storage, a browser-side analytics module and a dashboard for reviewing recorded journeys. It adds movement-state classification, distance and speed statistics, weather context, heuristic event flags and risk-coloured route segments.
+**CS7NS4 · Urban Computing · Trinity College Dublin · Year 5 · December 2025**
+**Vue · TypeScript · Firebase · Leaflet · Chart.js**
 
-[![Cropped original dashboard metrics; precise route details excluded](assets/dashboard-metrics.jpg)](assets/dashboard-metrics.jpg)
+The final version of Urban Data Logger: a phone logger, Firebase session storage, an analytics module that runs in the browser, and a dashboard for reviewing journeys. It classifies movement, calculates distance and speed statistics, adds weather context, flags events and colours route segments by risk.
 
-*Cropped from an original assignment screenshot to show the visual design without reproducing a real GPS journey.*
+[![Dashboard metrics](assets/dashboard-metrics.jpg)](assets/dashboard-metrics.jpg)
+
+*Cropped to show the dashboard's design without revealing a real route.*
 
 ## Architecture
 
@@ -20,46 +23,46 @@ flowchart TD
     F --> D[Dashboard.vue]
 ```
 
-The analytics are implemented in **[`src/analysis.ts`](app/src/analysis.ts)** and executed by the client application; computed summaries are subsequently written to Firebase. This distinguishes the implementation from a server-side batch job or Firebase Cloud Function.
+The analysis in **[`src/analysis.ts`](app/src/analysis.ts)** runs in the browser, and its results are written back to Firebase for the dashboard.
 
-## Key components
+## Components
 
-| File | Implementation |
+| File | Role |
 |---|---|
-| [`LoggerView.vue`](app/src/LoggerView.vue) | Smartphone GPS and motion logging; session data and weather ingestion |
-| [`analysis.ts`](app/src/analysis.ts) | Haversine distances, speed-based segments, motion-derived jerk estimate, heuristic risk and event classification |
+| [`LoggerView.vue`](app/src/LoggerView.vue) | GPS and motion logging on the phone; session and weather uploads |
+| [`analysis.ts`](app/src/analysis.ts) | Haversine distances, speed segments, jerk from acceleration, risk scoring and event detection |
 | [`Dashboard.vue`](app/src/Dashboard.vue) | Session list, charts, Leaflet route map, insights and daily summaries |
-| [`App.vue`](app/src/App.vue) | Navigation between the logger and dashboard |
-| [`firebase.ts`](app/src/firebase.ts) | Configurable Firebase Realtime Database client |
+| [`App.vue`](app/src/App.vue) | Navigation between the logger and the dashboard |
+| [`firebase.ts`](app/src/firebase.ts) | Firebase Realtime Database client, configured from environment variables |
 
-## Analysis design
+## Analysis
 
-- **Movement:** Computes distances between GPS observations using the Haversine formula; derives average and peak speed and stopped/slow/moving time.
-- **Motion:** Estimates one-axis jerk using successive X-acceleration samples, flags threshold-based braking and speed events.
-- **Weather:** Aligns weather observations with mobility segments by timestamp.
-- **Session interpretation:** Produces risk categories, a heuristic driving-style score, data-quality flags, event lists and short explanatory summaries.
-- **Persistence:** Saves detailed results under `/analysis/{sessionId}` and summary records under `/sessions`, `/sessions_index` and `/daily_summaries`.
+- **Movement:** distances between GPS points with the Haversine formula; average and peak speed; time spent stopped, slow and moving.
+- **Motion:** jerk estimated from successive acceleration samples, with threshold-based braking and speed events.
+- **Weather:** weather readings matched to journey segments by time.
+- **Sessions:** risk categories, a driving-style score, data-quality flags, an event list and a short written summary.
+- **Storage:** detailed results under `/analysis/{sessionId}`, and summaries under `/sessions`, `/sessions_index` and `/daily_summaries`.
 
-These heuristics are **not calibrated or independently validated indicators of actual driving safety**.
+The risk and driving-style scores are rule-based, built to show the geospatial analysis and data fusion.
 
-## Original visual evidence
+## Event log
 
-[![Original dashboard event-log crop](assets/event-list.png)](assets/event-list.png)
+[![The dashboard's event log](assets/event-list.png)](assets/event-list.png)
 
-The selected screenshots demonstrate the submitted interface. Raw GPS points, full route maps and the original 64 MB demonstration recording are kept out of the public portfolio because they expose a personal movement trace.
+Raw GPS data, full route maps and the demo video aren't included because they show a real person's movements.
 
-## Local setup
+## Running it
 
 ```bash
 cd app
 npm ci
 cp .env.example .env.local
-# Set your own isolated Firebase project values in .env.local.
+# Add your own Firebase project's settings to .env.local
 npm run dev
 ```
 
-An isolated Firebase project with suitable authorization and database rules is required for connected operations. A browser must also support the required location/motion sensor APIs.
+You'll need your own Firebase project with authentication and database rules, and a browser with location and motion sensor support. See the [security notes](../SECURITY.md).
 
-The original source is preserved except for the Firebase web configuration, which uses environment values in the public version. The full personal-data reports and recordings are archived privately.
+---
 
-[← Module overview](../README.md) · [Security and privacy notes](../SECURITY.md)
+<sub>[← Back to Urban Computing](../README.md) · [Year 5](../../README.md)</sub>

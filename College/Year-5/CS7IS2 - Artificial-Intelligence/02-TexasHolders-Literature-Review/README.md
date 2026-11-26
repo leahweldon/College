@@ -1,4 +1,6 @@
-# Assignment 02 - TexasHolders: AI Approaches to No-Limit Texas Hold'em
+<sub>[← CS7IS2 · Artificial Intelligence](../README.md) · [Year 5](../../README.md)</sub>
+
+# Assignment 02 · TexasHolders: AI Approaches to No-Limit Texas Hold'em
 
 **Six-person group literature review · CS7IS2 · March 2026**
 
@@ -31,4 +33,6 @@ Ellen Clarke · Jamie Flanagan · Faith Olopade · Jaedon Paget · Martha Ryan �
 
 See [CONTRIBUTIONS.md](CONTRIBUTIONS.md) for each member's sections and papers.
 
-[← Return to module overview](../README.md)
+---
+
+<sub>[← Back to Artificial Intelligence](../README.md) · [Year 5](../../README.md)</sub>

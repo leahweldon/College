@@ -1,15 +1,14 @@
+<sub>[← CS7NS4 · Urban Computing](README.md) · [Year 5](../README.md)</sub>
 
-# Security & Privacy
+# Security and privacy
 
-**CS7NS4 - Urban Computing | Urban Data Logger**
+**CS7NS4 · Urban Computing · Urban Data Logger**
 
 ## Overview
 
-Urban Data Logger is an academic application developed to explore smartphone sensing, urban data collection, cloud integration and mobility analytics.
+Urban Data Logger collects location, motion and session data from a phone, so privacy and access control were part of its design.
 
-Because the application processes location, motion and session data, privacy and access control are important considerations.
-
-## Sensitive Data
+## Sensitive data
 
 The application may process the following categories of information:
 
@@ -26,26 +25,24 @@ Removing a person's name does not necessarily anonymise their movement data.
 
 Location traces can remain identifying when combined with timestamps, repeated destinations or other contextual information.
 
-## Public Repository Boundaries
+## What's not in this repository
 
-The public coursework archive excludes original personal journey datasets and other information that could disclose private movement patterns.
-
-The following materials are intentionally not distributed:
+Anything that could reveal someone's movements is left out:
 
 - Raw GPS and motion CSV recordings.
 - Original participant and device identifiers.
 - Unredacted personal route visualisations.
 - Demonstration recordings containing identifiable journey data.
 - Original Firebase project configuration values.
-- Full historical reports containing sensitive backend or location information.
+- The full reports, which contain backend and location details.
 
-Selected diagrams and interface screenshots are retained where they can be presented without disclosing precise travel paths.
+The diagrams and screenshots included don't show precise routes.
 
-## Firebase Configuration
+## Firebase configuration
 
 Assignments 3 and 4 use Firebase Realtime Database through the Firebase JavaScript SDK.
 
-The public source loads Firebase configuration from Vite environment variables rather than embedding the historical project values directly in the source files.
+The code reads its Firebase configuration from Vite environment variables, so no project values are stored in the source.
 
 ### Local configuration
 
@@ -71,7 +68,7 @@ VITE_FIREBASE_APP_ID=
 
 The local environment file is excluded from version control.
 
-### Important Security Distinction
+### Configuration is not access control
 
 Firebase web configuration values are not a substitute for authentication or authorisation.
 
@@ -88,7 +85,7 @@ For a real multi-user application, this would require:
 - Appropriate data retention and deletion controls.
 - Consideration of Firebase App Check and abuse prevention.
 
-## Safe Local Development
+## Developing locally
 
 For inspection or experimentation:
 
@@ -102,7 +99,7 @@ For inspection or experimentation:
 
 Assignments 3 and 4 should not be connected to a personal or production Firebase database without reviewing the application's access-control assumptions.
 
-## Browser Permissions
+## Browser permissions
 
 The application relies on browser-provided access to geolocation and device-motion measurements.
 
@@ -115,23 +112,13 @@ Availability depends on:
 
 Access to device sensors should be initiated with the user's knowledge and permission.
 
-## Analytics Limitations
+## What the analytics are for
 
-The final assignment calculates mobility metrics and detects movement events using predefined thresholds.
+The final version calculates mobility metrics and detects events using set thresholds, to show geospatial computation, data fusion and dashboard design. Its scores aren't meant as assessments of a driver, road safety or legal compliance.
 
-These outputs are intended to demonstrate geospatial computation, data fusion and dashboard visualisation.
+## Before a real deployment
 
-They are not independently validated assessments of:
-
-- Driver competence or behaviour.
-- Road safety.
-- Accident probability.
-- Legal speed compliance.
-- Individual risk or liability.
-
-## Production Readiness
-
-Before any real-world deployment, the application would require further work covering:
+A public release would also need:
 
 - Authentication and authorisation.
 - Database security-rule validation.
@@ -142,8 +129,8 @@ Before any real-world deployment, the application would require further work cov
 - Secure deployment configuration.
 - Privacy and security testing.
 
-## Responsible Use
+See [PROVENANCE.md](PROVENANCE.md) for what's included and why.
 
-The source is provided for academic inspection and learning.
+---
 
-For further information about original submissions and publication decisions, see [PROVENANCE.md](PROVENANCE.md).
+<sub>[← Back to Urban Computing](README.md) · [Year 5](../README.md)</sub>

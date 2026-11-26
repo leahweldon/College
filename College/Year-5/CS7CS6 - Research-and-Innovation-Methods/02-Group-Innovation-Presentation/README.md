@@ -1,52 +1,42 @@
-# Assignment 02 · Group Innovation Presentation
+<sub>[← CS7CS6 · Research and Innovation Methods](../README.md) · [Year 5](../../README.md)</sub>
 
-**TestMate - An AI-Powered Learning Tool for Software Testing**  
-**Group 36 · CS7CS6 · 2025–2026**
+# Assignment 02 · Group innovation presentation
+
+**CS7CS6 · Research and Innovation Methods · Trinity College Dublin · Year 5 · 2025–26**
+**TestMate · Group 36**
 
 [**View the 26-slide presentation (PDF)**](TestMate-Group-Innovation-Presentation.pdf)
 
-## Presenting the innovation case
+## The pitch
 
-The presentation communicates the TestMate concept and the evidence assembled in the group innovation plan. It combines a product narrative with business-model assumptions, responses to early customer discovery, responsible-innovation considerations and proposed next steps.
+The presentation makes the case for TestMate from the [innovation plan](../01-Group-Innovation-Plan/README.md): where the idea came from in TestPilot, the explanation-first value proposition, customer segments, channels, revenue, competition, our hypotheses and what the surveys and interviews found, the Ethics Canvas, the projected economics and the next experiments.
 
-The slide deck addresses the concept's origins in TestPilot, its explanation-first value proposition, customer segments, channels, revenue, competitive context, hypotheses, exploratory survey/interview findings, the Ethics Canvas, projected economics and future experiments.
+## Prototype
 
-**The work is an academic proposal, not a product launch.** Mock-ups show the envisioned student and educator experience; forecast metrics are based on assumptions, and survey findings reflect a small exploratory sample.
+We designed student and educator interfaces in the style of a VS Code extension. These stills are from the walkthrough videos I recorded:
 
-## Prototype previews
-
-The group created high-fidelity, VS Code-inspired student and educator interface mock-ups during the concept-validation work. The stills below are taken from the original presentation-era walkthrough recordings.
-
-| Student-facing concept | Educator-facing concept |
+| Student view | Educator view |
 |:---:|:---:|
-| ![Student-side TestMate learning interface](assets/student-prototype.jpg) | ![Educator-side TestMate dashboard concept](assets/educator-prototype.jpg) |
+| ![The student-side TestMate learning interface](assets/student-prototype.jpg) | ![The educator-side TestMate dashboard](assets/educator-prototype.jpg) |
 
-These images illustrate the proposed experience. They do not establish a working VS Code extension or a deployed educator dashboard. The original demonstration recordings are **not included in this repository**.
+## What it covers
 
-## Scope of the presentation
-
-- **Problem and proposed solution:** Supporting novice programmers through test generation accompanied by explanations.
-- **Go-to-market hypotheses:** IDE-first distribution, university buyers, educational trials and student channels.
-- **Evidence gathering:** Student and educator questionnaires, prototype walkthroughs and demonstrator interviews.
-- **Business feasibility:** Cost assumptions, potential subscription revenue, break-even calculations and sensitivity to adoption.
-- **Ethics and evaluation:** Responsible AI and educational integrity, including plans for oversight and future validation.
-
-The presentation contains a 26-slide overview, but does not establish a live revenue stream, confirmed institutional partnership, completed pilot or validated production software.
-
+- **Problem and solution:** helping novice programmers learn testing through generated tests with explanations.
+- **Go-to-market:** IDE-first distribution, universities as buyers, trials with courses, and student channels.
+- **Evidence:** student and educator surveys, prototype walkthroughs and demonstrator interviews.
+- **Business case:** costs, subscription revenue, break-even and sensitivity to adoption.
+- **Ethics:** responsible AI, academic integrity, oversight and future validation.
 
 ## My contribution
 
-My contribution to the TestMate presentation included refining the student- and educator-facing interface mock-ups and recording and editing the two prototype walkthroughs used to demonstrate the proposed experience. I also styled all of the presentation slides.
+I refined the student and educator interface designs, recorded and edited both prototype walkthroughs, and styled all of the slides.
 
-The portfolio includes selected still images from those recordings to illustrate the interface concepts. The original videos are retained privately rather than distributed in this repository.
-
-The presentation was developed collaboratively by **Group 36**:
+## Team
 
 Dylan Thompson · Shaurya Varma · Rehaan Viswanathan · Yuxin Wan · Meng Wang · Leah Weldon · Jacob Wilson Sharpe
 
-The slide deck represents the group's collective research and innovation work. Individual contributions are documented where established by the original innovation plan.
+Student numbers are removed from the title slide. The walkthrough videos aren't included.
 
-The public-display presentation omits student identification numbers from its title slide.
+---
 
-
-[Innovation plan](../01-Group-Innovation-Plan/README.md) · [Provenance and attribution](../PROVENANCE.md)
+<sub>[← Back to Research and Innovation Methods](../README.md) · [Year 5](../../README.md)</sub>

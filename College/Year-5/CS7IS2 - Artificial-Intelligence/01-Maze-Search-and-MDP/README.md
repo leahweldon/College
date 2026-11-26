@@ -1,4 +1,6 @@
-# Assignment 01 - Maze Search and MDP
+<sub>[← CS7IS2 · Artificial Intelligence](../README.md) · [Year 5](../../README.md)</sub>
+
+# Assignment 01 · Maze Search and MDP
 
 **Individual coursework · CS7IS2 · February 2026**
 
@@ -25,4 +27,6 @@ When is it worth modelling navigation as a Markov Decision Process instead of ju
 
 The 38-page report covers the design, results for every configuration, discussion and code appendices.
 
-[← Return to module overview](../README.md)
+---
+
+<sub>[← Back to Artificial Intelligence](../README.md) · [Year 5](../../README.md)</sub>

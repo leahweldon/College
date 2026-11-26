@@ -1,16 +1,17 @@
-# Group 28 — Local Sports Club UML Design Project
+<sub>[← CSU22041 · Information Management I](../../README.md) · [Year 2](../../../README.md)</sub>
 
-**Course:** CSU22041 Information Management I, Trinity College Dublin  
-**Original submission date:** 14 October 2022  
-**Domain:** Local sports club registration and management
+# Group 28 · Local sports club UML design
+
+**CSU22041 · Information Management I · Trinity College Dublin · Year 2 · Submitted 14 October 2022**  
+**UML · Systems analysis**
 
 ## Project summary
 
-The team modelled a sports-club information system. The original collaborative report covers background research, an ethics canvas, use cases, a UML class diagram, two UML activity diagrams, limitations and division of work. One activity diagram explores online registration for members and referees; another covers activities after entering the club.
+The team modelled a sports-club information system. The group report covers background research, an ethics canvas, use cases, a UML class diagram, two UML activity diagrams, limitations and division of work. One activity diagram explores online registration for members and referees; another covers activities after entering the club.
 
-## Verified individual contribution
+## My contribution
 
-The original Group 28 report identifies **Leah Weldon** as responsible for:
+The report credits me with:
 
 - Creating the UML activity diagram for the user online registration process.
 - Researching background information.
@@ -18,8 +19,12 @@ The original Group 28 report identifies **Leah Weldon** as responsible for:
 - Presenting the diagram in the video presentation.
 - Contributing to the UML design report.
 
-The original presentation script is archived in `../Presentation/Registration-Activity-Diagram-Script.md` and the activity diagram in `../UML/Registration-Activity-Diagram.jpeg`.
+My presentation script is in `../Presentation/Registration-Activity-Diagram-Script.md` and the activity diagram in `../UML/Registration-Activity-Diagram.jpeg`.
 
-## Collaborative attribution
+## Team
 
-The original report credits the following group members: **Leah Weldon, Meng Wang, Xingqiao Xu, Antoni Zapedowski and Yuheng Ye**. This document does not claim sole authorship of the group's other diagrams or report.
+**Leah Weldon, Meng Wang, Xingqiao Xu, Antoni Zapedowski and Yuheng Ye**. The other diagrams and most of the report are the rest of the group's work.
+
+---
+
+<sub>[← Back to Information Management I](../../README.md) · [Year 2](../../../README.md)</sub>
