@@ -1,6 +1,8 @@
-# CS7IS5 - Adaptive Applications
+<sub>[← Year 5](../README.md) · [All years](../../../README.md)</sub>
 
-**Trinity College Dublin · Integrated Master's in Computer Science · Year 5 · 2025–2026**
+# CS7IS5 · Adaptive Applications
+
+**Trinity College Dublin · Year 5 · 2025–26**  
 
 **User Modelling · Adaptive Presentation · Scrutability · React · TypeScript · Human-Centred AI**
 
@@ -10,7 +12,7 @@ This module covered user modelling, content adaptation, scrutability and the eth
 
 ---
 
-## Featured project · Clarity Layer
+## Featured project: Clarity Layer
 
 [![Clarity Layer onboarding with bionic-reading preview and persona presets](assets/onboarding.png)](https://github.com/leahweldon/Clarity-Layer)
 
@@ -73,9 +75,9 @@ CS7IS5 - Adaptive-Applications/
 
 ---
 
-## Academic Context
+## Academic context
 
-**Module:** CS7IS5 - Adaptive Applications  
+**Module:** CS7IS5 · Adaptive Applications  
 **Institution:** Trinity College Dublin  
 **Programme:** Integrated Master's in Computer Science  
 **Academic Year:** 2025–2026  
@@ -83,4 +85,8 @@ CS7IS5 - Adaptive-Applications/
 
 Assignment 1 is a five-person group project, with all contributors credited. Assignment 2 is individual work. Lecture material, case studies, assigned readings and other teams' projects are not included.
 
-For further details, see [Provenance and Attribution](PROVENANCE.md).
+For further details, see [Provenance and attribution](PROVENANCE.md).
+
+---
+
+<sub>[← Back to Year 5](../README.md) · [All years](../../../README.md)</sub>
