@@ -1,6 +1,8 @@
-# CS7IS3 - Information Retrieval & Web Search
+<sub>[← Year 5](../README.md) · [All years](../../../README.md)</sub>
 
-**Trinity College Dublin · Integrated Master's in Computer Science · Year 5 · 2025–2026**
+# CS7IS3 · Information Retrieval and Web Search
+
+**Trinity College Dublin · Year 5 · 2025–26**  
 
 **Apache Lucene · Java · BM25 · TF-IDF · Pseudo-Relevance Feedback · Rank Fusion · TREC Evaluation**
 
@@ -10,7 +12,7 @@ This module answers that question in two steps: an individual study comparing ra
 
 ---
 
-## Featured project · Query Potter
+## Featured project: Query Potter
 
 [![Query Potter and the Order of the Index](assets/query-potter.png)](https://github.com/leahweldon/Query-Potter)
 
@@ -85,9 +87,9 @@ CS7IS3 - Information-Retrieval-and-Web-Search/
 
 ---
 
-## Academic Context
+## Academic context
 
-**Module:** CS7IS3 - Information Retrieval & Web Search  
+**Module:** CS7IS3 · Information Retrieval and Web Search  
 **Institution:** Trinity College Dublin  
 **Programme:** Integrated Master's in Computer Science  
 **Academic Year:** 2025–2026  
@@ -95,4 +97,8 @@ CS7IS3 - Information-Retrieval-and-Web-Search/
 
 Assignment 1 is individual work. Assignment 2 is a five-person group project, with all contributors credited. The TREC and Cranfield collections, relevance judgements and course materials are not redistributed.
 
-For further details, see [Provenance and Attribution](PROVENANCE.md).
+For further details, see [Provenance and attribution](PROVENANCE.md).
+
+---
+
+<sub>[← Back to Year 5](../README.md) · [All years](../../../README.md)</sub>
