@@ -1,6 +1,8 @@
-# CSU44012 - Topics in Functional Programming
+<sub>[← Year 4](../README.md) · [All years](../../../README.md)</sub>
 
-**Trinity College Dublin · Computer Science · Year 4 · 2024–2025**  
+# CSU44012 · Topics in Functional Programming
+
+**Trinity College Dublin · Year 4 · 2024–25**  
 **Language:** Haskell · **Tooling:** GHC, Stack and Cabal
 
 Topics in Functional Programming brought together abstract functional-programming concepts and practical systems development. The coursework spans **parallel evaluation, custom monads, recursive data structures, effect handling, graphical domain-specific languages, interpreters and interactive web applications**.
@@ -61,7 +63,7 @@ See the [weekly exercise index](Weekly-Exercises/README.md) for more information
 
 The [Week 1 report](Weekly-Exercises/01-Parallel-Quicksort/Week-01-Parallelism-Report.pdf) investigates the interaction between Haskell's lazy evaluation and explicit parallelism. It compares a quicksort expression using `par` with a variant that forces evaluation of list elements using `seq` before parallel work is requested.
 
-The recorded measurements illustrate a trade-off: forcing evaluation reduced mutator time in that experiment but increased garbage-collection time and reduced the reported productivity percentage. The figures are observations from the original exercise, not general performance claims about Haskell or a reproducible benchmark suite.
+The measurements show a trade-off: forcing evaluation reduced mutator time in that experiment but increased garbage-collection time and lowered the reported productivity percentage.
 
 ## Research engagement
 
@@ -85,7 +87,7 @@ stack build
 stack exec <executable-name>
 ```
 
-The executable name is listed in that exercise's README or `package.yaml`. Some exercises use historical dependency snapshots or interactive terminal input; the weekly projects have not been individually verified against a current toolchain. The smaller weekly exercises are demonstrations rather than comprehensive test suites.
+The executable name is listed in that exercise's README or `package.yaml`. Some exercises pin older Stack snapshots or read interactive terminal input.
 
 ## Repository contents
 
@@ -115,6 +117,10 @@ CSU44012 - Topics-in-Functional-Programming/
 
 ## Academic context
 
-This work was completed for **CSU44012 - Topics in Functional Programming** during the fourth year of Computer Science at Trinity College Dublin, in the **2024–2025 academic year**. The repository distinguishes my coursework and reports from reusable Haskell tooling and teaching material where applicable.
+This work was completed for **CSU44012 - Topics in Functional Programming** during the fourth year of Computer Science at Trinity College Dublin, in the **2024–2025 academic year**. Reusable Haskell tooling and teaching material are credited where they appear.
 
 For source attribution and project ownership, see [Academic provenance](PROVENANCE.md).
+
+---
+
+<sub>[← Back to Year 4](../README.md) · [All years](../../../README.md)</sub>
