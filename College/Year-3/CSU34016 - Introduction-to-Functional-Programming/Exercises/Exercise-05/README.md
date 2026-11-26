@@ -1,17 +1,22 @@
-# Exercise 05 - Formal Proofs and Equational Reasoning
+<sub>[← CSU34016 · Introduction to Functional Programming](../../README.md) · [Year 3](../../../README.md)</sub>
 
-This directory contains the Exercise 5 proof scripts from **CSU34016 – Introduction to Functional Programming** (2023–2024).
+# Exercise 05 · Equational reasoning
 
-## Contents
+**CSU34016 · Introduction to Functional Programming · Trinity College Dublin · Year 3 · 2023–24**
+**Haskell · course proof language**
 
-| File | Role |
+Four formal proofs about Haskell functions, written in the course's proof language and checked with its `proof-check` tool.
+
+| File | Contents |
 |---|---|
-| [`Ex5Q1.thr`](Ex5Q1.thr) | Coursework proof for Question 1 |
-| [`Ex5Q2.thr`](Ex5Q2.thr) | Coursework proof for Question 2 |
-| [`Ex5Q3.thr`](Ex5Q3.thr) | Coursework proof for Question 3 |
-| [`Ex5Q4.thr`](Ex5Q4.thr) | Coursework proof for Question 4 |
-| [`Ex5.hs`](Ex5.hs) | Generated Haskell exercise definitions referenced by the proofs |
+| [`Ex5Q1.thr`](Ex5Q1.thr) | Proof for Question 1 |
+| [`Ex5Q2.thr`](Ex5Q2.thr) | Proof for Question 2 |
+| [`Ex5Q3.thr`](Ex5Q3.thr) | Proof for Question 3 |
+| [`Ex5Q4.thr`](Ex5Q4.thr) | Proof for Question 4 |
+| [`Ex5.hs`](Ex5.hs) | The generated Haskell definitions the proofs are about |
 
-The four `.thr` files come from a **single, internally consistent set** in the original `FPCW/theories/` directory. Other archive copies contain different personalised question parameters and have not been merged into this set.
+The proofs use induction, rewriting, reduction and case analysis, and import the course's standard theories (`Arithmetic`, `Boolean`, `Equality` and `List`). All four come from the same personalised question set. The `proof-check` tool and its theory library belong to the course and aren't included.
 
-These files use the course-specific theory/proof language and import reference theories such as `Arithmetic`, `Boolean`, `Equality`, and `List`. The course's `proof-check` system and its reference theory library are external dependencies, not student-authored deliverables; they are not included in this archive.
+---
+
+<sub>[← Back to Introduction to Functional Programming](../../README.md) · [Year 3](../../../README.md)</sub>

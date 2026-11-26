@@ -1,16 +1,30 @@
-# Exercise 06 - Calculator with Variables
+<sub>[← CSU33071 · Compiler Design I](../../README.md) · [Year 3](../../../README.md)</sub>
+
+# Exercise 06 · Calculator with variables
+
+**CSU33071 · Compiler Design I · 2023–24 · Flex · Bison · C**
 
 **Sources:** [`calcwithvariables.l`](calcwithvariables.l) · [`calcwithvariables.y`](calcwithvariables.y)
 
-This Flex/Bison exercise introduces a small expression grammar supporting assignment statements, variable references and output statements.
+A small language with assignment statements, single-letter variables and a `print` statement.
 
-## Grammar features
+## Grammar
 
-- Tokenising operators, single-letter variable identifiers, numbers and statement delimiters.
-- Parsing assignment statements using `:=` and a terminating semicolon.
-- Combining addition/subtraction at the expression level with multiplication/division at the factor level.
-- Evaluating expressions and storing values in a variable table.
+- Tokens for operators, single-letter variables, numbers, `print` and the statement terminator `;`
+- Assignment with `:=`
+- Addition and subtraction at the expression level, multiplication and division at the factor level, so precedence comes from the grammar itself
+- A table of 26 variables that statements read from and write to
 
-## Toolchain
+## Running it
 
-The intended implementation combines Bison-generated parser code with a Flex-generated lexer and a C runtime.
+```bash
+bison -d -o calcwithvariables.tab.c calcwithvariables.y
+flex -o lex.yy.c calcwithvariables.l
+cc calcwithvariables.tab.c lex.yy.c -o calc -lfl
+printf 'a := 3 + 4;\nb := a * 2;\nprint b;\n' | ./calc
+14
+```
+
+---
+
+<sub>[← Back to Compiler Design I](../../README.md) · [Year 3](../../../README.md)</sub>

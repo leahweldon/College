@@ -1,19 +1,24 @@
-# Compiler Design I - Exam Practice
+<sub>[← CSU33071 · Compiler Design I](../README.md) · [Year 3](../../README.md)</sub>
+
+# Exam practice
+
+**CSU33071 · Compiler Design I · 2023–24 · Flex · Bison · C**
 
 **Sources:** [`ex2.l`](ex2.l) · [`ex2.y`](ex2.y)
 
-Two retained files that attempts a calculator grammar supporting integer literals, arithmetic operators, square-bracket grouping, unary minus and newline-delimited evaluation.
+A calculator written while practising for the exam. It evaluates integer arithmetic line by line, with square brackets for grouping and unary minus. The exam papers themselves aren't included.
 
-They are grouped separately from the practical exercise submissions. Exam papers and third-party answer material from the original folder are intentionally excluded.
-
-## Build outline
-
-The intended workflow is to generate the parser and token definitions from `ex2.y`, generate the lexer from `ex2.l`, then compile their generated C code together:
+## Running it
 
 ```bash
 bison -d -o ex2.tab.c ex2.y
 flex -o lex.yy.c ex2.l
 cc ex2.tab.c lex.yy.c -o ex2 -lfl
+printf '3+[4*2]\n-5+1\n' | ./ex2
+11
+-4
 ```
 
-These are illustrative commands.
+---
+
+<sub>[← Back to Compiler Design I](../README.md) · [Year 3](../../README.md)</sub>

@@ -1,40 +1,40 @@
-# Melody Masters — Original Submission Frontend
+<sub>[← CSU33012 · Software Engineering](../../../README.md) · [Year 3](../../../../README.md)</sub>
 
-**Trinity College Dublin · CSU33012 Software Engineering · Group 30 · 2023–2024**
+# Melody Masters · First frontend
 
-This directory preserves the **React frontend snapshot** found in the group's original submission folder and it is part of a historical team project.
+**CSU33012 · Software Engineering · Group 30 · 2023–24**
+**React 18 · JavaScript · CSS**
 
-## What is implemented
+The React frontend from the group's submission folder: the game's home screen and player name entry. A later, fuller version is in [`Development-Snapshot/`](../../Development-Snapshot/frontend/README.md).
 
-- A music-game home screen with **Start Game** and **Leaderboard** buttons.
-- Navigation from the home screen to a player-name entry screen.
-- A text input and basic validation for an empty name.
-- CSS styling for the initial screens.
+## Features
 
+- A home screen with **Start Game** and **Leaderboard** buttons
+- Navigation from the home screen to a name-entry screen
+- A name input that rejects empty names
+- CSS styling for both screens
 
 ## Project structure
 
 | Path | Role |
 |---|---|
-| [`src/App.js`](src/App.js) | Screen state and home/name-entry navigation |
-| [`src/Components/HomeScreen.js`](src/Components/HomeScreen.js) | Landing screen |
-| [`src/Components/EnterNameScreen.js`](src/Components/EnterNameScreen.js) | Player-name form |
-| [`src/App.css`](src/App.css) | App-level styles |
-| [`package.json`](package.json) | Original React Scripts dependencies and commands |
+| [`src/App.js`](src/App.js) | Screen state and navigation between home and name entry |
+| [`src/Components/HomeScreen.js`](src/Components/HomeScreen.js) | Home screen |
+| [`src/Components/EnterNameScreen.js`](src/Components/EnterNameScreen.js) | Name-entry form |
+| [`src/App.css`](src/App.css) | Styles |
+| [`package.json`](package.json) | Dependencies and scripts |
 
-## Running the historical snapshot
-
-From this directory, with a compatible Node.js/npm environment:
+## Running it
 
 ```bash
 npm ci
 npm start
 ```
 
-The original scripts also define `npm run build` and `npm test`. **These instructions describe the archived toolchain.** 
+`npm run build` and `npm test` are also available.
 
-## Archive provenance
+The application code is unchanged from the group's project; this README replaces the default Create React App one.
 
-The **application source remains unchanged**. This README replaces the generic *Create React App* starter README, which contained unrelated, occasionally outdated framework documentation links. The README is retrospective editorial documentation; the app itself remains the archived group submission snapshot.
+---
 
-[Back to Melody Masters project overview](../../README.md).
+<sub>[← Back to Software Engineering](../../../README.md) · [Year 3](../../../../README.md)</sub>

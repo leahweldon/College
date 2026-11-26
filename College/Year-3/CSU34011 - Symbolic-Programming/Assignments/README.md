@@ -1,82 +1,45 @@
+<sub>[← CSU34011 · Symbolic Programming](../README.md) · [Year 3](../../README.md)</sub>
 
-# Symbolic Programming — Assignments
+# Assignments
 
-**Module:** CSU34011 — Symbolic Programming  
-**Institution:** Trinity College Dublin  
-**Academic Year:** 2023–2024  
-**Language:** Prolog
+**CSU34011 · Symbolic Programming · Trinity College Dublin · Year 3 · 2023–24**
+**Prolog**
 
-## Overview
-
-This directory contains coursework for CSU34011 — Symbolic Programming, exploring symbolic computation, declarative programming, recursion, definite clause grammars, logical constraints, and finite-state automata.
-
-The assignments demonstrate how problems can be modelled using logical relationships and recursive rules rather than conventional imperative algorithms.
-
-Original coursework was recovered from retained documents and converted into `.pl` source files for easier navigation, inspection, and execution.
-
-## Coursework
+Two Prolog assignments covering recursion over symbolic terms, definite clause grammars, logic puzzles and finite-state automata. Both solve problems by stating logical relationships and recursive rules, rather than writing step-by-step algorithms.
 
 | Assignment | Focus | Source |
 |---|---|---|
-| [Assignment 01 — Recursive Arithmetic](Assignment-01-Recursive-Arithmetic/README.md) | Symbolic numerals, recursive arithmetic, negation, and subtraction | [`assignment-01.pl`](Assignment-01-Recursive-Arithmetic/assignment-01.pl) |
-| [Assignment 02 — DCGs and Automata](Assignment-02-DCGs-and-Automata/README.md) | Grammar recognition, logical constraints, Fibonacci sequences, and finite-state machines | [`assignment-02.pl`](Assignment-02-DCGs-and-Automata/assignment-02.pl) |
+| [01 · Recursive arithmetic](Assignment-01-Recursive-Arithmetic/README.md) | Successor numerals, recursive addition, negation and subtraction | [`assignment-01.pl`](Assignment-01-Recursive-Arithmetic/assignment-01.pl) |
+| [02 · DCGs and automata](Assignment-02-DCGs-and-Automata/README.md) | Grammars, a logic puzzle, Fibonacci sequences and a finite-state machine | [`assignment-02.pl`](Assignment-02-DCGs-and-Automata/assignment-02.pl) |
 
-### Assignment 01 - Recursive Arithmetic
+## Assignment 01 · Recursive arithmetic
 
-The first exercise set explores arithmetic over recursively structured symbolic numerals.
-
-Positive and negative numbers are represented using successor (`s/1`) and predecessor (`p/1`) terms, with zero as the base case.
-
-The implementation progressively introduces:
-
-- Recursive addition of successor numerals.
-- Addition involving predecessor terms.
-- Cancellation of positive and negative representations.
-- Symbolic negation.
-- Subtraction through recursive arithmetic.
-- Compound expressions containing addition and subtraction.
+Arithmetic over numbers built from terms: `s/1` (successor) for positive numbers, `p/1` (predecessor) for negative ones, and `0` as the base case. The exercises build up from addition to cancelling positive and negative terms, negation, subtraction, and expressions mixing both.
 
 **Key predicates:** `add2/3`, `add3/3`, `minus/2`, `add4/3`, `subtract/3`, `add5/3`, `subtract2/3`.
 
-### Assignment 02 - Definite Clause Grammars and Automata
+## Assignment 02 · DCGs and automata
 
-The second assignment explores declarative language recognition, generation, and logical problem-solving.
+Four problems:
 
-It contains four problems:
+1. **String recognition:** a definite clause grammar for strings with a central `0` between a sequence and its reverse.
+2. **Logic puzzle:** three houses with different colours, nationalities and pets.
+3. **Fibonacci:** generating lists of consecutive Fibonacci numbers.
+4. **Finite-state automaton:** recognising a binary language with transitions and accepting states.
 
-1. **String recognition:** A definite clause grammar for strings containing a central zero surrounded by a sequence and its reverse.
-2. **Logical constraints:** A three-house problem involving colours, nationalities, and pets.
-3. **Fibonacci sequences:** Recursive generation of lists containing consecutive Fibonacci numbers.
-4. **Finite-state automata:** Recognition of a binary language using transitions, accepting states, and grammar rules.
+**Key predicates:** `s//0`, `nbd//0`, `all_unique/1`, `fib//0`, `tran/3`, `final/1`, `accept/1`, `l3/2`.
 
-**Key predicates:** `s//0`, `nbd/2`, `all_unique/1`, `fib/2`, `tran/3`, `final/1`, `accept/1`, `l3/2`.
+## Running them
 
-## Running the Programs
-
-The source files can be loaded using SWI-Prolog.
-
-### Assignment 01
+Load either file in SWI-Prolog and type queries at the prompt:
 
 ```bash
-cd Assignment-01-Recursive-Arithmetic
-swipl -s assignment-01.pl
+swipl -s Assignment-01-Recursive-Arithmetic/assignment-01.pl
+swipl -s Assignment-02-DCGs-and-Automata/assignment-02.pl
 ```
 
-### Assignment 02
+Each assignment README has example queries. The assignments were submitted as documents, so the code is stored here as `.pl` files, unchanged, comments and earlier attempts included.
 
-```bash
-cd Assignment-02-DCGs-and-Automata
-swipl -s assignment-02.pl
-```
+---
 
-After loading a source file, enter Prolog queries at the interpreter prompt.
-
-Each assignment README provides further information about its predicates and representative queries.
-
-## Archive Notes
-
-The original Prolog implementations, including their comments, recursive approaches, and experimental clauses, have been preserved.
-
-Accompanying README files were prepared retrospectively to document the original coursework.
-
-Lecture slides, examination materials, lecturer-provided solutions, and unrelated teaching resources are intentionally excluded from this source archive.
+<sub>[← Back to Symbolic Programming](../README.md) · [Year 3](../../README.md)</sub>

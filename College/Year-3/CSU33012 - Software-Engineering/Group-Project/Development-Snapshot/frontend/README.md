@@ -1,35 +1,36 @@
-# Melody Masters — Development Frontend Snapshot
+<sub>[← CSU33012 · Software Engineering](../../../README.md) · [Year 3](../../../../README.md)</sub>
 
-**Trinity College Dublin · CSU33012 Software Engineering · Group 30 · 2023–2024**
+# Melody Masters · Later frontend
 
-This directory contains a **later, more extensive React snapshot** from the group's files.
+**CSU33012 · Software Engineering · Group 30 · 2023–24**
+**React 18 · JavaScript · CSS**
 
-## Components present
+A later, fuller version of the React frontend from the group's files, adding the audio player and leaderboard to the [first frontend](../../Original-Submission/frontend/README.md).
 
-| Component | Purpose | State in archive |
+## Components
+
+| Component | Purpose | Status |
 |---|---|---|
-| [`HomeScreen.js`](src/Components/HomeScreen.js) | Game landing page | Buttons for Play, Listen and Scores |
-| [`EnterNameScreen.js`](src/Components/EnterNameScreen.js) | Player-name entry | Input and nonempty validation |
-| [`AudioPlayer.js`](src/Components/AudioPlayer.js) | Audio replay and answer entry | Prototype |
-| [`Leaderboard.js`](src/Components/Leaderboard.js) | Leaderboard view | Displays two hard-coded sample scores, not persistent results |
-| [`App.js`](src/App.js) | Screen selection | Basic state-based navigation |
+| [`HomeScreen.js`](src/Components/HomeScreen.js) | Home screen | Play, Listen and Scores buttons |
+| [`EnterNameScreen.js`](src/Components/EnterNameScreen.js) | Name entry | Input that rejects empty names |
+| [`AudioPlayer.js`](src/Components/AudioPlayer.js) | Plays a clip and checks the player's answer | Prototype |
+| [`Leaderboard.js`](src/Components/Leaderboard.js) | Leaderboard | Shows two example scores; not yet saved anywhere |
+| [`App.js`](src/App.js) | Screen selection | State-based navigation |
 
-## Known limitations
+## Notes
 
-- The gameplay audio references `./test.mp3`. The recording was excluded from the curated archive because its redistribution rights were not established.
-- The existing `App.test.js` is the unchanged *Create React App* starter test for a “learn react” link, not an application-specific test.
+- The audio player loads `./test.mp3`, which isn't included because the recording's licence couldn't be confirmed. Add your own file to hear the gameplay audio.
+- `App.test.js` is Create React App's default test, not a test of the game.
 
-## Running the historical snapshot
-
-The original [`package.json`](package.json) defines the typical *Create React App* commands:
+## Running it
 
 ```bash
 npm ci
 npm start
 ```
 
-## Archive provenance
+The JavaScript, CSS and assets are unchanged from the group's project; this README replaces the default Create React App one.
 
-The **original JavaScript, CSS, dependencies manifest and assets remain unchanged**. This README is retrospective documentation replacing the default *Create React App* README, whose generic documentation and external links were unrelated to the historical team project.
+---
 
-[Back to Melody Masters project overview](../../README.md).
+<sub>[← Back to Software Engineering](../../../README.md) · [Year 3](../../../../README.md)</sub>

@@ -1,28 +1,29 @@
-# Melody Masters — Backend Prototype
+<sub>[← CSU33012 · Software Engineering](../../README.md) · [Year 3](../../../README.md)</sub>
 
-**Trinity College Dublin · CSU33012 Software Engineering · Group 30 · 2023–2024**
+# Melody Masters · Backend project
 
-This directory preserves the group's **early Java/Spring Boot backend scaffold**. It documents an intended backend architecture, but the retained Java source contains no game-specific controllers, services, data models or REST API endpoints.
+**CSU33012 · Software Engineering · Group 30 · 2023–24**
+**Java 17 · Spring Boot 3.1.5 · Maven**
 
-## Technology and files
+The group's Spring Boot backend project. It was set up for the game's API, but the project ended before any game endpoints were written, so it contains the generated application skeleton only.
 
-- **Java 17**, **Spring Boot 3.1.5**, and **Maven**, as specified by [`pom.xml`](pom.xml).
-- [`MusicGuessingGameApplication.java`](src/main/java/com/group30/musicguessinggame/MusicGuessingGameApplication.java) contains the generated Spring Boot entry point.
-- [`MusicGuessingGameApplicationTests.java`](src/test/java/com/group30/musicguessinggame/MusicGuessingGameApplicationTests.java) is a generated context-load test.
+## Files
 
-## Build and startup status
+- [`pom.xml`](pom.xml): Java 17, Spring Boot 3.1.5 and Maven configuration
+- [`MusicGuessingGameApplication.java`](src/main/java/com/group30/musicguessinggame/MusicGuessingGameApplication.java): the Spring Boot entry point
+- [`MusicGuessingGameApplicationTests.java`](src/test/java/com/group30/musicguessinggame/MusicGuessingGameApplicationTests.java): the generated context-load test
 
-The included Maven wrapper can normally be invoked from this folder with:
+## Running it
 
 ```bash
 ./mvnw test
 ./mvnw spring-boot:run
 ```
 
-Additional setup or disabling unused integrations may be needed before the Spring application can start. There are no implemented game endpoints to exercise.
+Depending on your setup, you may need to configure or disable the unused starter dependencies in `pom.xml` before the app will start.
 
-## Archive provenance
+The source and Maven files are unchanged from the group's project; this README replaces the generated Spring Initializr `HELP.md`.
 
-The Java source, Maven files and project configuration are unchanged. This retrospective README replaces the generated Spring Initializr `HELP.md`, which contained generic framework guides rather than project-specific documentation.
+---
 
-[Back to Melody Masters project overview](../README.md).
+<sub>[← Back to Software Engineering](../../README.md) · [Year 3](../../../README.md)</sub>

@@ -1,28 +1,35 @@
-# Exercise 05 - Roman Numeral Calculator
+<sub>[← CSU33071 · Compiler Design I](../../README.md) · [Year 3](../../../README.md)</sub>
+
+# Exercise 05 · Roman numeral calculator
+
+**CSU33071 · Compiler Design I · 2023–24 · Flex · Bison · C**
 
 **Sources:** [`romcalc.l`](romcalc.l) · [`romcalc.y`](romcalc.y)
 
-A lexer/parser exercise that extends Roman numeral recognition with arithmetic expressions and converts numerical results back into Roman numeral symbols.
+Extends the [Roman numeral parser](../04-Roman-Numerals/README.md) into a calculator: it evaluates arithmetic on Roman numerals and prints the result in Roman numerals.
 
 ## Design
 
-- The Flex specification recognises Roman numeral tokens, arithmetic operators, grouping braces and end-of-line markers.
-- The Bison grammar handles addition, subtraction, multiplication, division and unary minus.
-- A helper function converts calculated integer values into Roman numeral output, using `Z` for zero.
-- The lexer contains checks for a selection of malformed Roman numeral sequences.
+- The lexer recognises numerals, `+ - * /`, braces for grouping and line ends, and rejects a range of malformed numerals.
+- The grammar handles addition, subtraction, multiplication, division (integer) and unary minus.
+- A helper function converts the result back to Roman numerals, printing `Z` for zero and a leading `-` for negatives.
 
-The original parser's precedence declarations and simplified Roman-numeral validation should not be treated as a complete arithmetic-language specification.
-
-## Attribution
-
-The original `romcalc.y` file cites the GeeksforGeeks article *Converting Decimal Number Lying Between 1 to 3999 to Roman Numerals* as a source for its output-conversion routine. The source comment is preserved.
-
-## Build outline
+## Running it
 
 ```bash
 bison -d -o romcalc.tab.c romcalc.y
 flex -o lex.yy.c romcalc.l
 cc romcalc.tab.c lex.yy.c -o romcalc -lfl
+printf 'X+V\n{X+V}*II\nV-X\n' | ./romcalc
+XV
+XXX
+-V
 ```
 
-Requires an appropriately configured Flex/Bison/C toolchain.
+## Credit
+
+The decimal-to-Roman conversion routine is based on the GeeksforGeeks article *Converting Decimal Number Lying Between 1 to 3999 to Roman Numerals*, credited in a comment in `romcalc.y`.
+
+---
+
+<sub>[← Back to Compiler Design I](../../README.md) · [Year 3](../../../README.md)</sub>

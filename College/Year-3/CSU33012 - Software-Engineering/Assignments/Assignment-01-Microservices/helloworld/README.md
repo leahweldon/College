@@ -1,47 +1,38 @@
-# Hello World — Spring Boot REST Service
+<sub>[← CSU33012 · Software Engineering](../../../README.md) · [Year 3](../../../../README.md)</sub>
 
-**CSU33012 – Software Engineering · Trinity College Dublin · 2023–2024**
+# Hello World · Spring Boot REST service
 
-## Overview
+**CSU33012 · Software Engineering · Assignment 01 · 2023–24**
+**Java 17 · Spring Boot · Spring MVC**
 
-The introductory microservice implements two HTTP GET endpoints using Spring MVC annotations and a `HelloController` class. It is a compact exercise in application bootstrapping, controllers and HTTP responses.
+The introductory microservice: two GET endpoints in a `HelloController`, covering application start-up, controllers and HTTP responses.
 
-## API and behaviour
+## Endpoints
 
-| Method | Path | Behaviour |
+| Method | Path | Response |
 |---|---|---|
-| `GET` | `/hello` | Returns `Hello, World!!!` |
-| `GET` | `/howareyou` | Returns `Grand. How are you?` |
+| `GET` | `/hello` | `Hello, World!!!` |
+| `GET` | `/howareyou` | `Grand. How are you?` |
 
 ## Source layout
 
-- `src/main/java/.../HelloworldApplication.java` — Spring Boot application entry point
-- `src/main/java/.../controller/HelloController.java` — REST endpoint handlers
-- `src/test/java/` — preserved application and controller tests
-- `pom.xml` and `.mvn/` — Maven configuration and wrapper
+- `src/main/java/.../HelloworldApplication.java`: the Spring Boot entry point
+- `src/main/java/.../controller/HelloController.java`: the endpoint handlers
+- `src/test/java/`: application and controller tests
+- `pom.xml` and `.mvn/`: Maven configuration and wrapper
+- `.gitlab-ci.yml`: the GitLab CI pipeline the module used for submissions
 
-## Local development
+## Running it
 
-From this application's directory, with Java 17 available:
-
-```sh
-./mvnw spring-boot:run
-```
-
-Run the included tests with:
+From this folder, with Java 17 installed:
 
 ```sh
-./mvnw test
+./mvnw spring-boot:run   # start the service
+./mvnw test              # run the tests
 ```
 
-On Windows, use `mvnw.cmd` instead. Commands document the intended Maven workflow.
+On Windows, use `mvnw.cmd`.
 
-## Notes and limitations
+---
 
-The original `.gitlab-ci.yml` is included as evidence of the historical GitLab CI configuration. It is not a GitHub Actions workflow.
-
-## Historical archive and verification
-
-Some initial structure and tests may have been supplied as part of the teaching materials.
-
-Running locally requires Java 17 or compatible tooling, Maven dependencies, and an appropriate network connection for any external services.
+<sub>[← Back to Software Engineering](../../../README.md) · [Year 3](../../../../README.md)</sub>

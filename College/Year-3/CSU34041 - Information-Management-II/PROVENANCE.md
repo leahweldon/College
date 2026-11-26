@@ -1,33 +1,20 @@
+<sub>[← CSU34041 · Information Management II](README.md) · [Year 3](../README.md)</sub>
 
-# Coursework Provenance
+# Provenance
 
-**CSU34041 - Information Management II**  
-**Trinity College Dublin · Year 3 Computer Science · 2023–2024**
+**CSU34041 · Information Management II · Trinity College Dublin · Year 3 · 2023–24**
 
-## Overview
+My coursework for the module, covering relational database design, SQL, functional dependencies, normalisation, referential integrity and constraints.
 
-This directory preserves my original coursework completed for CSU34041 - Information Management II at Trinity College Dublin.
-
-The work covers relational database design, SQL, functional dependencies, normalisation, referential integrity and database constraints.
-
-The assignments are presented in their original academic context, with supporting documentation and a consistent directory structure to make the work accessible and easy to navigate.
-
-## Coursework
-
-| Assignment | Original work | Topics |
+| Assignment | What's included | Topics |
 |---|---|---|
-| [Assignment 01 – SQL Fundamentals](Assignments/Assignment-01-SQL-Fundamentals/) | SQL queries and execution evidence | Table creation, data manipulation, filtering, sorting and retrieval |
-| [Assignment 02 – Functional Dependencies and Normalisation](Assignments/Assignment-02-Functional-Dependencies-and-Normalisation/) | Assignment submission and dependency diagrams | Functional dependencies, relational modelling, keys and normalisation |
-| [Assignments 03–04 – Relational Design and SQL](Assignments/Assignment-03-04-Relational-Design-and-SQL/) | Combined assignment submission | Relational schemas, referential integrity, SQL definitions and queries |
-| [Assignment 05 – Database Constraints](Assignments/Assignment-05-Database-Constraints/) | Assignment submission | Primary and foreign keys, integrity constraints and SQL operations |
+| [01 · SQL fundamentals](Assignments/Assignment-01-SQL-Fundamentals/) | SQL queries and screenshots of them running | Creating tables, inserting and updating data, filtering, sorting and retrieval |
+| [02 · Functional dependencies and normalisation](Assignments/Assignment-02-Functional-Dependencies-and-Normalisation/) | The submission and dependency diagrams | Functional dependencies, relational modelling, keys and normalisation |
+| [03–04 · Relational design and SQL](Assignments/Assignment-03-04-Relational-Design-and-SQL/) | The combined submission | Relational schemas, referential integrity, SQL definitions and queries |
+| [05 · Database constraints](Assignments/Assignment-05-Database-Constraints/) | The submission | Primary and foreign keys, integrity constraints and SQL operations |
 
+All the assignments are my own work. The solutions, diagrams and SQL are as submitted; only the document formatting and filenames were tidied, and my personal details removed.
 
-## Authorship and Academic Integrity
+---
 
-The assignments represent my own academic work completed during the 2023–2024 academic year.
-
-Original solutions, diagrams and SQL statements have been retained. Document formatting and filenames have been standardised for presentation, and identifying information has been omitted.
-
-The SQL reflects the original coursework submissions rather than a subsequently redesigned database implementation.
-
-This repository is maintained as a personal academic portfolio documenting my development in database systems and information management.
+<sub>[← Back to Information Management II](README.md) · [Year 3](../README.md)</sub>

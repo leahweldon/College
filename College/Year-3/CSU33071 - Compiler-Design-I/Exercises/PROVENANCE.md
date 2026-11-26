@@ -1,7 +1,13 @@
-# Source Provenance and Editorial Scope
+<sub>[← CSU33071 · Compiler Design I](../README.md) · [Year 3](../../README.md)</sub>
 
-READMEs and folder labels were added retrospectively for navigation. Two accompanying CodeMark screenshots appear in the [Evidence directory](../Evidence/README.md).
+# Provenance
 
-The `romcalc.y` file contains an in-source attribution to an article on decimal-to-Roman conversion at GeeksforGeeks; this original acknowledgement is retained.
+The READMEs and folder names were added for this repository. Two CodeMark screenshots are in the [Evidence folder](../Evidence/README.md).
 
-Compiled binaries, generated `lex.yy.c` and nested source ZIPs have been intentionally omitted because they are unsuitable for source-focused version control.
+`romcalc.y` credits a GeeksforGeeks article for its decimal-to-Roman conversion routine; the credit is kept in the source.
+
+Compiled binaries, generated `lex.yy.c` files and zipped copies of the source aren't included.
+
+---
+
+<sub>[← Back to Compiler Design I](../README.md) · [Year 3](../../README.md)</sub>

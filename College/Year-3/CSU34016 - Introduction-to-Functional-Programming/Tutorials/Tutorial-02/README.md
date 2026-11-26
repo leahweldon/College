@@ -1,7 +1,14 @@
-# Tutorial 02 – List Concatenation
+<sub>[← CSU34016 · Introduction to Functional Programming](../../README.md) · [Year 3](../../../README.md)</sub>
 
-Worked Haskell code from Tutorial 2 of **CSU34016 – Introduction to Functional Programming**.
+# Tutorial 02 · List concatenation
 
-[`Tut2.hs`](Tut2.hs) contains `lcat` (left-associated concatenation) and `rcat` (right-associated concatenation), demonstrating how list concatenation can be grouped and expressed recursively.
+**CSU34016 · Introduction to Functional Programming · Trinity College Dublin · Year 3 · 2023–24**
+**Haskell**
 
-**Provenance:** The original file also contained course-provided scaffolding and a *lecturer's sample identity declaration*. Those template details were removed from the public-facing version. The original ZIP remains the archival source.
+[`Tut2.hs`](Tut2.hs) defines `lcat` and `rcat`, which concatenate a list of lists by grouping from the left and from the right. Comparing them shows how the grouping of `++` affects the work done.
+
+The course's template code and sample declaration have been removed from the file.
+
+---
+
+<sub>[← Back to Introduction to Functional Programming](../../README.md) · [Year 3](../../../README.md)</sub>

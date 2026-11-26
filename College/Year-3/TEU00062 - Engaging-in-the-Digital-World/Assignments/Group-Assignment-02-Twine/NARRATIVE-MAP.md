@@ -1,6 +1,8 @@
-# Narrative planning map
+<sub>[← TEU00062 · Engaging in the Digital World](../../README.md) · [Year 3](../../../README.md)</sub>
 
-This diagram summarises routes found in the **story design documents**. It is an editorial aid for navigating the archived material, **not** an automatically extracted graph of the final compiled game. Some proposed scenes or relationships may differ from what was implemented.
+# Narrative map
+
+The main routes through The Trials of the Mind, drawn from the story-planning documents. Some planned scenes changed in the finished game.
 
 ```mermaid
 flowchart TD
@@ -27,8 +29,15 @@ flowchart TD
     R --> S
 ```
 
-### Design principles illustrated
+## Design ideas
 
-**Choice and agency:** early decisions alter the available route and may reveal hidden pathways. **Persistent items:** the key, holographic map, cryptic note and orb are used as narrative devices and potential interaction gates. **Replayability:** different branches were intended to reward exploration. **Reflection:** debates, puzzles and choice consequences relate to the elective's themes of engagement and digital experience design.
+- **Choice:** early decisions change which routes open up and can reveal hidden paths.
+- **Items:** the key, holographic map, cryptic note and orb move the story on and unlock routes.
+- **Replaying:** different branches reward exploring.
+- **Reflection:** the debates, puzzles and consequences tie back to the module's themes of engagement and digital design.
 
-See [Selected narrative scenes](Story-Design/Selected-Narrative-Scenes.pdf) and the [original group report](Group-Report.pdf) for the underlying historical materials and limits of implementation.
+See the [selected narrative scenes](Story-Design/Selected-Narrative-Scenes.pdf) and the [group report](Group-Report.pdf).
+
+---
+
+<sub>[← Back to Engaging in the Digital World](../../README.md) · [Year 3](../../../README.md)</sub>

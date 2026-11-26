@@ -1,17 +1,21 @@
-# Compiler Design I - Retained Submission Evidence
+<sub>[← CSU33071 · Compiler Design I](../README.md) · [Year 3](../../README.md)</sub>
 
-These images are evidence of specific CodeMark attempts.
+# CodeMark results
+
+Screenshots from CodeMark, the module's automatic marking system, for two of the [practical exercises](../Exercises/README.md).
 
 ## Even-number lexer
 
-![CodeMark showing successful lexer test cases](even-codemark-results.png)
+![CodeMark showing the even-number lexer passing its test cases](even-codemark-results.png)
 
-The source screenshot shows the `even.l` submission successfully compiling and passing three listed CodeMark test cases. The public image is cropped to the relevant results, omitting unrelated examination answers and personally identifying page headings.
+The `even.l` submission compiling and passing all three test cases. The image is cropped to the results.
 
 ## Registration-plate lexer
 
-![CodeMark registration-plates source and attempt mark](registration-plates-codemark-results.png)
+![CodeMark showing the registration-plate lexer and its mark](registration-plates-codemark-results.png)
 
-The second screenshot shows part of the registration-plate lexer alongside the statement that the shown attempt received **100%**.
+Part of the registration-plate lexer, with the attempt marked at **100%**.
 
-The images are retained screenshots, not newly generated benchmarks or claims of independent test execution.
+---
+
+<sub>[← Back to Compiler Design I](../README.md) · [Year 3](../../README.md)</sub>

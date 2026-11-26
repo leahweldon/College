@@ -1,29 +1,32 @@
-# Exercise 01 - Even-Number Counter
+<sub>[← CSU33071 · Compiler Design I](../../README.md) · [Year 3](../../../README.md)</sub>
 
-A Flex lexer that reads integer tokens and counts those divisible by two. It ignores other input characters and prints the final count on a separate line.
+# Exercise 01 · Even-number counter
 
-**Source:** [`even.l`](even.l) · **Helper:** [`compile_and_run.sh`](compile_and_run.sh)
+**CSU33071 · Compiler Design I · 2023–24 · Flex · C**
 
-## Implementation
+A Flex lexer that reads integers, counts the even ones, ignores everything else and prints the count.
 
-The lexer uses `[0-9]+` to recognise unsigned integer sequences, `atoi` to convert them to integers, and a counter incremented for values where `num % 2 == 0`.
+**Source:** [`even.l`](even.l) · **Script:** [`compile_and_run.sh`](compile_and_run.sh)
 
-For example, input `12 3 4 9` is intended to produce `2`.
+## How it works
 
-On a system with Flex and a C compiler:
+The rule `[0-9]+` matches each integer, `atoi` converts it, and a counter goes up whenever `num % 2 == 0`. Only non-negative integers are matched, since a minus sign isn't part of the pattern.
+
+## Running it
 
 ```bash
 flex -o lex.yy.c even.l
 cc lex.yy.c -o even
 printf '12 3 4 9\n' | ./even
+2
 ```
 
-The original helper script invokes `lex` and links with `-ll`; its portability depends on the installed toolchain.
+`compile_and_run.sh` does the same with `lex` and `-ll`, which works on macOS.
 
-## Retained results
+## Result
 
-A [CodeMark results screenshot](../../Evidence/even-codemark-results.png) shows three successful test cases for a submission of this exercise.
+The [CodeMark screenshot](../../Evidence/even-codemark-results.png) shows the submission passing all three test cases.
 
-## Limitations
+---
 
-The historical implementation uses `atoi` and accepts non-negative digit sequences rather than implementing fully validated signed-integer input. The source is preserved unchanged.
+<sub>[← Back to Compiler Design I](../../README.md) · [Year 3](../../../README.md)</sub>

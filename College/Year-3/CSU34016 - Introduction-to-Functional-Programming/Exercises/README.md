@@ -1,16 +1,22 @@
-# CSU34016 – Introduction to Functional Programming: Coursework Exercises
+<sub>[← CSU34016 · Introduction to Functional Programming](../README.md) · [Year 3](../../README.md)</sub>
 
-Original Haskell coursework for **CSU34016 – Introduction to Functional Programming**, Trinity College Dublin, **2023–2024**.
+# Exercises
 
-## Coursework Overview
+**CSU34016 · Introduction to Functional Programming · Trinity College Dublin · Year 3 · 2023–24**
+**Haskell**
+
+The module's five assessed Haskell exercises.
 
 | Exercise | Files | Focus |
 |---|---|---|
-| **01 – Introduction to Haskell** | [`Exercise-01/Ex1.hs`](Exercise-01/Ex1.hs) | Completing a generated introductory Haskell function |
-| **02 – List Processing and Opcode Interpretation** | [`Exercise-02/Ex2.hs`](Exercise-02/Ex2.hs) | List comprehensions, filtering, folds, `Maybe` values, custom opcodes and accumulator processing |
-| **03 – Expression Evaluation** | [`Exercise-03/Ex3.hs`](Exercise-03/Ex3.hs) | Algebraic data types, expression trees, environment-based evaluation and `Maybe`-based error handling |
-| **04 – Monads and Higher-Order Functions** | [`Exercise-04/`](Exercise-04/) | `MonadFail`-polymorphic evaluation, folds, numeric transformations and file I/O |
-| **05 – Equational Reasoning** | [`Exercise-05/`](Exercise-05/) | Formal proofs using induction, rewriting, reduction and case analysis in `.thr` files |
+| **01 · Introduction to Haskell** | [`Exercise-01/Ex1.hs`](Exercise-01/Ex1.hs) | Completing a first Haskell function |
+| **02 · Lists and an opcode interpreter** | [`Exercise-02/Ex2.hs`](Exercise-02/Ex2.hs) | List comprehensions, filters, folds, `Maybe`, and interpreting custom opcodes with an accumulator |
+| **03 · Expression evaluation** | [`Exercise-03/Ex3.hs`](Exercise-03/Ex3.hs) | Algebraic data types, expression trees, evaluation in an environment, errors with `Maybe` |
+| **04 · Monads and higher-order functions** | [`Exercise-04/`](Exercise-04/) | Evaluation over any `MonadFail`, folds, numeric transformations and file I/O |
+| **05 · Equational reasoning** | [`Exercise-05/`](Exercise-05/README.md) | Proofs by induction, rewriting and case analysis |
 
+Each exercise was generated with personalised parameters by the course's `makex` tool. The generator, the proof checker and the tutorial sheets aren't included.
 
-Course-provided generator tools (`makex`), the proof-checker implementation, build caches and distributed tutorial sheets are intentionally excluded.
+---
+
+<sub>[← Back to Introduction to Functional Programming](../README.md) · [Year 3](../../README.md)</sub>

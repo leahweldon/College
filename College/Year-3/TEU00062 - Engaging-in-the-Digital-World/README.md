@@ -43,7 +43,7 @@ A tutorial exercise examined user engagement on **Spotify**. The assessment repo
 | Engagement research | Stakeholder analysis, user goals, retention strategies and engagement measures |
 | Ethical analysis | Risk identification, stakeholder impact, severity, likelihood and mitigation |
 
-The technical implementation was **collaborative**; the table describes methods used by the team, not a claim that every component was developed individually.
+The technical build was a **team effort**; the table lists the methods the team used.
 
 ## Repository contents
 

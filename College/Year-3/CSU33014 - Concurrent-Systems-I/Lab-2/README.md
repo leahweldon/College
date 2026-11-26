@@ -1,9 +1,16 @@
-# Lab 2 - Parallel Multi-Channel, Multi-Kernel Convolution
+<sub>[← CSU33014 · Concurrent Systems I](../README.md) · [Year 3](../../README.md)</sub>
 
-A **three-person group project** by **Faith Olopade, Darius Pop and Leah Weldon** applying OpenMP and SSE optimisation to multi-channel, multi-kernel CNN-style convolution in C.
+# Lab 2 · Parallel multi-channel, multi-kernel convolution
 
-The project has its own full repository to make the implementation, performance data, report and reproducible build instructions easier to explore:
+**CSU33014 · Concurrent Systems I · Trinity College Dublin · Year 3 · 2023–24**
+**C · OpenMP · SSE**
 
-**[Parallel-Multi-Kernel-Convolution — standalone project](https://github.com/leahweldon/Parallel-Multi-Kernel-Convolution)**
+A **three-person group project** by **Faith Olopade, Darius Pop and Leah Weldon**: speeding up multi-channel, multi-kernel convolution (the core operation in a CNN) in C with OpenMP and SSE.
 
-The project is referenced here rather than duplicating the entire codebase within the College archive.
+The code, performance results, report and build instructions are in the project's own repository:
+
+**[Parallel-Multi-Kernel-Convolution](https://github.com/leahweldon/Parallel-Multi-Kernel-Convolution)**
+
+---
+
+<sub>[← Back to Concurrent Systems I](../README.md) · [Year 3](../../README.md)</sub>

@@ -1,27 +1,28 @@
-# Assignment 01 – Microservices
+<sub>[← CSU33012 · Software Engineering](../../README.md) · [Year 3](../../../README.md)</sub>
 
-**CSU33012 – Software Engineering | Trinity College Dublin | 2023–2024**
+# Assignment 01 · Microservices
 
-## Overview
+**CSU33012 · Software Engineering · Trinity College Dublin · Year 3 · 2023–24**
+**Java 17 · Spring Boot · Spring Data JPA · H2 · JUnit**
 
-This assignment contains three original Java/Spring Boot coursework applications developed to explore HTTP APIs, service design, request handling, persistence, and automated tests.
+Three small Spring Boot services covering HTTP APIs, request handling, persistence and automated tests.
 
-| Application | Focus | Selected implementation |
+| Application | Focus | What it does |
 |---|---|---|
-| [`helloworld/`](helloworld/) | Basic HTTP endpoints | A REST controller responding to `/hello` and `/howareyou`, with integration tests |
-| [`namelist/`](namelist/) | Stateful REST interactions | Name addition, retrieval, duplicate handling, sorted output, and reset endpoints |
-| [`social/`](social/) | Persistence-backed service | Spring Data/JPA message entity, repository, service, in-memory H2 configuration, and repository-focused tests |
+| [`helloworld/`](helloworld/README.md) | Basic HTTP endpoints | A REST controller answering `/hello` and `/howareyou`, with integration tests |
+| [`namelist/`](namelist/README.md) | Stateful REST interactions | Adds names, rejects duplicates, returns them sorted, and resets the list |
+| [`social/`](social/README.md) | Persistence | A JPA `Message` entity with a repository, a service layer, an in-memory H2 database and repository tests |
 
-Each project retains its original `pom.xml`, Java `src/main` implementation, relevant `src/test` files and project configuration. The small Maven-wrapper bootstrap files are also retained where present.
+Each project includes its `pom.xml`, Maven wrapper, `src/main` code and `src/test` tests.
 
-## Technical Context
+## Concepts
 
-- Java 17 and Spring Boot/Maven project structure
-- Spring MVC controllers, HTTP verbs and responses
+- Spring Boot project structure with Maven
+- Spring MVC controllers, HTTP methods and status codes
 - JSON request bodies and data transfer objects
-- JPA/Spring Data repository concepts and in-memory H2 persistence
-- JUnit/Spring Boot tests, including repository mocking and REST-related tests
+- Spring Data repositories and in-memory H2 persistence
+- JUnit and Spring Boot tests, including mocked repositories
 
-## Archive Note
+---
 
-Generated build output (`target/`), local IDE state and Git metadata were excluded from the curated GitHub upload. Original GitLab-generated README boilerplate was omitted and replaced by this archive overview.
+<sub>[← Back to Software Engineering](../../README.md) · [Year 3](../../../README.md)</sub>

@@ -233,7 +233,7 @@ The exercise provides a practical introduction to recursive list processing and 
 | Resource | File | Description |
 |---|---|---|
 | Tutorial Solution | [`Tut2.hs`](Tutorials/Tutorial-02/Tut2.hs) | Haskell implementations of left- and right-associated concatenation |
-| Tutorial Documentation | [`README.md`](Tutorials/Tutorial-02/README.md) | Explanation of the exercise and its archival provenance |
+| Tutorial Documentation | [`README.md`](Tutorials/Tutorial-02/README.md) | What the tutorial covers |
 
 ## Academic context
 

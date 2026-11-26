@@ -1,15 +1,21 @@
-# Provenance and publication notes
+<sub>[← TEU00062 · Engaging in the Digital World](README.md) · [Year 3](../README.md)</sub>
 
-This folder is a curated public presentation of **TEU00062 - Engaging in the Digital World: Today and Tomorrow**, taken during **2023–2024 at Trinity College Dublin**. It preserves original assessed reports and selected contemporary design evidence, with small public-facing redactions and independently written navigation material.
+# Provenance
 
-## Source register
+**TEU00062 · Engaging in the Digital World: Today and Tomorrow · Trinity College Dublin · 2023–24**
 
-| Archived item | Source and treatment |
+Where each document comes from, and what was changed for GitHub.
+
+| File | Source and changes |
 |---|---|
-| [`Assignments/Group-Assignment-01-Uber/Group-Report.pdf`](Assignments/Group-Assignment-01-Uber/Group-Report.pdf) | Complete **24-page Uber Group A submission**. The six student numbers on the cover were removed; collaborator names remain. |
-| [`Assignments/Individual-Assignment-Tesla-Autopilot/Tesla-Autopilot-Ethical-Risk-Analysis.pdf`](Assignments/Individual-Assignment-Tesla-Autopilot/Tesla-Autopilot-Ethical-Risk-Analysis.pdf) | Original **15-page Tesla Autopilot individual assignment**. Student number removed. |
-| [`Assignments/Group-Assignment-02-Twine/Group-Report.pdf`](Assignments/Group-Assignment-02-Twine/Group-Report.pdf) | Original **8-page collaborative report**. Personal publication links on its first page were removed; group credits and the remaining report are retained. |
-| [`Assignments/Group-Assignment-02-Twine/Story-Design/Selected-Narrative-Scenes.pdf`](Assignments/Group-Assignment-02-Twine/Story-Design/Selected-Narrative-Scenes.pdf) | An explanatory cover and **ten verbatim pages** (original pages 1–5 and 7–11) from the 26-page contemporary narrative draft; not a complete story, submitted report or reconstructed runtime game. |
-| [`Assignments/Group-Assignment-02-Twine/Story-Design/Passage-Structure.pdf`](Assignments/Group-Assignment-02-Twine/Story-Design/Passage-Structure.pdf) | A full **three-page planning document**, not the final game's verified passage graph. |
-| [`Assignments/Group-Assignment-02-Twine/NARRATIVE-MAP.md`](Assignments/Group-Assignment-02-Twine/NARRATIVE-MAP.md) | New **editorial navigation diagram**, based on the narrative-planning materials and explicitly not original submitted work. |
-| [`Tutorials/Tutorial-01-Spotify/Spotify-Engagement-Analysis.pdf`](Tutorials/Tutorial-01-Spotify/Spotify-Engagement-Analysis.pdf) | Full original **January 2024 Spotify tutorial**. |
+| [`Assignments/Group-Assignment-01-Uber/Group-Report.pdf`](Assignments/Group-Assignment-01-Uber/Group-Report.pdf) | The full **24-page Uber group report**. The six student numbers on the cover are removed; names are kept. |
+| [`Assignments/Individual-Assignment-Tesla-Autopilot/Tesla-Autopilot-Ethical-Risk-Analysis.pdf`](Assignments/Individual-Assignment-Tesla-Autopilot/Tesla-Autopilot-Ethical-Risk-Analysis.pdf) | My **15-page Tesla Autopilot individual assignment**, with my student number removed. |
+| [`Assignments/Group-Assignment-02-Twine/Group-Report.pdf`](Assignments/Group-Assignment-02-Twine/Group-Report.pdf) | The **8-page Twine group report**. Personal links on the first page are removed; the group credits are kept. |
+| [`Assignments/Group-Assignment-02-Twine/Story-Design/Selected-Narrative-Scenes.pdf`](Assignments/Group-Assignment-02-Twine/Story-Design/Selected-Narrative-Scenes.pdf) | A cover page plus **ten unedited pages** (pages 1–5 and 7–11) of my 26-page story draft. |
+| [`Assignments/Group-Assignment-02-Twine/Story-Design/Passage-Structure.pdf`](Assignments/Group-Assignment-02-Twine/Story-Design/Passage-Structure.pdf) | The full **three-page passage plan**. |
+| [`Assignments/Group-Assignment-02-Twine/NARRATIVE-MAP.md`](Assignments/Group-Assignment-02-Twine/NARRATIVE-MAP.md) | A diagram drawn for this repository from the planning documents. |
+| [`Tutorials/Tutorial-01-Spotify/Spotify-Engagement-Analysis.pdf`](Tutorials/Tutorial-01-Spotify/Spotify-Engagement-Analysis.pdf) | My full **January 2024 Spotify tutorial**. |
+
+---
+
+<sub>[← Back to Engaging in the Digital World](README.md) · [Year 3](../README.md)</sub>

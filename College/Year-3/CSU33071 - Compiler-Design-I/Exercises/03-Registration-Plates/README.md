@@ -1,21 +1,33 @@
-# Exercise 03 - Irish Registration-Plate Lexer
+<sub>[← CSU33071 · Compiler Design I](../../README.md) · [Year 3](../../../README.md)</sub>
+
+# Exercise 03 · Irish registration plates
+
+**CSU33071 · Compiler Design I · 2023–24 · Flex · C**
 
 **Source:** [`Plates.l`](Plates.l)
 
-A Flex specification for matching Irish-style vehicle registration strings and calculating an approximate age from the encoded year. It distinguishes two-digit and three-digit year-prefix formats and checks county-code patterns.
+A Flex lexer that recognises Irish registration plates and prints how old each car is from the year in the plate, or `INVALID`. It handles both the two-digit year format and the three-digit format used since 2013, and checks the county code.
 
-## Implementation
+## How it works
 
-- Regular-expression macros define year, county and serial-number patterns.
-- Rule actions inspect the year digits and print an age or `INVALID`.
-- A constant `CURRENT_YEAR = 2024` reflects the original submission period.
+- Regular-expression macros define the year, county and serial-number parts.
+- Rule actions read the year digits and print the car's age or `INVALID`.
+- `CURRENT_YEAR` is set to 2024, the year of the assignment.
 
-This is an archival example of lexer-driven validation, not a current or authoritative Irish registration validator. In particular, year handling is fixed to 2024.
+## Running it
 
-## Retained results
+```bash
+flex -o lex.yy.c Plates.l
+cc lex.yy.c -o plates -lfl
+printf '231-D-1234\n12-KK-99\n' | ./plates
+1
+12
+```
 
-A [CodeMark screenshot](../../Evidence/registration-plates-codemark-results.png) includes an indication that the shown attempt received **100%**.
+## Result
 
-## Running
+The [CodeMark screenshot](../../Evidence/registration-plates-codemark-results.png) shows this attempt scored **100%**.
 
-The source is provided for inspection and study.
+---
+
+<sub>[← Back to Compiler Design I](../../README.md) · [Year 3](../../../README.md)</sub>

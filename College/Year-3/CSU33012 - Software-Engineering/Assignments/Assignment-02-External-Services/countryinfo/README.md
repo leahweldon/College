@@ -1,53 +1,45 @@
-# Country Information — External REST API Integration
+<sub>[← CSU33012 · Software Engineering](../../../README.md) · [Year 3](../../../../README.md)</sub>
 
-**CSU33012 – Software Engineering · Trinity College Dublin · 2023–2024**
+# Country Info · External REST API integration
 
-## Overview
+**CSU33012 · Software Engineering · Assignment 02 · 2023–24**
+**Java 17 · Spring Boot · RestTemplate**
 
-This Spring Boot application integrates with the third-party REST Countries API. A controller delegates to a service using Spring `RestTemplate`, while typed domain classes map country, geographic, translation and population data returned as JSON.
+A Spring Boot service built on the public REST Countries API. The controller passes requests to a service that calls the API with `RestTemplate`, and typed domain classes map the country, geography, translation and population data in its JSON responses.
 
-## API and behaviour
+## Endpoints
 
 | Method | Path | Purpose |
 |---|---|---|
-| `GET` | `/countries/{countryname}` | Fetch country information |
-| `GET` | `/countries/{countryname}/flag` | Fetch a country flag URL |
-| `GET` | `/countries/{countryname}/map` | Fetch a map URL |
-| `GET` | `/countries/{countryname}/continents` | Return continent names |
-| `GET` | `/countries/{substring}/mostPopulous` | List matching countries by descending population |
-| `GET` | `/countries/{substring}/mostPopulousWithPopulation` | Include populations in the results |
-| `GET` | `/countries/{countryname}/translation/{language}` | Retrieve a translated country name |
+| `GET` | `/countries/{countryname}` | Country information |
+| `GET` | `/countries/{countryname}/flag` | Flag image URL |
+| `GET` | `/countries/{countryname}/map` | Map URL |
+| `GET` | `/countries/{countryname}/continents` | Continent names |
+| `GET` | `/countries/{substring}/mostPopulous` | Matching countries, most populous first |
+| `GET` | `/countries/{substring}/mostPopulousWithPopulation` | The same list with populations |
+| `GET` | `/countries/{countryname}/translation/{language}` | The country's name in another language |
 
 ## Source layout
 
-- `src/main/java/.../controller/CountryController.java` — HTTP endpoints
-- `src/main/java/.../service/CountryService.java` — external API access and response processing
-- `src/main/java/.../domain/` — Java models for REST Countries JSON fields
-- `src/main/java/.../CountryinfoApplication.java` — application entry point and `RestTemplate` bean
-- `src/test/java/` — preserved application and controller tests
+- `src/main/java/.../controller/CountryController.java`: the endpoints
+- `src/main/java/.../service/CountryService.java`: API calls and response processing
+- `src/main/java/.../domain/`: Java models for the REST Countries JSON
+- `src/main/java/.../CountryinfoApplication.java`: the entry point and `RestTemplate` bean
+- `src/test/java/`: application and controller tests
 
-## Local development
+The service calls `https://restcountries.com/v3.1/`, so it needs an internet connection, and its results depend on that API's current response format. Some methods still contain the assignment's commented-out starter code.
 
-From this application's directory, with Java 17 available:
+## Running it
 
-```sh
-./mvnw spring-boot:run
-```
-
-Run the included tests with:
+From this folder, with Java 17 installed:
 
 ```sh
-./mvnw test
+./mvnw spring-boot:run   # start the service
+./mvnw test              # run the tests
 ```
 
-On Windows, use `mvnw.cmd` instead. Commands document the intended Maven workflow.
+On Windows, use `mvnw.cmd`.
 
-## Notes and limitations
+---
 
-The archived code calls `https://restcountries.com/v3.1/`; this API is external and may have changed since the assignment was completed. Behaviour, JSON schema compatibility, error handling and live API availability have not been independently revalidated. Some methods retain commented-out assignment scaffolding.
-
-## Historical archive and verification
-
-Some initial structure and tests may have been supplied as part of the teaching materials.
-
-Running locally requires Java 17 or compatible tooling, Maven dependencies, and an appropriate network connection for any external services.
+<sub>[← Back to Software Engineering](../../../README.md) · [Year 3](../../../../README.md)</sub>

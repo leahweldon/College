@@ -1,9 +1,13 @@
-# Archive provenance and selection
+<sub>[← CSU33014 · Concurrent Systems I](README.md) · [Year 3](../README.md)</sub>
 
-**Module:** CSU33014 - Concurrent Systems I, Trinity College Dublin, 2023–2024.
+# Provenance
 
-## Inclusion decisions
+**CSU33014 · Concurrent Systems I · Trinity College Dublin · 2023–24**
 
-- **Lab 1:** the `Labs/lab1/` C implementation, header, supplied harness and Makefile. The `lab1 2` folder is a less complete variation. The compiled `vec` program, local editor settings and macOS metadata are excluded.
-- **Exam practice:** `Exam/csu33014-annual-q1/` 2024-source snapshot, with its source, header, harness and Makefile.
-- **Lab 2:** the complete collaborative project is curated in its own repository, with this archive containing a link and context rather than duplicate source code.
+- **Lab 1:** the C code, header, course-provided test harness and Makefile. A less complete second copy of the lab and the compiled `vec` program aren't included.
+- **Exam practice:** the source, header, harness and Makefile for my answer to Question 1 of the 2024 annual exam. The exam declaration isn't included.
+- **Lab 2:** the group project has [its own repository](https://github.com/leahweldon/Parallel-Multi-Kernel-Convolution), so this folder links to it rather than copying the code.
+
+---
+
+<sub>[← Back to Concurrent Systems I](README.md) · [Year 3](../README.md)</sub>

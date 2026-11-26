@@ -1,48 +1,40 @@
-# Name List — Stateful Spring Boot REST Service
+<sub>[← CSU33012 · Software Engineering](../../../README.md) · [Year 3](../../../../README.md)</sub>
 
-**CSU33012 – Software Engineering · Trinity College Dublin · 2023–2024**
+# Name List · Stateful Spring Boot REST service
 
-## Overview
+**CSU33012 · Software Engineering · Assignment 01 · 2023–24**
+**Java 17 · Spring Boot · Spring MVC**
 
-This microservice maintains a list of names in memory and provides HTTP operations to add names, retrieve a sorted list and reset its contents. It illustrates JSON request bodies, DTOs, validation, HTTP status codes and stateful controller behaviour.
+A service that keeps a list of names in memory, with endpoints to add a name, get the sorted list and clear it. It covers JSON request bodies, DTOs, validation, HTTP status codes and stateful controllers.
 
-## API and behaviour
+## Endpoints
 
 | Method | Path | Behaviour |
 |---|---|---|
-| `POST` | `/names` | Adds a nonblank, nonduplicate name supplied as JSON, e.g. `{"name":"Robin"}` |
-| `GET` | `/names` | Returns the alphabetically sorted names as comma-separated text |
+| `POST` | `/names` | Adds a name sent as JSON, e.g. `{"name":"Robin"}`; blank and duplicate names are rejected |
+| `GET` | `/names` | Returns the names in alphabetical order, comma-separated |
 | `GET` | `/reset` | Clears the list |
+
+The list lives in memory, so it's empty again after a restart. `/reset` is a GET because that's what the assignment specified; in a real API a state-changing call like this would be a POST or DELETE.
 
 ## Source layout
 
-- `src/main/java/.../controller/NamelistController.java` — HTTP request handlers
-- `src/main/java/.../dto/NameDto.java` — input DTO
-- `src/test/java/` — preserved controller and application tests
-- `pom.xml` — Maven/Spring Boot configuration
+- `src/main/java/.../controller/NamelistController.java`: the request handlers
+- `src/main/java/.../dto/NameDto.java`: the input DTO
+- `src/test/java/`: controller and application tests
+- `pom.xml`: Maven and Spring Boot configuration
 
-## Local development
+## Running it
 
-From this application's directory, with Java 17 available:
-
-```sh
-./mvnw spring-boot:run
-```
-
-Run the included tests with:
+From this folder, with Java 17 installed:
 
 ```sh
-./mvnw test
+./mvnw spring-boot:run   # start the service
+./mvnw test              # run the tests
 ```
 
-On Windows, use `mvnw.cmd` instead. Commands document the intended Maven workflow.
+On Windows, use `mvnw.cmd`.
 
-## Notes and limitations
+---
 
-The list is stored in application memory rather than persistent storage and will reset on restart. The preserved controller uses `GET /reset` for a state-changing action; this is historical coursework behaviour rather than a production REST recommendation.
-
-## Historical archive and verification
-
-Some initial structure and tests may have been supplied as part of the teaching materials.
-
-Running locally requires Java 17 or compatible tooling, Maven dependencies, and an appropriate network connection for any external services.
+<sub>[← Back to Software Engineering](../../../README.md) · [Year 3](../../../../README.md)</sub>

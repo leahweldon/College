@@ -1,7 +1,11 @@
+<sub>[← CSU33014 · Concurrent Systems I](../README.md) · [Year 3](../../README.md)</sub>
+
 # Exam practice
 
-This folder retains one runnable **2024 CSU33014 Annual Exam, Question 1** source snapshot that applies x86 SSE intrinsics to a set of vectorisation exercises.
+**CSU33014 · Concurrent Systems I · Trinity College Dublin · Year 3 · 2023–24**
 
-Original exam declarations and private details are excluded.
+My answer to **Question 1 of the 2024 annual exam**, a set of SSE vectorisation exercises in C. See [2024 Annual Q1](2024-Annual-Q1/README.md).
 
-See [2024 Annual Q1](2024-Annual-Q1/README.md).
+---
+
+<sub>[← Back to Concurrent Systems I](../README.md) · [Year 3](../../README.md)</sub>
