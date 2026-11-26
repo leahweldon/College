@@ -1,11 +1,13 @@
-# CSU44051 - Human Factors
+<sub>[← Year 4](../README.md) · [All years](../../../README.md)</sub>
 
-**Trinity College Dublin · Computer Science · Year 4 · 2024–2025**  
+# CSU44051 · Human Factors
+
+**Trinity College Dublin · Year 4 · 2024–25**  
 **Human–computer interaction · UX research · interaction design · hierarchical task analysis · prototyping · heuristic evaluation**
 
-An archive of human-centred design work completed for **CSU44051 - Human Factors**, centred on the design of a two-sided technology recruitment experience and a separate critical analysis of HCI research. The materials demonstrate the process from **understanding tasks and user needs to designing, critiquing and refining interfaces**.
+Human-centred design work for **CSU44051 Human Factors**, centred on the design of a two-sided technology recruitment experience and a separate critical analysis of HCI research. The materials demonstrate the process from **understanding tasks and user needs to designing, critiquing and refining interfaces**.
 
-## Featured case study - TinDev
+## Featured case study: TinDev
 
 **A recruitment-platform concept for software jobseekers and recruiters.** The Group 15 project explored two distinct journeys: discovering and applying for technical roles, and creating vacancies and reviewing applications. The design drew on familiar recruitment patterns and the efficiency of card-based browsing, while considering the need for detailed information before employment decisions.
 
@@ -71,4 +73,8 @@ CSU44051 - Human-Factors/
 - **Evaluation and reflection:** identifying usability issues in prototypes using heuristics.
 - **HCI research literacy:** reviewing a published mixed-methods study and discussing the gap between qualitative experiences and quantitative associations.
 
-The artefacts are **academic prototypes and reports**. They do not demonstrate a production system, live user study, deployed job-matching engine or independently measured usability outcomes. See [provenance and preservation notes](PROVENANCE.md).
+TinDev is a design concept: the work is in the research, task analysis, prototypes and evaluation rather than a deployed app. See [provenance notes](PROVENANCE.md) for authorship details.
+
+---
+
+<sub>[← Back to Year 4](../README.md) · [All years](../../../README.md)</sub>
