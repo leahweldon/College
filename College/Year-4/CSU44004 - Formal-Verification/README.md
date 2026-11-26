@@ -1,11 +1,13 @@
-# CSU44004 — Formal Verification
+<sub>[← Year 4](../README.md) · [All years](../../../README.md)</sub>
 
-**Trinity College Dublin · Computer Science · Year 4 · 2024–2025**  
+# CSU44004 · Formal Verification
+
+**Trinity College Dublin · Year 4 · 2024–25**  
 **Propositional logic · First-order logic · Natural deduction · Dafny**
 
-This module explores how mathematical logic supports rigorous arguments about programs and their behaviour. The retained coursework centres on **natural-deduction proof construction**, moving from propositional connectives to quantified formulas, alongside a collaborative exercise implementing string algorithms in Dafny.
+This module explores how mathematical logic supports rigorous arguments about programs and their behaviour. The coursework centres on **natural-deduction proof construction**, moving from propositional connectives to quantified formulas, alongside a collaborative exercise implementing string algorithms in Dafny.
 
-The archive contains **eight proof-editor submissions**, each accompanied by a readable, line-by-line derivation for GitHub, and a separate co-authored Dafny source file. It focuses on the actual work rather than redistributing the development environments or lecture materials.
+It includes **eight proof-editor submissions**, each with a readable, line-by-line derivation for GitHub, and a co-authored Dafny source file.
 
 ## Coursework index
 
@@ -15,9 +17,9 @@ The archive contains **eight proof-editor submissions**, each accompanied by a r
 | **Assignment 2 — First-order logic** | Existential and universal quantification, witnesses, nested assumptions and classical proof techniques | [Five quantified-logic proofs](Assignments/02-First-Order-Logic/README.md) |
 | **Collaborative Dafny exercise** | Prefix testing, substring search and longest common substring | [String-algorithm implementation](Collaborative-Dafny-Exercises/README.md) |
 
-## Featured work - Formal proof construction
+## Featured work: formal proof construction
 
-The original assignments were completed using **Conan**, an educational natural-deduction proof editor. Each `.proof` file preserves a proof tree with formulas, justifying rules, line references and nested assumption scopes. GitHub cannot natively display that serialised file format, so each saved proof also has a [readable Markdown derivation](Assignments/01-Propositional-Logic/proofs/a1-3.md) derived from the same original file.
+The original assignments were completed using **Conan**, an educational natural-deduction proof editor. Each `.proof` file stores a proof tree with formulas, justifying rules, line references and nested assumption scopes. GitHub cannot natively display that serialised file format, so each saved proof also has a [readable Markdown derivation](Assignments/01-Propositional-Logic/proofs/a1-3.md) derived from the same original file.
 
 | Proof | Goal | Steps | Maximum scope depth |
 |---|---|---:|---:|
@@ -30,9 +32,9 @@ The original assignments were completed using **Conan**, an educational natural-
 | [First-order A2-4](Assignments/02-First-Order-Logic/proofs/a2-4.md) | Existential form of an implication | 21 | 5 |
 | [First-order A2-5](Assignments/02-First-Order-Logic/proofs/a2-5.md) | Negating nested quantifiers | 18 | 6 |
 
-Across the eight retained proofs there are **97 saved proof steps**. Every step is marked verified in the original editor's saved state, and each proof's final line matches the recorded target formula.
+Across the eight proofs there are **97 saved proof steps**. Every step is marked verified in the original editor's saved state, and each proof's final line matches the recorded target formula.
 
-## Dafny - From logical specifications to algorithms
+## Dafny: from logical specifications to algorithms
 
 The [collaborative Dafny exercise](Collaborative-Dafny-Exercises/README.md), attributed to **Leah Weldon and Martha Ryan**, explores the relationship between prefixes, substrings and longest common substrings. It implements four related methods using string slicing and iteration.
 
@@ -62,6 +64,10 @@ CSU44004 - Formal-Verification/
 
 ## Academic context and source attribution
 
-The eight Conan proofs are preserved as student submission artifacts; the accompanying Markdown tables are navigational presentations of their stored content. The Dafny file is **collaboratively authored**, not an individual project.
+The eight Conan proofs are my original submissions; the Markdown versions present the same proofs in a readable form. The Dafny file is **collaboratively authored**, not an individual project.
 
-Original course handouts, exam papers, and bundled copies of Conan/JavaFX are not included. See [provenance and verification notes](PROVENANCE.md) for what the archive can and cannot establish.
+Original course handouts, exam papers, and bundled copies of Conan/JavaFX are not included. See [provenance notes](PROVENANCE.md) for details.
+
+---
+
+<sub>[← Back to Year 4](../README.md) · [All years](../../../README.md)</sub>
