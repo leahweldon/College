@@ -1,26 +1,29 @@
-# CSU11001 – Mathematics I
+<sub>[← Year 1](../README.md) · [All years](../../../README.md)</sub>
 
-Coursework completed for **CSU11001 – Mathematics I** during Year 1 of Computer Science at **Trinity College Dublin**.
+# CSU11001 · Mathematics I
+
+**Trinity College Dublin · Year 1 · 2021–22**  
+**Handwritten problem sets · algebra · mathematical reasoning**
 
 ## Overview
 
-This module developed foundational mathematical problem-solving skills through written exercises, calculations and structured reasoning. The archived coursework consists of three handwritten homework assignments, preserved as PDF documents.
+This module developed foundational mathematical problem-solving skills through written exercises, calculations and structured reasoning. The coursework consists of three handwritten homework assignments, scanned as PDFs.
 
-## Topics Covered
+## Topics covered
 
-The retained assignments include work involving:
+The assignments include work involving:
 
 - Vectors and related calculations
 - Matrices and mathematical operations
 - Systems of simultaneous equations
 - Step-by-step mathematical reasoning and problem-solving
 
-## Technology and Methods
+## Technology and methods
 
-- **Format:** Handwritten mathematical solutions, archived as PDFs
+- **Format:** Handwritten mathematical solutions, scanned as PDFs
 - **Methods:** Worked calculations, algebraic manipulation and mathematical reasoning
 
-## Repository Contents
+## Repository contents
 
 | Assignment | Coursework |
 |---|---|
@@ -28,18 +31,16 @@ The retained assignments include work involving:
 | 2 | [`Assignment 02`](Assignments/Assignment-02.pdf) |
 | 3 | [`Assignment 03`](Assignments/Assignment-03.pdf) |
 
-## Academic Context
+## Academic context
 
 **University:** Trinity College Dublin  
 **Course:** Computer Science  
-**Module:** CSU11001 – Mathematics I  
+**Module:** CSU11001 · Mathematics I  
 **Academic Year:** 2021–2022  
 **Year:** 1
 
-## Archive Note
-
-The public PDF copies retain the original handwritten solutions while omitting personal details from the page headers. University-provided sample solutions and examination material are not included in this repository.
+Personal details are removed from the page headers.
 
 ---
 
-> This repository is maintained as a personal academic archive. The work reflects my level of experience at the time it was originally completed.
+<sub>[← Back to Year 1](../README.md) · [All years](../../../README.md)</sub>

@@ -1,6 +1,9 @@
-# CSU11021 – Introduction to Computing I
+<sub>[← Year 1](../README.md) · [All years](../../../README.md)</sub>
 
-Coursework completed for **CSU11021 – Introduction to Computing I** during Year 1 of Computer Science at **Trinity College Dublin**.
+# CSU11021 · Introduction to Computing I
+
+**Trinity College Dublin · Year 1 · 2021–22**  
+**ARM assembly · Cortex-M4 · Thumb-2 · strings and arithmetic**
 
 ## Overview
 
@@ -8,7 +11,7 @@ This module introduced the structure and operation of computer systems, with a p
 
 Through ARM assembly programming, the module explored the relationship between high-level programming constructs and the machine-level instructions used to implement them. Coursework covered arithmetic, control flow, number representation, strings, memory access and bit manipulation.
 
-## Topics Covered
+## Topics covered
 
 - Computer architecture fundamentals
 - CPU, registers and memory
@@ -28,7 +31,7 @@ Through ARM assembly programming, the module explored the relationship between h
 - **Architecture:** ARM Cortex-M4
 - **Instruction set:** Thumb / Thumb-2
 
-## Repository Contents
+## Repository contents
 
 ### Assignments
 
@@ -82,21 +85,17 @@ The exercise set documents progression from basic register operations to control
 - `07-02-byte-swap`
 - `07-03-shift-and-add`
 
-## Academic Context
+## Academic context
 
 **University:** Trinity College Dublin  
 **Course:** Computer Science  
-**Module:** CSU11021 – Introduction to Computing I  
+**Module:** CSU11021 · Introduction to Computing I  
 **Academic Year:** 2021–2022  
 **Year:** 1  
 **Semester:** 1
 
-## Archive Note
-
-The source files in this directory are preserved from the work I completed during the module. They have been reorganised for clarity, but the assembly solutions themselves have not been rewritten or modernised.
-
-Course-provided reference material, test harnesses, build artefacts and examination material are intentionally excluded from this archive.
+Course-provided reference material, test harnesses and exam material are not included.
 
 ---
 
-> This repository is maintained as a personal academic archive. The work reflects my level of experience at the time it was originally completed.
+<sub>[← Back to Year 1](../README.md) · [All years](../../../README.md)</sub>

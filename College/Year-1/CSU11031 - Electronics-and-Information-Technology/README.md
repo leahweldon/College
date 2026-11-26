@@ -1,14 +1,17 @@
-# CSU11031 – Electronics and Information Technology
+<sub>[← Year 1](../README.md) · [All years](../../../README.md)</sub>
 
-Coursework completed for **CSU11031 – Electronics and Information Technology** during Year 1 of Computer Science at **Trinity College Dublin**.
+# CSU11031 · Electronics and Information Technology
+
+**Trinity College Dublin · Year 1 · 2021–22**  
+**MATLAB · circuit analysis · signals · Fourier series**
 
 ## Overview
 
 This module explored the foundations of electronic circuits and the principles of information transmission. It combined circuit analysis and simulation with the study of signals, frequency, bandwidth and communication systems.
 
-The archived assignments include written calculations, circuit-simulation observations and MATLAB exercises investigating sinusoidal signals and Fourier-series representations.
+The assignments include written calculations, circuit-simulation observations and MATLAB exercises investigating sinusoidal signals and Fourier-series representations.
 
-## Topics Covered
+## Topics covered
 
 - Basic electronic components and circuit analysis
 - Resistance, voltage and current
@@ -26,9 +29,9 @@ The archived assignments include written calculations, circuit-simulation observ
 - **Language:** MATLAB
 - **Methods:** Circuit simulation, numerical calculations and signal visualisation
 
-## Repository Contents
+## Repository contents
 
-### Assignment Reports
+### Assignment reports
 
 | # | Report | Focus |
 |---:|---|---|
@@ -37,9 +40,9 @@ The archived assignments include written calculations, circuit-simulation observ
 | 3 | [`Assignment 3`](Assignments/Reports/Assignment-3.pdf) | Circuit simulations, waveform observations and calculations |
 | 4 | [`Assignment 4`](Assignments/Reports/Assignment-4.pdf) | Fourier-series approximations and signal analysis using MATLAB |
 
-### MATLAB Scripts
+### MATLAB scripts
 
-The [`MATLAB`](Assignments/MATLAB/) directory contains scripts retained alongside Assignment 4:
+The [`MATLAB`](Assignments/MATLAB/) directory contains the scripts for Assignment 4:
 
 | Script | Focus |
 |---|---|
@@ -47,18 +50,16 @@ The [`MATLAB`](Assignments/MATLAB/) directory contains scripts retained alongsid
 | [`q2.m`](Assignments/MATLAB/q2.m) | Plotting individual harmonic contributions against a square-wave reference |
 | [`question3.m`](Assignments/MATLAB/question3.m) | Plotting harmonic amplitudes in the frequency domain |
 
-## Academic Context
+## Academic context
 
 **University:** Trinity College Dublin  
 **Course:** Computer Science  
-**Module:** CSU11031 – Electronics and Information Technology  
+**Module:** CSU11031 · Electronics and Information Technology  
 **Academic Year:** 2021–2022  
 **Year:** 1
 
-## Archive Note
-
-The public copies of the reports have been prepared without my student number; the original files remain preserved separately.
+My student number is removed from the published reports.
 
 ---
 
-> This repository is maintained as a personal academic archive. The work reflects my level of experience at the time it was originally completed.
+<sub>[← Back to Year 1](../README.md) · [All years](../../../README.md)</sub>

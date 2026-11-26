@@ -1,6 +1,9 @@
-# CSU11010 – Introduction to Programming: Semester 2
+<sub>[← Year 1](../README.md) · [All years](../../../README.md)</sub>
 
-Coursework completed for **CSU11010 – Introduction to Programming** during Semester 2 of Year 1 Computer Science at **Trinity College Dublin**.
+# CSU11010 · Introduction to Programming: Semester 2
+
+**Trinity College Dublin · Year 1 · 2021–22**  
+**Java · object-oriented design · inheritance · interfaces · file I/O**
 
 ## Overview
 
@@ -8,7 +11,7 @@ Semester 2 developed the object-oriented programming foundations introduced earl
 
 The coursework progresses from small class-design and tutorial exercises to larger assignments involving algorithms, games, file-backed applications and multi-class object-oriented systems.
 
-## Topics Covered
+## Topics covered
 
 - Object-oriented programming in Java
 - Classes, objects and object state
@@ -31,7 +34,7 @@ The coursework progresses from small class-design and tutorial exercises to larg
 - **Language:** Java
 - **Primary development environment:** Eclipse
 
-## Repository Contents
+## Repository contents
 
 ### Assignments
 
@@ -42,7 +45,7 @@ The coursework progresses from small class-design and tutorial exercises to larg
 | 3 | [`Lewis Carroll Word-Links Puzzle`](Assignments/03-lewis-carroll-word-links-puzzle/) | File-backed dictionary processing and word-chain validation |
 | 4 | [`Connect Four`](Assignments/04-connect-four/) | Multi-class game design using interfaces, inheritance, human players and a random AI player |
 
-### Tutorial Problems
+### Tutorial problems
 
 The [`Tutorial Problems`](Tutorial%20Problems/) directory contains weekly programming exercises covering the progression from classes and arrays through recursion, collections, file I/O, stacks, linked lists, inheritance and interfaces.
 
@@ -58,9 +61,9 @@ Included tutorial weeks:
 - **Week 10** – inheritance using `Person`, `Student` and `Employee`
 - **Week 11** – interfaces, abstract classes and a shape hierarchy
 
-### Lecture Problems
+### Lecture problems
 
-The [`Lecture Problems`](Lecture%20Problems/) directory contains the larger collection of in-class examples and programming demonstrations retained from the module.
+The [`Lecture Problems`](Lecture%20Problems/) directory contains the in-class examples and programming demonstrations from the module.
 
 These include examples covering:
 
@@ -79,7 +82,7 @@ These include examples covering:
 - commission-employee class hierarchies
 - upcasting and dynamic method dispatch
 
-Some lecture examples intentionally demonstrate **compiler errors or access-control restrictions**. These are retained because the error itself formed part of the teaching example rather than representing unfinished coursework.
+Some lecture examples intentionally demonstrate **compiler errors or access-control restrictions**. In those cases the error is the point of the example, not unfinished work.
 
 ### E-Tests
 
@@ -90,19 +93,15 @@ The [`ETests`](ETests/) directory contains Semester 2 sample and e-test work org
 - **Sample Week 12** – abstract classes, inheritance, interfaces and resizable objects
 - **Week 12** – polymorphic employee/payroll hierarchy including salaried, hourly, commission and piece workers
 
-## Academic Context
+## Academic context
 
 **University:** Trinity College Dublin  
 **Course:** Computer Science  
-**Module:** CSU11010 – Introduction to Programming  
+**Module:** CSU11010 · Introduction to Programming  
 **Academic Year:** 2021–2022  
 **Year:** 1  
 **Semester:** 2
 
-## Archive Note
-
-Course lecture slides, administrative files, Eclipse metadata, compiled `.class` files and unrelated coursework are intentionally excluded.
-
 ---
 
-> This repository is maintained as a personal academic archive. The work reflects my progression through the module and my level of experience at the time the coursework was originally undertaken.
+<sub>[← Back to Year 1](../README.md) · [All years](../../../README.md)</sub>

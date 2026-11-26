@@ -1,44 +1,45 @@
-# CSU12002 – Mathematics II
+<sub>[← Year 1](../README.md) · [All years](../../../README.md)</sub>
 
-Coursework completed for **CSU12002 – Mathematics II** during Year 1 of Computer Science at **Trinity College Dublin**.
+# CSU12002 · Mathematics II
+
+**Trinity College Dublin · Year 1 · 2021–22**  
+**Handwritten problem sets · calculus · mathematical reasoning**
 
 ## Overview
 
-This module continued the development of mathematical reasoning and problem-solving skills through worked exercises and written assignments. The archived coursework contains two handwritten homework submissions, preserved as PDF documents.
+This module continued the development of mathematical reasoning and problem-solving skills through worked exercises and written assignments. The coursework contains two handwritten homework submissions, scanned as PDFs.
 
-## Topics and Skills Demonstrated
+## Topics and skills demonstrated
 
-The retained assignments demonstrate:
+The assignments demonstrate:
 
 - Mathematical problem-solving and structured reasoning
 - Algebraic and numerical calculations
 - Step-by-step presentation of working and solutions
 - Interpretation and application of mathematical methods
 
-## Technology and Methods
+## Technology and methods
 
-- **Format:** Handwritten mathematical solutions, archived as PDFs
+- **Format:** Handwritten mathematical solutions, scanned as PDFs
 - **Methods:** Worked calculations, algebraic manipulation and mathematical reasoning
 
-## Repository Contents
+## Repository contents
 
 | Assignment | Coursework |
 |---|---|
 | 1 | [`Assignment 01`](Assignments/Assignment-01.pdf) |
 | 2 | [`Assignment 02`](Assignments/Assignment-02.pdf) |
 
-## Academic Context
+## Academic context
 
 **University:** Trinity College Dublin  
 **Course:** Computer Science  
-**Module:** CSU12002 – Mathematics II  
+**Module:** CSU12002 · Mathematics II  
 **Academic Year:** 2021–2022  
 **Year:** 1
 
-## Archive Note
-
-The public PDF copies preserve the handwritten solutions while omitting identifying information from the page headers. University examination papers and assessment materials are not included in this repository.
+Identifying information is removed from the page headers.
 
 ---
 
-> This repository is maintained as a personal academic archive. The work reflects my level of experience at the time it was originally completed.
+<sub>[← Back to Year 1](../README.md) · [All years](../../../README.md)</sub>

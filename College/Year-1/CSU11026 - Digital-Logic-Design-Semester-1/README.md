@@ -1,6 +1,9 @@
-# CSU11026 – Digital Logic Design: Semester 1
+<sub>[← Year 1](../README.md) · [All years](../../../README.md)</sub>
 
-Coursework for **CSU11026 – Digital Logic Design** during Year 1 of Computer Science at **Trinity College Dublin**.
+# CSU11026 · Digital Logic Design: Semester 1
+
+**Trinity College Dublin · Year 1 · 2021–22**  
+**Verilog HDL · combinational logic · arithmetic circuits**
 
 ## Overview
 
@@ -8,7 +11,7 @@ Semester 1 introduced digital circuit design using Verilog, progressing from gat
 
 The assignments demonstrate different ways to describe combinational logic, from explicit gate connections to behavioural expressions and reusable modules.
 
-## Topics Covered
+## Topics covered
 
 - Binary logic and Boolean expressions
 - Logic gates and gate-level circuit descriptions
@@ -26,7 +29,7 @@ The assignments demonstrate different ways to describe combinational logic, from
 - **Language:** Verilog HDL
 - **Focus:** Combinational digital logic and arithmetic circuits
 
-## Repository Contents
+## Repository contents
 
 ### Assignments
 
@@ -38,15 +41,15 @@ The assignments demonstrate different ways to describe combinational logic, from
 | 4 | [`BCD_Adder`](Assignments/04-bcd-adder/BCD_Adder.v) | Building a BCD adder from two four-bit adders and correction logic |
 | 5 | [`AdderSub`](Assignments/05-adder-subtractor/AdderSub.v) | Performing four-bit addition or subtraction using two's-complement arithmetic |
 
-## Academic Context
+## Academic context
 
 **University:** Trinity College Dublin  
 **Course:** Computer Science  
-**Module:** CSU11026 – Digital Logic Design  
+**Module:** CSU11026 · Digital Logic Design  
 **Academic Year:** 2021–2022  
 **Year:** 1  
 **Semester:** 1
 
 ---
 
-> This repository is maintained as a personal academic archive. The work reflects my level of experience at the time it was originally completed.
+<sub>[← Back to Year 1](../README.md) · [All years](../../../README.md)</sub>

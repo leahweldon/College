@@ -1,6 +1,9 @@
-# CSU11013 – Programming Project: Weekly Exercises
+<sub>[← Year 1](../README.md) · [All years](../../../README.md)</sub>
 
-Coursework completed for **CSU11013 – Programming Project** during Year 1 of Computer Science at **Trinity College Dublin**.
+# CSU11013 · Programming Project: Weekly Exercises
+
+**Trinity College Dublin · Year 1 · 2021–22**  
+**Processing · animation · game development · object-oriented design**
 
 ## Overview
 
@@ -8,7 +11,7 @@ This module developed practical programming skills through interactive graphical
 
 The exercises document the development of small interactive programs and reusable game components, including players, projectiles, enemies and collision-related behaviour.
 
-## Topics Covered
+## Topics covered
 
 - Processing and Java-based creative coding
 - Two-dimensional graphics and animation
@@ -26,9 +29,9 @@ The exercises document the development of small interactive programs and reusabl
 - **Language:** Processing (Java-based)
 - **Environment:** Processing IDE
 
-## Repository Contents
+## Repository contents
 
-### Weekly Exercises
+### Weekly exercises
 
 | Week | Exercises | Focus |
 |---:|---|---|
@@ -37,25 +40,21 @@ The exercises document the development of small interactive programs and reusabl
 | 3 | [`Week-03`](Weekly-Exercises/Week-03/) | Alien graphics, sprites and interactive sketches |
 | 4 | [`Week-04`](Weekly-Exercises/Week-04/) | Player movement, bullets and developing game mechanics |
 | 5 | [`Week-05`](Weekly-Exercises/Week-05/) | Extending the Space Invaders exercise with additional game components |
-| 6 | [`Week-06`](Weekly-Exercises/Week-06/) | Multiple retained Space Invaders versions documenting iterative development |
+| 6 | [`Week-06`](Weekly-Exercises/Week-06/) | Six Space Invaders versions showing the game's iterative development |
 
 The folders retain distinct sketches and development versions where useful for showing how the coursework progressed. Supporting assets are kept alongside the Processing sketches that use them.
 
-## Academic Context
+## Academic context
 
 **University:** Trinity College Dublin  
 **Course:** Computer Science  
-**Module:** CSU11013 – Programming Project  
+**Module:** CSU11013 · Programming Project  
 **Academic Year:** 2021–2022  
 **Year:** 1  
 **Semester:** 2
 
-## Archive Note
-
-The exercise files are preserved from my original coursework and reorganised into week-based folders for clarity. Some source files and assets appear in more than one sketch because the exercises developed incrementally and Processing sketches use their own project directories.
-
-The separate collaborative data-visualisation group project is not included in this directory. Its source code and individual contributions are documented independently.
+Some files and assets appear in more than one sketch because each Processing sketch needs its own folder. The group project is documented separately.
 
 ---
 
-> This repository is maintained as a personal academic archive. The work reflects my progression through the module and my level of experience at the time it was originally completed.
+<sub>[← Back to Year 1](../README.md) · [All years](../../../README.md)</sub>

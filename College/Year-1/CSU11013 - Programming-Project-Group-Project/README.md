@@ -1,14 +1,17 @@
-# CSU11013 – Programming Project: Group Project
+<sub>[← Year 1](../README.md) · [All years](../../../README.md)</sub>
 
-Group coursework completed for **CSU11013 – Programming Project** during Year 1 of Computer Science at **Trinity College Dublin**.
+# CSU11013 · Programming Project: Group Project
+
+**Trinity College Dublin · Year 1 · 2021–22**  
+**Processing · data visualisation · interactive UI · teamwork**
 
 ## Overview
 
 This group project developed an interactive, space-themed data-visualisation application in **Processing**. Using a spacecraft dataset, the application combines navigation screens, information displays and charts to explore data by country, region and year.
 
-The project brought together interface programming, object-oriented design, data handling, graphics and collaboration on a larger codebase. This directory preserves the Group 33 application, including the source files and assets required by the sketch.
+The project brought together interface programming, object-oriented design, data handling, graphics and collaboration on a larger codebase. This folder contains the Group 33 application, with the source files and assets the sketch needs.
 
-## Topics Covered
+## Topics covered
 
 - Interactive graphical applications in Processing
 - Classes and reusable interface components
@@ -26,9 +29,9 @@ The project brought together interface programming, object-oriented design, data
 - **Environment:** Processing IDE
 - **Data:** Tab-separated spacecraft dataset (`gcat1k.tsv`)
 
-## Repository Contents
+## Repository contents
 
-### Application Source
+### Application source
 
 The [`MainProgram`](MainProgram/) directory contains the group application's Processing sketch.
 
@@ -46,7 +49,7 @@ The [`MainProgram`](MainProgram/) directory contains the group application's Pro
 
 Additional `.pde` files include supporting interface, data-handling and experimental components.
 
-## My Contributions
+## My contributions
 
 My responsibilities in Group 33 focused on the application's **interface and navigation**:
 
@@ -56,23 +59,19 @@ My responsibilities in Group 33 focused on the application's **interface and nav
 - Implemented the animated starfield on the home screen, adapting an external tutorial technique.
 - Experimented with a text-based search interface and a 3D scatter-plot view.
 
-Other group members developed or contributed to the data-processing, queries, information displays, charts and overall integration. The complete source is retained here as a **group project**, not as work authored solely by me.
+Other group members developed or contributed to the data-processing, queries, information displays, charts and overall integration. The complete source is included here as a **group project**, not work authored solely by me.
 
-## Academic Context
+## Academic context
 
 **University:** Trinity College Dublin  
 **Course:** Computer Science  
-**Module:** CSU11013 – Programming Project  
+**Module:** CSU11013 · Programming Project  
 **Academic Year:** 2021–2022  
 **Year:** 1  
 **Project:** Group 33
 
-## Archive Note
-
-Redundant development metadata and an effectively empty file were excluded during organisation.
-
-`RotateView.pde` is retained as a record of unfinished experimentation.
+`RotateView.pde` is an unfinished experiment.
 
 ---
 
-> This repository is maintained as a personal academic archive. The group project reflects the team's work and my own documented contribution at the time.
+<sub>[← Back to Year 1](../README.md) · [All years](../../../README.md)</sub>
