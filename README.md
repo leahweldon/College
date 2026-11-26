@@ -3,6 +3,8 @@
 **Leah Weldon · 2021–2026**  
 **MCS Computer Science, Distinction · BA (Mod.) Computer Science, First Class Honours**
 
+[![Check links](https://github.com/leahweldon/College/actions/workflows/check-links.yml/badge.svg)](https://github.com/leahweldon/College/actions/workflows/check-links.yml)
+
 Five years of coursework, from my first Java programs and ARM assembly to an MSc dissertation on fairness and robustness in AI safety classifiers. Every module has its own write-up, and the larger projects live in their own repositories with full source code, tests and history.
 
 **[Featured work](#featured-work)** · **[Year by year](#year-by-year)** · **[Beyond the coursework](#beyond-the-coursework)** · **[Technical breadth](#technical-breadth)** · **[How this repository is organised](#how-this-repository-is-organised)**
