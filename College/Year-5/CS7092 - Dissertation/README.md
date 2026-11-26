@@ -1,6 +1,8 @@
-# CS7092 - MSc Dissertation
+<sub>[← Year 5](../README.md) · [All years](../../../README.md)</sub>
 
-**Trinity College Dublin · Integrated Master's in Computer Science · Year 5 · 2025–2026**
+# CS7092 · MSc Dissertation
+
+**Trinity College Dublin · Year 5 · 2025–26**  
 
 **Fairness · Adversarial Robustness · Mechanistic Interpretability · Calibration · Toxicity Detection · Python · Hugging Face**
 
@@ -63,9 +65,9 @@ CS7092 - Dissertation/
 
 ---
 
-## Academic Context
+## Academic context
 
-**Module:** CS7092 - Dissertation  
+**Module:** CS7092 · Dissertation  
 **Institution:** Trinity College Dublin  
 **Programme:** Integrated Master's in Computer Science  
 **Academic Year:** 2025–2026  
@@ -73,4 +75,8 @@ CS7092 - Dissertation/
 
 Individual research, supervised by Associate Professor Eoin Delaney. Benchmark datasets and model weights are not redistributed here; the [source repository](https://github.com/leahweldon/mscs-dissertation-fairness-robustness) documents how to obtain them.
 
-For further details, see [Provenance and Attribution](PROVENANCE.md).
+For further details, see [Provenance and attribution](PROVENANCE.md).
+
+---
+
+<sub>[← Back to Year 5](../README.md) · [All years](../../../README.md)</sub>
