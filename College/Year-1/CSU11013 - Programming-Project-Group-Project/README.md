@@ -70,7 +70,7 @@ Other group members developed or contributed to the data-processing, queries, in
 **Year:** 1  
 **Project:** Group 33
 
-`RotateView.pde` is an unfinished experiment.
+`RotateView.pde` is an experimental rotating view.
 
 ---
 

@@ -1,11 +1,12 @@
-# Academic Provenance and Attribution
+<sub>[← CSU44012 · Topics in Functional Programming](README.md) · [Year 4](../README.md)</sub>
 
-**CSU44012 - Topics in Functional Programming**  
-Trinity College Dublin · Computer Science · 2024–2025
+# Provenance
+
+**CSU44012 · Topics in Functional Programming · Trinity College Dublin · Year 4 · 2024–25**
 
 ## Coursework
 
-This module contains my programming exercises, project reports, research engagement essay and supporting visual material from **CSU44012**. The contents reflect the academic work of the 2024–2025 module; the two principal applications are presented separately as complete software projects.
+This folder has my weekly exercises, project reports and research essay for **CSU44012**. The two main projects each have their own repository.
 
 | Project | Source code and technical documentation | Academic report |
 |---|---|---|
@@ -14,10 +15,14 @@ This module contains my programming exercises, project reports, research engagem
 
 The Haskell code, supporting tests and detailed build instructions for each application are available in its standalone repository. The reports document the corresponding academic project work.
 
-## Teaching Materials and Dependencies
+## Course material and credits
 
-The weekly exercises build on the Haskell ecosystem, standard Stack/Cabal project structures and, where applicable, materials provided for the module. In particular, the [Shape DSL exercise](Weekly-Exercises/06-Shape-DSL/README.md) includes a teaching scaffold attributed to **Glenn Strong**; its original package attribution and licence are retained.
+The weekly exercises build on the Haskell ecosystem, standard Stack/Cabal project structures and, where applicable, materials provided for the module. In particular, the [Shape DSL exercise](Weekly-Exercises/06-Shape-DSL/README.md) is built on a teaching package by **Glenn Strong**, whose author credit and licence are kept in the package files.
 
 The research engagement essay discusses Jeremy Gibbons' published paper *Free Delivery (Functional Pearl)*. The paper is cited in the essay and is not reproduced here.
 
-All third-party libraries and course-provided components remain subject to their own copyright and licensing terms. The inclusion of an exercise demonstrates work undertaken in the module, not exclusive authorship of an entire framework or teaching scaffold.
+Third-party libraries and course-provided code remain under their own licences.
+
+---
+
+<sub>[← Back to Topics in Functional Programming](README.md) · [Year 4](../README.md)</sub>

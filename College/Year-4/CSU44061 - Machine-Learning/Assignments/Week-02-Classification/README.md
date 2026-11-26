@@ -1,14 +1,17 @@
-# Week 02 - Logistic Regression, Linear SVMs and Feature Engineering
+<sub>[← CSU44061 · Machine Learning](../../README.md) · [Year 4](../../../README.md)</sub>
 
-**CSU44061 - Machine Learning · Trinity College Dublin · 2024–2025**
+# Week 02 · Logistic regression, linear SVMs and feature engineering
+
+**CSU44061 · Machine Learning · Trinity College Dublin · Year 4 · 2024–25**  
+**Python · scikit-learn · NumPy · pandas · Matplotlib**
 
 This assignment investigates binary classification using **logistic regression** and **linear support vector machines (SVMs)**. It compares linear decision boundaries, studies the effect of the SVM penalty parameter, and introduces squared features to model a nonlinear class boundary.
 
-This folder brings together the original Python implementation, the assignment dataset and the submitted report. The source is a single script with clearly labelled question sections; the report contains the written analysis, figures and code appendix. The navigation below connects the questions to both files.
+The folder has my Python script, the assignment dataset and my submitted report. The script is divided into labelled sections, one per question, and the table below links each question to the code and the report.
 
 ## Assignment brief and question mapping
 
-The coursework is organised into three parts: **(a) logistic regression**, **(b) linear support vector machines**, and **(c) feature expansion**. The table paraphrases the assigned questions and links to the corresponding implementation or written discussion. The original three-page [course-provided questions PDF](Week-02-Questions.pdf) is retained separately from the [submitted report](Week-02-Report.pdf) for archival context.
+The coursework is organised into three parts: **(a) logistic regression**, **(b) linear support vector machines**, and **(c) feature expansion**. The table paraphrases the assigned questions and links to the corresponding implementation or written discussion. The three-page [assignment questions](Week-02-Questions.pdf) and my [report](Week-02-Report.pdf) are both included.
 
 | Question | Task | Where to look |
 |---|---|---|
@@ -39,7 +42,7 @@ $$
 
 and the logistic function to estimate the probability of the positive class. Its decision boundary is the line $z=0$.
 
-Training the retained code on the retained dataset yields these fitted parameters (rounded to three decimal places):
+Running the script on the dataset gives these fitted parameters (rounded to three decimal places):
 
 | Parameter | Value |
 |---|---:|
@@ -51,13 +54,13 @@ The substantially larger positive coefficient on $x_2$ means that the second fea
 
 ![Original logistic-regression predictions and linear decision boundary](../../assets/week02-logistic-boundary.png)
 
-*Logistic-regression classification plot retained in the module's `assets/` directory. The complete original set of figures appears in the report.*
+*Logistic-regression predictions and decision boundary. The report has the full set of figures.*
 
 ### 2. Linear SVM and the penalty parameter
 
 The assignment fits three `LinearSVC` classifiers with **$C=0.001$**, **$C=1$** and **$C=100$**. Each model uses a linear decision function; changing $C$ changes the trade-off between regularisation and the penalty for classification errors.
 
-On the retained dataset, increasing $C$ from 0.001 to 1 noticeably changes the fitted coefficients. The results for $C=1$ and $C=100$ are much closer. Despite these parameter differences, all three models are restricted to straight-line boundaries in the original feature space.
+On this dataset, increasing $C$ from 0.001 to 1 noticeably changes the fitted coefficients. The results for $C=1$ and $C=100$ are much closer. Despite these parameter differences, all three models are restricted to straight-line boundaries in the original feature space.
 
 The report contains the fitted parameters, prediction plots and discussion of their relationship to logistic regression.
 
@@ -75,11 +78,11 @@ $$
 \theta_0 + \theta_1 x_1 + \theta_2 x_2 + \theta_3 x_1^2 + \theta_4 x_2^2 = 0.
 $$
 
-The original implementation also completes the optional boundary-plotting task by solving the resulting quadratic equation for $x_2$, plotting real-valued branches where the discriminant is nonnegative.
+The script also completes the optional boundary-plotting task by solving the resulting quadratic equation for $x_2$, plotting real-valued branches where the discriminant is nonnegative.
 
 ## Results
 
-The table reports results from a fresh execution of the retained source on its corresponding dataset. **All accuracies are in-sample:** each classifier was evaluated on the observations used to train it.
+These results are from rerunning the script on its dataset in 2026. **All accuracies are in-sample:** each classifier was evaluated on the observations used to train it.
 
 | Classifier | Correct / 999 | Training accuracy |
 |---|---:|---:|
@@ -90,16 +93,16 @@ The table reports results from a fresh execution of the retained source on its c
 | Linear SVM — $C=100$ | 869 | 87.0% |
 | **Logistic regression — squared-feature expansion** | **970** | **97.1%** |
 
-On these training observations, the model using squared features correctly classifies 103 more examples than the original-feature logistic regression model. This illustrates the potential of feature engineering when the class boundary is nonlinear, but does **not** establish better generalisation to unseen data.
+On these training observations, the model using squared features correctly classifies 103 more examples than the original-feature logistic regression model. This shows how much feature engineering helps when the class boundary is curved; since these are training accuracies, a held-out test set would be needed to measure generalisation.
 
 ## Files
 
 | File | Purpose |
 |---|---|
-| [`Week-02-Questions.pdf`](Week-02-Questions.pdf) | Original three-page teaching-staff assignment brief, included for task context; not student-authored |
-| [`week2_assignment.py`](week2_assignment.py) | Original consolidated Python implementation, covering the nine coded question sections |
-| [`week2_dataset.csv`](week2_dataset.csv) | Original two-feature dataset and binary labels used for the submission |
-| [`Week-02-Report.pdf`](Week-02-Report.pdf) | Original assignment discussion, plots and appendix, with identifying information removed from the first-page header for public sharing |
+| [`Week-02-Questions.pdf`](Week-02-Questions.pdf) | The three-page assignment questions, written by the teaching staff |
+| [`week2_assignment.py`](week2_assignment.py) | My Python script, covering the nine coded questions |
+| [`week2_dataset.csv`](week2_dataset.csv) | The two-feature dataset with binary labels, provided by the course |
+| [`Week-02-Report.pdf`](Week-02-Report.pdf) | My 19-page report with discussion, plots and code appendix; my details removed from the first page |
 
 ## Running the assignment
 
@@ -122,13 +125,6 @@ The program executes its sections **sequentially** and displays Matplotlib figur
 
 The assignment itself uses **NumPy, pandas, Matplotlib and scikit-learn**. The module-level `requirements.txt` also lists dependencies for other assessments.
 
-## Academic provenance and verification
+---
 
-This is an archive of coursework completed for **CSU44061 — Machine Learning** at Trinity College Dublin in **2024–2025**. It distinguishes the submitted work from supporting course materials and later documentation.
-
-- **Python implementation:** The original consolidated source is preserved unchanged.
-- **Input dataset:** The original assignment-specific dataset is preserved unchanged. It was supplied through the course and is not claimed as an independently created dataset.
-- **Submitted report:** The 19-page report retains its technical discussion, figures and code appendix. The first-page student-identification block has been removed from this copy.
-- **Assignment questions:** The separate PDF was authored by Trinity teaching staff and is included as reference material, not student-authored work.
-
-Lecture notes, unrelated teaching resources, generated model files and additional course materials are not included.
+<sub>[← Back to Machine Learning](../../README.md) · [Year 4](../../../README.md)</sub>

@@ -1,8 +1,11 @@
-# Assignment 1 — Propositional logic
+<sub>[← CSU44004 · Formal Verification](../../README.md) · [Year 4](../../../README.md)</sub>
 
-**Natural deduction · Classical propositional reasoning · Conan proof editor**
+# Assignment 1 · Propositional logic
 
-Three original proof submissions explore the rules for conjunction, disjunction, negation and implication. The exercises progress from familiar propositional identities to a classical result requiring nested subproofs.
+**CSU44004 · Formal Verification · Trinity College Dublin · Year 4 · 2024–25**  
+**Natural deduction · Conan proof editor**
+
+Three natural-deduction proofs using the rules for conjunction, disjunction, negation and implication. The exercises progress from familiar propositional identities to a classical result requiring nested subproofs.
 
 ## Proof index
 
@@ -14,8 +17,10 @@ Three original proof submissions explore the rules for conjunction, disjunction,
 
 ## Reading the derivations
 
-Each **readable proof** preserves the statements, natural-deduction rule labels, line references and assumption scopes extracted from its saved Conan file. The companion `.proof` file is the original submission format; it requires a compatible version of the Conan editor to open interactively.
+Each **readable proof** lists the formulas, rule names, line references and assumption boxes from its Conan file, so it can be read on GitHub. The `.proof` file is the submitted version and opens in the Conan editor.
 
-All 31 stored steps across the three submissions are marked verified in the saved files, and each final line matches the recorded goal.
+All 31 steps are marked verified, and each proof ends on its goal.
 
-[← Module overview](../../README.md)
+---
+
+<sub>[← Back to Formal Verification](../../README.md) · [Year 4](../../../README.md)</sub>

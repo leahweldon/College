@@ -1,8 +1,11 @@
-# Assignment 2 — First-order logic
+<sub>[← CSU44004 · Formal Verification](../../README.md) · [Year 4](../../../README.md)</sub>
 
-**Quantified statements · Natural deduction · Classical reasoning · Conan proof editor**
+# Assignment 2 · First-order logic
 
-Five original proof submissions investigate existential witnesses, universally quantified premises, quantifier negation and the use of nested assumptions in first-order logic.
+**CSU44004 · Formal Verification · Trinity College Dublin · Year 4 · 2024–25**  
+**Natural deduction · Quantifiers · Conan proof editor**
+
+Five natural-deduction proofs covering existential witnesses, universally quantified premises, quantifier negation and the use of nested assumptions in first-order logic.
 
 ## Proof index
 
@@ -18,8 +21,10 @@ Five original proof submissions investigate existential witnesses, universally q
 
 The first two exercises use witness selection and quantifier rules to connect quantified statements. The remaining three require additional classical reasoning, including indirect proof, negation and quantifier manipulation. The final two submissions contain the most deeply nested subproofs in this set.
 
-The original `.proof` documents are **Conan-editor serialised objects**, not ordinary text. The adjacent Markdown files make every retained derivation readable on GitHub, including step numbers, rule references and nesting. They are faithful representations of the stored rows rather than new solutions.
+The `.proof` files are saved Conan-editor objects rather than text, so each has a Markdown version alongside it showing every line, rule reference and assumption box.
 
-All 66 stored proof rows are marked verified in their saved files and each final line matches its goal.
+All 66 steps are marked verified, and each proof ends on its goal.
 
-[← Module overview](../../README.md)
+---
+
+<sub>[← Back to Formal Verification](../../README.md) · [Year 4](../../../README.md)</sub>

@@ -1,8 +1,10 @@
+<sub>[← Week 09](README.md) · [CSU44061 · Machine Learning](../../README.md) · [Year 4](../../../README.md)</sub>
+
 # Third-party teaching-code notice
 
 The Transformer architecture and original training-loop scaffold used in this coursework derive from the GPT example in **Andrej Karpathy's [ng-video-lecture](https://github.com/karpathy/ng-video-lecture)**, released for the *Neural Networks: Zero to Hero* lecture series. The source repository identifies its licence as **MIT**.
 
-The university's assignment starter code was distributed by **Giovanni Di Liberto** for CSU44061 / CS7CS4 Machine Learning. The seven experiment scripts in this folder are adaptations of that scaffold for the assignment questions, and should not be presented as independent implementations of the base model architecture.
+The university's assignment starter code was distributed by **Giovanni Di Liberto** for CSU44061 / CS7CS4 Machine Learning. The seven experiment scripts in this folder adapt that starter code for the assignment questions.
 
 The following permission notice accompanies the underlying MIT-licensed implementation. For the original project and its published licensing declaration, consult [the upstream repository](https://github.com/karpathy/ng-video-lecture).
 
@@ -21,3 +23,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 ---
 
 This notice applies to the MIT-licensed teaching-code foundation.
+
+---
+
+<sub>[← Back to Week 09](README.md) · [Machine Learning](../../README.md) · [Year 4](../../../README.md)</sub>

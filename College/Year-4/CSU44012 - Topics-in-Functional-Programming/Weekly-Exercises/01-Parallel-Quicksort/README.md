@@ -1,4 +1,6 @@
-# Parallel Quicksort and Evaluation Strategies
+<sub>[← Weekly exercises](../README.md) · [CSU44012 · Topics in Functional Programming](../../README.md) · [Year 4](../../../README.md)</sub>
+
+# Exercise 01 · Parallel quicksort and evaluation strategies
 
 **Parallel evaluation · Laziness · Runtime profiling**
 
@@ -20,7 +22,7 @@ The accompanying [Week 1 analysis](Week-01-Parallelism-Report.pdf) records the f
 | Garbage-collection time | 73.077 ms | 138.779 ms |
 | Reported productivity | 83.7% | 56.8% |
 
-The reported experiment illustrates that extra evaluation can change both useful computation time and garbage-collection overhead. These measurements are specific to the recorded run, not a general speedup claim or a repeatable benchmark across systems.
+Forcing evaluation roughly halved the mutator time but nearly doubled the time spent in garbage collection, so overall productivity fell. These figures are from a single run, and will vary between machines.
 
 ## Running the example
 
@@ -33,4 +35,6 @@ stack exec QuicksortProject-exe
 
 The project uses the `parallel` and `deepseq` packages in its dependency configuration. The Stack snapshot is recorded in [`stack.yaml`](stack.yaml); runtime performance depends on compiler and runtime settings.
 
-[Back to weekly exercises](../README.md)
+---
+
+<sub>[← Back to Weekly exercises](../README.md) · [Topics in Functional Programming](../../README.md) · [Year 4](../../../README.md)</sub>

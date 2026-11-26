@@ -1,8 +1,10 @@
-# CodeCraft - Project Presentation Guide
+<sub>[← CSU44097 · Project Methods](../README.md) · [Year 4](../../README.md)</sub>
 
-**CSU44097 · Project Methods · Trinity College Dublin · 2025**
+# CodeCraft · Presentation guide
 
-This guide accompanies the [eight-slide presentation](CodeCraft-Project-Presentation.pdf) on **CodeCraft**, the AI-assisted developer platform developed by Group 18 in collaboration with IBM. It follows the presentation's original structure and provides context for the application demonstration.
+**CSU44097 · Project Methods · Trinity College Dublin · Year 4 · 2025**
+
+This guide accompanies the [eight-slide presentation](CodeCraft-Project-Presentation.pdf) on **CodeCraft**, the AI-assisted developer platform developed by Group 18 in collaboration with IBM. It follows the slides in order and adds context for the live demo.
 
 ## 1. Project introduction
 
@@ -14,7 +16,7 @@ The motivation was to make AI-assisted code workflows more accessible to develop
 
 ## 3. Aims
 
-The slides describe objectives including actionable feedback on code, support for several programming languages, integration with language-model services and an approachable interface. These were **project aims**; they should be distinguished from features demonstrated or fully completed during the original development period.
+The slides describe objectives including actionable feedback on code, support for several programming languages, integration with language-model services and an approachable interface. These were the **project's aims**; not all of them were complete by the end of the project.
 
 ## 4. Methods
 
@@ -26,11 +28,11 @@ My frontend work involved interface structure, styling, user input and file subm
 
 The presentation reports a working prototype with a code-submission interface and multi-model workflows. It also describes the project's recognition at Trinity College Dublin's **2024 Software Engineering Projects Showcase**, where the team received first place and the Industry Award.
 
-The software was developed collaboratively. The [standalone CodeCraft repository](https://github.com/leahweldon/CodeCraft) provides the source, build documentation and team attribution; the slide deck is a historical account of the outcome rather than a current operational guarantee.
+The software was developed collaboratively. The [standalone CodeCraft repository](https://github.com/leahweldon/CodeCraft) provides the source, build documentation and team attribution; the slides describe the project as it was in 2024.
 
 ## 6. Application demonstration
 
-Slide six is a transition to the original on-screen demonstration. The narrated sequence covered:
+Slide six leads into the live demo. The narrated sequence covered:
 
 | Area | Purpose in the demonstration |
 |---|---|
@@ -41,7 +43,7 @@ Slide six is a transition to the original on-screen demonstration. The narrated 
 | Features page | Summarising the developer tasks the platform set out to support |
 | Code analysis interface | Showing text/file inputs, submission controls and model-backed responses |
 
-The PDF retains the presentation's slide structure. For an inspection of the actual software implementation, use the [CodeCraft repository](https://github.com/leahweldon/CodeCraft).
+To see the code itself, go to the [CodeCraft repository](https://github.com/leahweldon/CodeCraft).
 
 ## 7. Discussion and conclusion
 
@@ -54,3 +56,7 @@ The presentation closes by connecting the technical work to its lessons in team 
 ---
 
 **Project attribution:** CodeCraft was developed by **Trinity College Dublin Software Engineering Group 18**, with IBM as the industry partner. This presentation was prepared individually for CSU44097 and discusses the team's collaborative work.
+
+---
+
+<sub>[← Back to Project Methods](../README.md) · [Year 4](../../README.md)</sub>

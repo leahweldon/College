@@ -1,23 +1,25 @@
-# Provenance and verification — CSU44004
+<sub>[← CSU44004 · Formal Verification](README.md) · [Year 4](../README.md)</sub>
 
-**Formal Verification · Trinity College Dublin · 2024–2025**
+# Provenance
 
-## Source and authorship
+**CSU44004 · Formal Verification · Trinity College Dublin · Year 4 · 2024–25**
 
-The original `.proof` files come from the **Assignment 1** and **Assignment 2** submission directories. Their content, including the embedded proof structures, is preserved byte-for-byte.
+## Sources and authorship
 
-The Dafny exercise is credited in the original source to **Leah Weldon and Martha Ryan**. Only its opening student-number and time-estimate header was removed for public presentation.
+The eight `.proof` files are my Assignment 1 and Assignment 2 submissions, unchanged.
 
-The assignment questions and instructional examples originate from teaching materials and are not represented as student-authored work. The Conan proof editor itself is third-party educational software and is not bundled with this archive.
+The Dafny file is credited in its source to **Leah Weldon and Martha Ryan**. Only its header with our student numbers and a time estimate was removed.
 
-## Evidence and verification boundaries
+The assignment questions and examples come from the course's teaching materials. The Conan proof editor is the course's own software and isn't included.
 
-The eight proof files were inspected using the compatible Conan model classes distributed with the course materials, extracting the stored formulas, inference-rule references, box nesting and proof-state markers.
+## How the proofs were checked
 
-- **97 saved proof steps:** every row carries a `verified` flag in its archived state.
-- **Eight stated conclusions:** the final row of each saved proof matches the recorded conclusion and is at the outermost scope.
-- **Readable derivations:** Markdown presentations transcribe those rows in the original order, including references and nested assumptions. The binary `.proof` file remains the authoritative historical source.
+I opened the eight proof files with the Conan model classes from the course materials and read out the formulas, rule references, box nesting and proof state.
 
-## Scope
+- **97 proof steps:** every step is marked verified.
+- **Eight conclusions:** the last line of each proof is its stated conclusion, at the outermost level.
+- **Readable versions:** the Markdown pages list the same lines in the same order, with references and nested assumptions. The `.proof` files are the originals.
 
-The work is presented as historical academic coursework, with preserved authorship and explicit limits on verification claims, not as a maintained proof library or a standalone software product.
+---
+
+<sub>[← Back to Formal Verification](README.md) · [Year 4](../README.md)</sub>

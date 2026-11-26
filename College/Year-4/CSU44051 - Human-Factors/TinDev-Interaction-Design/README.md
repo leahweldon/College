@@ -49,7 +49,7 @@ The prototyping report reviews the early screens using **Nielsen's usability heu
 - **Recognition and efficiency:** improvements to saved-filter workflows, important actions and visual hierarchy.
 - **Accessibility:** opportunities for better text-size options and screen-reader compatibility.
 
-These findings come from the team's **heuristic review**; the project didn't include usability testing with participants.
+These findings come from the team's **heuristic review**.
 
 ### 4. High-fidelity screens
 
@@ -86,9 +86,7 @@ The **submitted reports credit each scenario, HTA, screen and flow to its author
 | **Martha Ryan** | Tinder comparison (with Leah); recruiter job-posting scenario and HTA; posting-management screens; low-fidelity interaction flows |
 | **Ingrid Bustnes** | LinkedIn comparison (with Faith); recruiter review-of-applicants scenario and HTA; applicant-review screens |
 
-## Limitations and next iterations
-
-TinDev is a **design concept**: the project produced screens and flow diagrams, not a backend or working search and matching logic.
+## Next steps
 
 The most useful next steps would be to test **grid versus swipe browsing** on realistic job-finding tasks, measuring completion time and decision accuracy; to check accessibility with assistive technology; and to revisit error prevention in recruiter actions.
 

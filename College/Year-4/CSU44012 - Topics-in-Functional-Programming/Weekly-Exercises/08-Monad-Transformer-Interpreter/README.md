@@ -1,4 +1,6 @@
-# Interpreter with Monad Transformers
+<sub>[← Weekly exercises](../README.md) · [CSU44012 · Topics in Functional Programming](../../README.md) · [Year 4](../../../README.md)</sub>
+
+# Exercise 08 · An interpreter with monad transformers
 
 **Language implementation · Error handling · State · Logging**
 
@@ -26,4 +28,6 @@ stack exec Week9Assignment-exe
 
 The project also contains `src/InterpreterBase.hspp`, a preprocessing-related source artefact. The literate `.lhs` file is the clearest entry point for understanding the interpreter.
 
-[Back to weekly exercises](../README.md)
+---
+
+<sub>[← Back to Weekly exercises](../README.md) · [Topics in Functional Programming](../../README.md) · [Year 4](../../../README.md)</sub>

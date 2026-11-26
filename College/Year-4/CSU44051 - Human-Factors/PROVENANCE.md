@@ -1,26 +1,27 @@
-# CSU44051 - Provenance and curation notes
+<sub>[← CSU44051 · Human Factors](README.md) · [Year 4](../README.md)</sub>
 
-**Academic year:** 2024–2025 · **Module:** Human Factors · **Institution:** Trinity College Dublin
+# Provenance
+
+**CSU44051 · Human Factors · Trinity College Dublin · Year 4 · 2024–25**
 
 ## Authorship
 
-The TinDev group deliverables were prepared collaboratively by **Ingrid Bustnes, Faith Olopade, Martha Ryan and Leah Weldon**. The original reports assign individual responsibility to specific sections and screens; the [case study](TinDev-Interaction-Design/README.md#contributions-and-authorship) transcribes those credits. The two reports are not represented as independently authored.
+The TinDev group reports were written by **Ingrid Bustnes, Faith Olopade, Martha Ryan and Leah Weldon**. The reports credit each section and screen to its author, and the [case study](TinDev-Interaction-Design/README.md#contributions-and-authorship) lists those credits.
 
-The [CHI critique](Research-Critique/README.md) and its presentation are separate academic reading-assignment artefacts, based on work published by **Ballou et al. (2022)**. The research paper itself is not student-authored.
+The [research critique](Research-Critique/README.md) and its presentation are my individual reading assignment, on a paper by **Ballou et al. (2022)**.
 
-## Preservation and privacy
+## Changes for GitHub
 
-- Both group-report PDFs preserve their **19- and 28-page** structures and the original technical material on pages two onwards. Their first-page member-credit tables have been reduced to **names only**; university email addresses and student ID numbers have been removed from the shareable copies.
-- The written reading critique and presentation are included without content changes.
-- The selected design images are **original archived exports**, renamed descriptively for navigation. Screens representing different team members' work are not all attributed to one contributor.
+- The two group reports (19 and 28 pages) are complete except for the first-page credit tables, which now show names only: email addresses and student numbers are removed.
+- The critique and presentation are unchanged.
+- The design images are the team's original exports, renamed so they're easier to find. They show different team members' screens, credited as in the reports.
 
-## Selection decisions
+## Included and not included
 
-**Retained:** Group analysis report; prototyping report; a curated selection of low- and high-fidelity design artefacts and interaction-flow diagrams; individual research critique; research presentation.
+**Included:** the analysis report, the prototyping report, a selection of low- and high-fidelity designs and flow diagrams, the research critique and the presentation.
 
-**Excluded:** Lecture slides, tutorial handouts, and the separately published ACM research paper. These materials are either third-party educational resources, redundant with the retained work, or less relevant to the academic portfolio.
+**Not included:** lecture slides, tutorial handouts and the ACM paper itself, which is linked by DOI.
 
-## Public-sharing considerations
+---
 
-TinDev was a collaborative academic project. All four group members are credited, with individual contributions distinguished wherever the original reports provide explicit attribution.
-
+<sub>[← Back to Human Factors](README.md) · [Year 4](../README.md)</sub>

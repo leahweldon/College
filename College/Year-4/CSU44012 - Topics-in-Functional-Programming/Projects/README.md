@@ -1,8 +1,13 @@
-# Programming Projects
+<sub>[← CSU44012 · Topics in Functional Programming](../README.md) · [Year 4](../../README.md)</sub>
 
-Two Haskell applications formed the major practical work for **CSU44012 - Topics in Functional Programming**. Their complete implementations are maintained in dedicated repositories; the academic reports and visual examples are available here.
+# Projects
 
-## Project 1 - Haskell Image Server
+**CSU44012 · Topics in Functional Programming · Trinity College Dublin · Year 4 · 2024–25**  
+**Haskell · JuicyPixels · Scotty · Threepenny**
+
+Two Haskell applications formed the major practical work for **CSU44012 - Topics in Functional Programming**. Each has its own repository with the full code; the reports and screenshots are here.
+
+## Project 1 · Haskell Image Server
 
 [**Source repository**](https://github.com/leahweldon/Haskell-Image-Server) · [Report (PDF)](Reports/Image-Server-Report.pdf)
 
@@ -14,7 +19,7 @@ A declarative drawing language for shapes and geometric transformations. The pro
 
 The standalone repository documents scene composition, coordinate transformations, alpha blending, application routes, local build instructions and geometry/rendering tests.
 
-## Project 2 - Minesweeper-o-Matic
+## Project 2 · Minesweeper-o-Matic
 
 [**Source repository**](https://github.com/leahweldon/Minesweeper-o-Matic) · [Report (PDF)](Reports/Minesweeper-o-Matic-Report.pdf)
 
@@ -26,4 +31,6 @@ A browser-based Minesweeper application with a functional board representation, 
 
 The standalone repository contains the Haskell game engine, interface code, solver tests and gameplay instructions.
 
-[Back to module overview](../README.md)
+---
+
+<sub>[← Back to Topics in Functional Programming](../README.md) · [Year 4](../../README.md)</sub>

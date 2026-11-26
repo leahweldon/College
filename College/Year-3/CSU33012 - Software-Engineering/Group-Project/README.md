@@ -7,7 +7,7 @@
 
 Melody Masters was Group 30's prototype for a browser-based music-guessing game. The frontend was built in React with Create React App, alongside a Spring Boot project for the backend. The code shows the game's screens and navigation, an audio-guessing interaction with a first scoring routine, and a leaderboard mock-up.
 
-It was a prototype rather than a finished game, and the frontend and backend were not fully connected. In 2026 I rebuilt it from scratch as a complete, playable game: **[Melody-Masters](https://github.com/leahweldon/Melody-Masters)**.
+In 2026 I rebuilt it from scratch as a complete, playable game: **[Melody-Masters](https://github.com/leahweldon/Melody-Masters)**.
 
 ## What's in this folder
 

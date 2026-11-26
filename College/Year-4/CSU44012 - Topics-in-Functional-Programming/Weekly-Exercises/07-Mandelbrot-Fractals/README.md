@@ -1,4 +1,6 @@
-# Mandelbrot Set Rendering
+<sub>[← Weekly exercises](../README.md) · [CSU44012 · Topics in Functional Programming](../../README.md) · [Year 4](../../../README.md)</sub>
+
+# Exercise 07 · Mandelbrot set rendering
 
 **Complex numbers · Escape-time iteration · Pure image generation**
 
@@ -24,4 +26,9 @@ stack exec Week5Part4-exe
 
 The output is a deterministic image for the configured viewport and iteration count. The exercise is a direct visual example of mapping a pure numerical function across an image grid.
 
-[Browse source](app/Main.hs) · [Back to weekly exercises](../README.md)
+
+[Browse source](app/Main.hs)
+
+---
+
+<sub>[← Back to Weekly exercises](../README.md) · [Topics in Functional Programming](../../README.md) · [Year 4](../../../README.md)</sub>

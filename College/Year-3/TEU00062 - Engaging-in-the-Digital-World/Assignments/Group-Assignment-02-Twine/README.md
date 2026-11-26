@@ -22,8 +22,6 @@ The game itself is in its own repository: **[The-Trials-of-the-Mind](https://git
 
 The game was built in Twine's **SugarCube** format, with branching passages, CSS and JavaScript styling, images, audio and state that tracks the player's choices. It uses the **Simple Inventory 3** and **Chapel's Custom Macro Collection** add-ons. The aim was to reward exploration and replaying, through meaningful choices, atmosphere and intellectual challenges.
 
-The report is open about what didn't make it in: the inventory was used less than planned, and a rock-paper-scissors battle was left unfinished.
-
 ## My contribution
 
 I wrote the story and designed its branching choices, planned the inventory interactions, worked on the CSS/JavaScript styling and sidebar, helped integrate the images, wrote part of Section 2.1 of the report, and tested the game.

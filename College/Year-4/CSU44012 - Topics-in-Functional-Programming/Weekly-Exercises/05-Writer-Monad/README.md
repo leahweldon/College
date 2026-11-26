@@ -1,4 +1,6 @@
-# Writer Monad and Monoidal Logging
+<sub>[← Weekly exercises](../README.md) · [CSU44012 · Topics in Functional Programming](../../README.md) · [Year 4](../../../README.md)</sub>
+
+# Exercise 05 · Writer monad and logging
 
 **Effect accumulation · `Functor` · `Applicative` · `Monad` · `Monoid`**
 
@@ -24,4 +26,9 @@ stack build
 stack exec WriterMonad-exe
 ```
 
-[Browse source](app/Main.hs) · [Back to weekly exercises](../README.md)
+
+[Browse source](app/Main.hs)
+
+---
+
+<sub>[← Back to Weekly exercises](../README.md) · [Topics in Functional Programming](../../README.md) · [Year 4](../../../README.md)</sub>

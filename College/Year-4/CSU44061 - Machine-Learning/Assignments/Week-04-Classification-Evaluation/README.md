@@ -1,6 +1,9 @@
-# Week 04 - Classification Model Selection and Evaluation
+<sub>[← CSU44061 · Machine Learning](../../README.md) · [Year 4](../../../README.md)</sub>
 
-**CSU44061 - Machine Learning · Trinity College Dublin · Year 4 · 2024–2025**
+# Week 04 · Classification model selection and evaluation
+
+**CSU44061 · Machine Learning · Trinity College Dublin · Year 4 · 2024–25**  
+**Python · scikit-learn · NumPy · pandas · Matplotlib**
 
 This assignment investigates the full classification workflow on **two distinct binary-labelled datasets**: constructing polynomial features, selecting model hyperparameters through cross-validation, fitting **L2-regularised logistic regression** and **k-nearest neighbours (kNN)**, and assessing their predictions against simple baselines with confusion matrices and ROC curves.
 
@@ -8,7 +11,7 @@ The contrasting datasets are central to the exercise. On the first dataset, soph
 
 ## Coursework and question guide
 
-The original [two-page assignment brief](Week-04-Questions.pdf), [submitted report](Week-04-Report.pdf) and [consolidated Python implementation](week4_assignment.py) are provided together. Parts **(i)** and **(ii)** repeat five questions for the first and second datasets respectively. The implementation preserves the original order of experiments, and the written comparisons appear in the report.
+The [assignment questions](Week-04-Questions.pdf), my [report](Week-04-Report.pdf) and my [Python script](week4_assignment.py) are all included. Parts **(i)** and **(ii)** repeat five questions for the first and second datasets respectively. The script runs the experiments in question order, and the report has the written comparisons.
 
 | Question | Task | Implementation / discussion |
 |---|---|---|
@@ -23,7 +26,7 @@ The original [two-page assignment brief](Week-04-Questions.pdf), [submitted repo
 | **(ii)(d)** | Evaluate Dataset 2 ROC curves and baseline points | [Dataset 2 ROC analysis](week4_assignment.py#L596-L669) · [Report](Week-04-Report.pdf) |
 | **(ii)(e)** | Interpret relative performance on Dataset 2 | [Report — Dataset 2 evaluation](Week-04-Report.pdf) |
 
-The retained combined CSV, [`week4.csv`](week4.csv), contains both course-issued datasets, separated by their original identifier headers. The script extracts them to [`dataset1.csv`](dataset1.csv) and [`dataset2.csv`](dataset2.csv). The split files are also retained for inspection and exactly match those generated from the combined source.
+[`week4.csv`](week4.csv) holds both course datasets, each starting with its identifier line. The script splits it into [`dataset1.csv`](dataset1.csv) and [`dataset2.csv`](dataset2.csv); both are included too.
 
 ## Method and model selection
 
@@ -36,7 +39,7 @@ A polynomial feature transformation expands the two original inputs into interac
 - **Five-fold accuracy-based cross-validation** over the 35 parameter combinations.
 - A scikit-learn pipeline of `PolynomialFeatures`, `StandardScaler` and `LogisticRegression` for the cross-validation search.
 
-The script subsequently fits separate models for decision-boundary plots and confusion-matrix/ROC evaluation. These blocks do not all use identical preprocessing, so their outputs should not be understood as measurements of one single fitted model.
+The script subsequently fits separate models for decision-boundary plots and confusion-matrix/ROC evaluation. These don't all use the same preprocessing, so their outputs come from separately fitted models.
 
 ### k-nearest neighbours
 
@@ -46,9 +49,9 @@ kNN classifies a point using the labels of nearby training observations. The exp
 
 For each dataset, the script constructs a **70/30 train/evaluation partition** with `random_state=42`. It compares logistic regression and kNN with majority-class and uniformly random baselines using confusion matrices and ROC curves. The comparison reports **classification accuracy** and **area under the ROC curve (ROC AUC)**, which capture different aspects of predictive performance.
 
-## Reproduced results
+## Results
 
-The following figures were reproduced from the retained code and datasets using scikit-learn 1.8.0. They document the archived experiments, not a new independently designed benchmark.
+These figures are from rerunning the script on the included datasets with scikit-learn 1.8.0.
 
 ### Five-fold cross-validation
 
@@ -77,18 +80,18 @@ The first dataset's logistic regression predicts the majority class for every ob
 |:---:|:---:|
 | ![Dataset 1 ROC comparisons](../../assets/week04-roc-dataset1.png) | ![Dataset 2 ROC comparisons](../../assets/week04-roc-dataset2.png) |
 
-*Figures retained from the original coursework report. The numerical tables above are from the reproduced source, not extracted from the images.*
+*ROC curves from the submitted report. The tables above are from the rerun.*
 
 ## Files
 
 | File | Contents |
 |---|---|
-| [`week4_assignment.py`](week4_assignment.py) | Consolidated original experiments for both datasets |
-| [`week4.csv`](week4.csv) | Combined course-issued data with its original two dataset identifiers |
-| [`dataset1.csv`](dataset1.csv) | Deterministically extracted Dataset 1, 536 labelled observations |
-| [`dataset2.csv`](dataset2.csv) | Deterministically extracted Dataset 2, 1,729 labelled observations |
-| [`Week-04-Report.pdf`](Week-04-Report.pdf) | 26-page original report with explanations, plots and code appendix; first-page identity header redacted |
-| [`Week-04-Questions.pdf`](Week-04-Questions.pdf) | Original two-page instructor-authored assignment brief, retained for contextual reference |
+| [`week4_assignment.py`](week4_assignment.py) | My experiments for both datasets |
+| [`week4.csv`](week4.csv) | Both course datasets in one file, with their identifier lines |
+| [`dataset1.csv`](dataset1.csv) | Dataset 1, split out by the script: 536 labelled observations |
+| [`dataset2.csv`](dataset2.csv) | Dataset 2, split out by the script: 1,729 labelled observations |
+| [`Week-04-Report.pdf`](Week-04-Report.pdf) | My 26-page report with explanations, plots and code appendix; my details removed from the first page |
+| [`Week-04-Questions.pdf`](Week-04-Questions.pdf) | The two-page assignment questions, written by the teaching staff |
 
 ## Running the coursework
 
@@ -109,10 +112,8 @@ python week4_assignment.py
 
 The script executes the two datasets' experiments sequentially, printing selected hyperparameters and confusion matrices and opening Matplotlib plots. **Close each plot window to continue.** The first section regenerates `dataset1.csv` and `dataset2.csv` from `week4.csv`; the pre-generated files are provided as a convenience.
 
-With newer scikit-learn versions, the historical `penalty='l2'` argument may generate a deprecation warning.
+Newer versions of scikit-learn may show a deprecation warning for the `penalty='l2'` argument.
 
-## Academic context, preservation and attribution
+---
 
-This is a curated archive of coursework completed for **CSU44061 - Machine Learning** at **Trinity College Dublin** during **2024–2025**. It preserves the original study and report rather than retroactively replacing the assignment with a redesigned machine-learning pipeline.
-
-The original report remains intact in its technical discussion and appendix; only the personal-identification block at the top right of its first page was removed for sharing. The assignment questions and datasets originate from the teaching staff and are not represented as student-authored work.
+<sub>[← Back to Machine Learning](../../README.md) · [Year 4](../../../README.md)</sub>

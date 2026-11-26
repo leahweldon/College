@@ -1,24 +1,31 @@
-# Lab 01 - OpenGL fundamentals and transformations
+<sub>[← CSU44052 · Computer Graphics](../../README.md) · [Year 4](../../../README.md)</sub>
 
-**CSU44052 · Computer Graphics · C++ / OpenGL / GLFW / GLSL**
+# Lab 01 · OpenGL fundamentals and transformations
 
-An early graphics lab progressing from window creation and shader-based rendering to a **3D cube scene with geometric transformations**. The retained cube implementation includes model positioning, scaling and time-driven rotation, and draws additional cubes in a circular arrangement.
+**CSU44052 · Computer Graphics · Trinity College Dublin · Year 4 · 2024–25**
+**C++ · OpenGL · GLFW · GLSL**
 
-![Retained rotating-cube exercise](media/preview.jpg)
+The first lab, going from opening a window and drawing with shaders to a **3D cube scene with transformations**: the cube is positioned, scaled and rotated over time, with more cubes arranged in a circle around it.
 
-[Watch the archived screen recording](media/screen-recording.mp4) · [Return to the module](../../README.md)
+![The rotating-cube scene](media/preview.jpg)
+
+[Watch the screen recording](media/screen-recording.mp4)
 
 ## Source
 
 | File | Role |
 |---|---|
-| [`lab1/lab1_window.cpp`](lab1/lab1_window.cpp) | GLFW window and graphics-context setup |
-| [`lab1/lab1_triangle.cpp`](lab1/lab1_triangle.cpp) | First shader-based rendering exercise |
-| [`lab1/lab1_cube.cpp`](lab1/lab1_cube.cpp) | Cube geometry, transformations, multiple instances and animation |
-| [`lab1/lab1_cube.h`](lab1/lab1_cube.h) | Original exercise declarations |
+| [`lab1/lab1_window.cpp`](lab1/lab1_window.cpp) | GLFW window and OpenGL context set-up |
+| [`lab1/lab1_triangle.cpp`](lab1/lab1_triangle.cpp) | First shader-based drawing |
+| [`lab1/lab1_cube.cpp`](lab1/lab1_cube.cpp) | Cube geometry, transformations, multiple cubes and animation |
+| [`lab1/lab1_cube.h`](lab1/lab1_cube.h) | Declarations |
 | [`lab1/lab1_triangle.vert`](lab1/lab1_triangle.vert) / [`.frag`](lab1/lab1_triangle.frag) | Vertex and fragment shaders |
-| [`lab1/render/`](lab1/render/) | Course-provided rendering helper retained with the exercise |
+| [`lab1/render/`](lab1/render/) | The course's rendering helper |
 
-## Reproducing the coursework
+## Building
 
-[`CMakeLists.original.txt`](CMakeLists.original.txt) preserves the original CMake configuration for reference. It expects a locally available `external/` directory containing **GLFW, GLM and GLAD**. That dependency tree and compiled output are deliberately not bundled here.
+[`CMakeLists.original.txt`](CMakeLists.original.txt) is the lab's CMake configuration. It expects **GLFW, GLM and GLAD** in a local `external/` folder, which isn't included.
+
+---
+
+<sub>[← Back to Computer Graphics](../../README.md) · [Year 4](../../../README.md)</sub>

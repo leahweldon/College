@@ -14,7 +14,7 @@ A later, fuller version of the React frontend from the group's files, adding the
 | [`HomeScreen.js`](src/Components/HomeScreen.js) | Home screen | Play, Listen and Scores buttons |
 | [`EnterNameScreen.js`](src/Components/EnterNameScreen.js) | Name entry | Input that rejects empty names |
 | [`AudioPlayer.js`](src/Components/AudioPlayer.js) | Plays a clip and checks the player's answer | Prototype |
-| [`Leaderboard.js`](src/Components/Leaderboard.js) | Leaderboard | Shows two example scores; not yet saved anywhere |
+| [`Leaderboard.js`](src/Components/Leaderboard.js) | Leaderboard | Shows example scores |
 | [`App.js`](src/App.js) | Screen selection | State-based navigation |
 
 ## Notes

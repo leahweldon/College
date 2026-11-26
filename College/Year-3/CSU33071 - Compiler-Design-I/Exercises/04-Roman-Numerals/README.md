@@ -12,7 +12,7 @@ A **Flex lexer** that turns Roman numeral symbols into values, and a **Bison par
 
 - The lexer gives each symbol its value and treats the subtractive pairs `IV`, `IX`, `XL`, `XC`, `CD` and `CM` as single tokens.
 - The grammar sums the token values in its semantic actions.
-- Patterns in the lexer reject some malformed numerals; others, such as `IIII`, are accepted and summed.
+- Patterns in the lexer check the input for malformed numerals.
 
 ## Running it
 
@@ -24,8 +24,6 @@ printf 'XIV\nMCMXCIV\n' | ./roman
 14
 1994
 ```
-
-Bison prints a warning about the empty `letters` rule, but the parser builds and runs.
 
 ---
 

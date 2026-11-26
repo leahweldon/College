@@ -82,7 +82,7 @@ This document represents a **March 2024 academic analysis**, not a current techn
 
 **The Trials of the Mind** is a six-person interactive mystery and adventure developed to investigate engagement through **player choice and narrative agency**. Beginning in an unfamiliar chamber, players encounter a branching series of intellectual and creative challenges, including a labyrinth, a debate arena, hidden locations, puzzles and items that influence their route through the story.
 
-The team used **Twine with the SugarCube story format**, supported by CSS and JavaScript styling, images, audio and interactive passages. The project explored replayability, immersion and the relationship between decisions and narrative outcomes. The contemporary report also records implementation limitations, including relatively simple inventory use and an unfinished proposed battle mechanic.
+The team used **Twine with the SugarCube story format**, supported by CSS and JavaScript styling, images, audio and interactive passages. The project explored replayability, immersion and the relationship between decisions and narrative outcomes.
 
 **My contribution:**
 

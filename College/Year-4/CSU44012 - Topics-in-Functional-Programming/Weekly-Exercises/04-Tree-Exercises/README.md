@@ -1,4 +1,6 @@
-# Recursive Binary Tree Operations
+<sub>[← Weekly exercises](../README.md) · [CSU44012 · Topics in Functional Programming](../../README.md) · [Year 4](../../../README.md)</sub>
+
+# Exercise 04 · Recursive binary tree operations
 
 **Recursive algebraic data types · Structural recursion**
 
@@ -25,4 +27,9 @@ stack exec TreeProject-exe
 
 The tree functions are intentionally small and pure, making their base cases and recursive steps visible in the source.
 
-[Browse source](app/Main.hs) · [Back to weekly exercises](../README.md)
+
+[Browse source](app/Main.hs)
+
+---
+
+<sub>[← Back to Weekly exercises](../README.md) · [Topics in Functional Programming](../../README.md) · [Year 4](../../../README.md)</sub>

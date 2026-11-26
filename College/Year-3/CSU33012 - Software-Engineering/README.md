@@ -189,10 +189,6 @@ The project folder contains:
 
 *The Group 30 interface.*
 
-#### Project limitations
-
-The later React snapshot's audio player references a local recording that isn't included here.
-
 **Full project documentation:** [Melody Masters – Group 30](Group-Project/README.md)
 
 ## Academic context

@@ -1,24 +1,29 @@
-# Lab 02 - Texture mapping and scene construction
+<sub>[← CSU44052 · Computer Graphics](../../README.md) · [Year 4](../../../README.md)</sub>
 
-**CSU44052 · Computer Graphics · C++ / OpenGL / GLSL**
+# Lab 02 · Texture mapping and scene construction
 
-This lab examines **texture mapping on 3D geometry**, using a repeated-building scene and a separate skybox-oriented exercise. The building implementation loads image textures, configures wrapping/filtering and applies surfaces to generated geometry.
+**CSU44052 · Computer Graphics · Trinity College Dublin · Year 4 · 2024–25**
+**C++ · OpenGL · GLSL**
 
-![Retained buildings demonstration](media/preview.jpg)
+**Texture mapping on 3D geometry**: a street of textured buildings, plus a separate skybox exercise. The building code loads image textures, sets up wrapping and filtering, and maps them onto generated geometry.
 
-[Watch the archived screen recording](media/screen-recording.mp4) · [Return to the module](../../README.md)
+![The textured buildings scene](media/preview.jpg)
+
+[Watch the screen recording](media/screen-recording.mp4)
 
 ## Source
 
 | File | Role |
 |---|---|
-| [`lab2/lab2_building.cpp`](lab2/lab2_building.cpp) | Textured building geometry, rendering and camera interaction |
-| [`lab2/lab2_skybox.cpp`](lab2/lab2_skybox.cpp) | Separate skybox experiment |
-| [`lab2/box.vert`](lab2/box.vert) and [`lab2/box.frag`](lab2/box.frag) | Original GLSL shader programs |
-| [`lab2/render/`](lab2/render/) | Retained course rendering helper |
+| [`lab2/lab2_building.cpp`](lab2/lab2_building.cpp) | Textured building geometry, rendering and camera controls |
+| [`lab2/lab2_skybox.cpp`](lab2/lab2_skybox.cpp) | Skybox exercise |
+| [`lab2/box.vert`](lab2/box.vert) and [`lab2/box.frag`](lab2/box.frag) | GLSL shaders |
+| [`lab2/render/`](lab2/render/) | The course's rendering helper |
 
-## Reproduction and asset scope
+## Building
 
-The source references course/example image resources such as `facade0.jpg` through `facade5.jpg` and `sky.png`. Their public redistribution rights were not established, so the texture images are not included in this portfolio copy.
+The code loads the course's example textures (`facade0.jpg` to `facade5.jpg` and `sky.png`), which aren't included because their licence couldn't be confirmed. [`CMakeLists.original.txt`](CMakeLists.original.txt) is the lab's CMake configuration, which expects **GLFW, GLM and GLAD** in a local `external/` folder.
 
-[`CMakeLists.original.txt`](CMakeLists.original.txt) records the original build layout, which additionally expects course-supplied external **GLFW, GLM and GLAD** dependencies. The source is preserved for inspection; the reduced archive is not claimed as a tested standalone build.
+---
+
+<sub>[← Back to Computer Graphics](../../README.md) · [Year 4](../../../README.md)</sub>

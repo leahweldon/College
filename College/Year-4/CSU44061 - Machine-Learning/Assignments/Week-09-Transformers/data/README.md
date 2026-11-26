@@ -1,6 +1,8 @@
-# Week 09 datasets - source and integrity
+<sub>[← Week 09](../README.md) · [CSU44061 · Machine Learning](../../../README.md) · [Year 4](../../../../README.md)</sub>
 
-These input files accompanied the original **CSU44061 Machine Learning** Week 9 assignment. They are **supporting datasets**, not student-authored coursework, and are included to preserve the experimental inputs.
+# Week 09 datasets
+
+The three text files provided with the Week 9 assignment, included so the experiments can be rerun.
 
 | File | Purpose | UTF-8 characters | SHA-256 |
 |---|---|---:|---|
@@ -10,13 +12,15 @@ These input files accompanied the original **CSU44061 Machine Learning** Week 9 
 
 ## Provenance
 
-- **Tiny Shakespeare:** The original `input_shakespeare.txt` has the same SHA-256 digest as the Tiny Shakespeare dataset published in [Andrej Karpathy's `char-rnn` repository](https://github.com/karpathy/char-rnn/blob/master/data/tinyshakespeare/input.txt). It consists of excerpts from Shakespeare's plays; this file was supplied in the university assignment materials.
-- **Child-speech training and test corpora:** The two files came from the original course assignment package. Their text contains short, repeated child-like utterances.
+- **Tiny Shakespeare:** `input_shakespeare.txt` has the same SHA-256 digest as the Tiny Shakespeare dataset published in [Andrej Karpathy's `char-rnn` repository](https://github.com/karpathy/char-rnn/blob/master/data/tinyshakespeare/input.txt). It consists of excerpts from Shakespeare's plays; this file was supplied in the university assignment materials.
+- **Child-speech training and test corpora:** Both files came with the assignment. Their text contains short, repeated child-like utterances.
 
-The training and test files are separate, but they overlap substantially: the training set has **10,000 lines** (2,453 distinct), the test set has **1,000 lines** (801 distinct), and **787 distinct test lines** also occur in training. This is a property of the retained corpus, not a newly created split.
+The training and test files are separate, but they overlap substantially: the training set has **10,000 lines** (2,453 distinct), the test set has **1,000 lines** (801 distinct), and **787 distinct test lines** also occur in training. That overlap comes from the course's files.
 
-## Redistribution scope
+## Notes
 
-These files are included as original educational inputs, **not** as original student-authored data. The MIT licence for the Transformer source code does not apply to these datasets.
+The MIT licence on the Transformer code doesn't cover these datasets. The accompanying scripts use relative `data/` file paths. Do not rename the inputs unless you also update the scripts.
 
-The accompanying scripts use relative `data/` file paths. Do not rename the inputs unless you also update the scripts.
+---
+
+<sub>[← Back to Week 09](../README.md) · [Machine Learning](../../../README.md) · [Year 4](../../../../README.md)</sub>

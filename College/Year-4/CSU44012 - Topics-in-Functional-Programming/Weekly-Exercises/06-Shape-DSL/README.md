@@ -1,4 +1,6 @@
-# Shape DSL and Raster Rendering
+<sub>[← Weekly exercises](../README.md) · [CSU44012 · Topics in Functional Programming](../../README.md) · [Year 4](../../../README.md)</sub>
+
+# Exercise 06 · Shape DSL and raster rendering
 
 **Compositional graphics · Coordinate transformations · Image generation**
 
@@ -11,15 +13,15 @@ This practical explores the relationship between a declarative shape representat
 | [`src/Main.hs`](src/Main.hs) | Declares the sample drawing and invokes `render` |
 | [`src/Shapes.hs`](src/Shapes.hs) | Shape and transformation representations |
 | [`src/Render.hs`](src/Render.hs) | Image sampling and raster generation with JuicyPixels |
-| [`output.png`](output.png) | Preserved rendered example |
+| [`output.png`](output.png) | The rendered example |
 
 ![Rendered shape from the exercise](output.png)
 
 The current `exampleDrawing` scales a circle by two independent factors before rendering. This illustrates how a transformation can be represented as data and interpreted at the pixel level.
 
-## Teaching source
+## Credit
 
-The package retains the **ShapeExample2** course scaffold by **Glenn Strong**, including the author and copyright information in [`ShapeExample2.cabal`](ShapeExample2.cabal) and its accompanying [`LICENSE`](LICENSE). The exercise records work with that teaching implementation; it is not presented as an independently authored graphics library.
+The package is built on the **ShapeExample2** teaching code by **Glenn Strong**; his author and copyright details are in [`ShapeExample2.cabal`](ShapeExample2.cabal) and [`LICENSE`](LICENSE).
 
 ## Running the example
 
@@ -27,4 +29,6 @@ The Cabal package defines the `ShapeExample2` executable. With a compatible Hask
 
 For the more developed application built around these graphics concepts, see the standalone [Haskell Image Server](https://github.com/leahweldon/Haskell-Image-Server).
 
-[Back to weekly exercises](../README.md)
+---
+
+<sub>[← Back to Weekly exercises](../README.md) · [Topics in Functional Programming](../../README.md) · [Year 4](../../../README.md)</sub>

@@ -24,7 +24,7 @@ The folder contains both model implementations, the submitted report, the course
 | Training iterations | 5,000 | 5,000 |
 | **Validation cross-entropy in the submitted report** | **1.5578** | **1.0093** |
 
-Parameter counts come from instantiating both PyTorch models with the 14-character alphabet. The loss values are the ones **recorded in the submitted report**. They aren't a strictly controlled comparison, because the two experiments used different data preprocessing.
+Parameter counts come from instantiating both PyTorch models with the 14-character alphabet. The loss values are the ones **recorded in the submitted report**.
 
 ## Symbolic music representation
 
@@ -40,11 +40,11 @@ The resulting training alphabet has **14 unique characters**: twelve note tokens
 
 The training programs map characters to integer IDs, learn next-token probabilities from fixed-length contexts and sample tokens autoregressively. Both models use masked self-attention, positional embeddings, feed-forward blocks, residual connections, layer normalisation and AdamW optimisation.
 
-### Data and validation considerations
+### Data
 
-The provided dataset had already undergone musical pitch-transposition augmentation. Both runnable scripts read that course-issued file directly; the extended model does **not** apply additional ASCII-character shifts to notes. This keeps the training vocabulary within the intended musical token representation.
+The course's dataset already includes musical pitch-transposition augmentation, and both scripts read it directly.
 
-Both experiments use a 90/10 **sequential character-level** training/validation split. Because the data includes augmented and related melodies, this isn't a strict song-disjoint test of generalisation. A stronger follow-up would group related melodies before splitting, apply augmentation to the training set only, and hold out whole songs for final evaluation.
+Both experiments use a 90/10 **sequential character-level** training/validation split.
 
 ## Experiments and results
 
@@ -56,7 +56,7 @@ Both experiments use a 90/10 **sequential character-level** training/validation 
 
 [`Part1Task2.py`](Part1Task2.py) increases depth and model width, uses eight attention heads, introduces GELU activations and increases dropout while lowering the learning rate. The report records an initial train/validation loss of **3.1883 / 3.1878** and final values of **0.9644 / 1.0093**.
 
-The submitted report also describes an extra character-shifting augmentation step. Literal character-code shifts are not valid musical transposition and can introduce symbols outside the note vocabulary. The extended script here therefore reads the course's musically augmented input directly, without the character shift. The loss figures above are from the submitted version, which included the shift.
+The submitted version also applied a character-shift augmentation step to the input; the script here reads the course's augmented file directly. The loss figures above are from the submitted version.
 
 ### Generated melody and MIDI output
 

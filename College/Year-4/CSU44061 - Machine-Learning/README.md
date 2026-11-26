@@ -106,7 +106,7 @@ cd Assignments/Week-02-Classification
 python week2_assignment.py
 ```
 
-The Week 03 and Week 04 programs likewise run from their own assignment folders. They open several Matplotlib figures in turn; close each window to continue. Week 09 trains PyTorch models and is slow at the original iteration counts; see its [execution notes](Assignments/Week-09-Transformers/README.md#running-the-retained-training-scripts).
+The Week 03 and Week 04 programs likewise run from their own assignment folders. They open several Matplotlib figures in turn; close each window to continue. Week 09 trains PyTorch models and is slow at the original iteration counts; see its [execution notes](Assignments/Week-09-Transformers/README.md#running-the-training-scripts).
 
 The final project has an additional `mido` dependency for MIDI conversion. From the module root:
 

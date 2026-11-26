@@ -1,4 +1,6 @@
-# Calculator with Threepenny GUI
+<sub>[← Weekly exercises](../README.md) · [CSU44012 · Topics in Functional Programming](../../README.md) · [Year 4](../../../README.md)</sub>
+
+# Exercise 09 · Calculator with a Threepenny GUI
 
 **Browser user interfaces · Event callbacks · Expression evaluation**
 
@@ -21,4 +23,9 @@ Threepenny starts a local GUI server. Open the URL reported in the terminal (typ
 
 This is a focused exercise in GUI event handling and state updates, not a full mathematical expression parser.
 
-[Browse source](app/Main.hs) · [Back to weekly exercises](../README.md)
+
+[Browse source](app/Main.hs)
+
+---
+
+<sub>[← Back to Weekly exercises](../README.md) · [Topics in Functional Programming](../../README.md) · [Year 4](../../../README.md)</sub>

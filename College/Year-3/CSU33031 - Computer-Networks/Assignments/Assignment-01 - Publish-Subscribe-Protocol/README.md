@@ -34,7 +34,7 @@ Rather than using an existing publish–subscribe system, the protocol defines i
 | Producer ID | 6 bytes | Identifies the publisher |
 | Stream number | 1 byte | Selects a stream; `0xFF` means all of a producer's streams |
 | Packet type | 1 byte | Distinguishes control messages from text, audio and video content |
-| Timestamp | 4 bytes | Part of the content header (currently always set to zero by the producer) |
+| Timestamp | 4 bytes | Reserved in the content header for timing information |
 | Payload | Variable | Text, audio bytes or video-frame bytes |
 
 Subscribe and unsubscribe messages use the first **8 bytes** as a control header; publications and content packets use the full **12-byte** header. Packet types include unsubscribe (`0x00`), subscribe (`0x01`), publish (`0x02`), video (`0x06`), text (`0x07`) and audio (`0x08`).
@@ -56,12 +56,12 @@ The programs use Python's `socket` module, **Pillow** for images and **pydub** i
 
 To run it today you would need to recreate the container network so that `broker` resolves, and supply your own media files: the original audio and video samples aren't included because their licences couldn't be confirmed.
 
-## Design limitations
+## Possible extensions
 
-These are discussed in the report:
+Ideas discussed in the report:
 
-- Video frames are sent as raw pixel bytes, and the consumer doesn't reassemble them into a playable stream.
-- There is no sequence reordering, loss recovery, or congestion and flow control.
+- Reassembling video frames into a playable stream on the consumer
+- Sequence numbering, loss recovery, and congestion and flow control
 
 ## Provenance
 

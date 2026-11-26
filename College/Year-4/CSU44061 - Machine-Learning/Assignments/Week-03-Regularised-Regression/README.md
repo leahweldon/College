@@ -1,10 +1,13 @@
-# Week 03 - Polynomial Regression and Regularisation
+<sub>[← CSU44061 · Machine Learning](../../README.md) · [Year 4](../../../README.md)</sub>
 
-**CSU44061 - Machine Learning · Trinity College Dublin · 2024–2025**
+# Week 03 · Polynomial regression and regularisation
+
+**CSU44061 · Machine Learning · Trinity College Dublin · Year 4 · 2024–25**  
+**Python · scikit-learn · NumPy · Matplotlib**
 
 This assignment investigates how polynomial feature expansion and regularisation affect regression models. Using a dataset with two input features and a continuous target, it compares **Lasso (L1)** and **Ridge (L2)** regression, examines their fitted surfaces and coefficients, and uses **five-fold cross-validation** to evaluate the regularisation parameter.
 
-The folder contains the Python implementation, the original assignment-specific dataset, the submitted report and the teaching-staff questions. The source is organised as one script with seven labelled experiment sections rather than separate files for each question. The report contains the explanatory answers, figures, numerical discussion and a code appendix.
+The folder has my Python script, the assignment dataset, my submitted report and the assignment questions. The script has seven labelled sections; the report has the written answers, figures and a code appendix.
 
 ## Assignment guide
 
@@ -25,11 +28,11 @@ The assignment has two parts: modelling with polynomial features, followed by cr
 
 ## Dataset and model construction
 
-The retained CSV contains **199 observations** with two numerical predictors and a real-valued target. Its first line is the assignment-specific dataset identifier; the script skips this line when loading the values. The observed point cloud is curved rather than planar, motivating nonlinear feature expansion.
+The CSV contains **199 observations** with two numerical predictors and a real-valued target. Its first line is the assignment-specific dataset identifier; the script skips this line when loading the values. The observed point cloud is curved rather than planar, motivating nonlinear feature expansion.
 
 ![Three-dimensional scatter plot of the Week 3 regression dataset](../../assets/week03-regression-data.png)
 
-*Retained Week 3 visual in the module-level `assets/` directory; additional figures appear in the report.*
+*The Week 3 dataset. The report has the other figures.*
 
 The implementation uses scikit-learn's `PolynomialFeatures(degree=5)` to generate every polynomial term in two variables up to total degree five. This gives **21 columns including the constant term**. The regression estimators fit their own intercept; the feature generator's constant column is therefore redundant for the fitted linear score.
 
@@ -53,13 +56,13 @@ A **smaller $C$ means stronger regularisation**. Lasso uses an L1 penalty, which
 
 For Lasso, the script evaluates $C \in \{0.1, 1, 10, 100, 1000\}$. With the two strongest penalties ($C=0.1$ and $C=1$), all nonconstant coefficients are zero and the model predicts the target mean. At $C=10$, a small set of polynomial terms becomes active. More terms enter the fitted model at $C=100$ and $C=1000$.
 
-The original regression-surface plots focus on $C=10$, $100$ and $1000$. The companion Ridge experiment uses the same three values, illustrating how L2 shrinkage produces denser coefficient vectors. The report discusses the implications for model flexibility, underfitting and overfitting.
+The regression-surface plots focus on $C=10$, $100$ and $1000$. The companion Ridge experiment uses the same three values, illustrating how L2 shrinkage produces denser coefficient vectors. The report discusses the implications for model flexibility, underfitting and overfitting.
 
 The script also calculates **training RMSE** for three Lasso fits. Because these errors are measured on the fitted observations, they describe training fit rather than an independent estimate of predictive performance.
 
 ### Five-fold cross-validation
 
-The source uses `KFold(n_splits=5, shuffle=True, random_state=42)` and evaluates held-out mean squared error (MSE) for each value of $C$. The following numbers were recomputed by executing the retained modelling procedure on the included CSV; the `±` values are **standard deviations across the five fold errors**, not confidence intervals.
+The source uses `KFold(n_splits=5, shuffle=True, random_state=42)` and evaluates held-out mean squared error (MSE) for each value of $C$. These numbers are from rerunning the script on the included CSV; the `±` values are **standard deviations across the five fold errors**, not confidence intervals.
 
 | $C$ | Lasso mean MSE ± fold SD | Ridge mean MSE ± fold SD |
 |---:|---:|---:|
@@ -69,16 +72,16 @@ The source uses `KFold(n_splits=5, shuffle=True, random_state=42)` and evaluates
 | 100 | **0.0532 ± 0.0140** | 0.0581 ± 0.0141 |
 | 1000 | 0.0557 ± 0.0137 | 0.0583 ± 0.0142 |
 
-Within this **discrete tested grid**, the lowest reproduced mean validation MSE is obtained at **$C=100$ for Lasso** and **$C=1$ for Ridge**. These are comparative cross-validation measurements, not results on a separate final test set; they do not establish a globally optimal hyperparameter.
+Within this **discrete tested grid**, the lowest mean validation MSE is obtained at **$C=100$ for Lasso** and **$C=1$ for Ridge**. These are cross-validation results rather than results on a separate test set, and a finer grid could find a better value.
 
-## Repository files
+## Files
 
 | File | Description |
 |---|---|
-| [`week3_assignment.py`](week3_assignment.py) | Consolidated Lasso/Ridge modelling, visualisation, RMSE and cross-validation code |
-| [`week3.csv`](week3.csv) | Original assignment-specific dataset, including its course-generated identifier header |
-| [`Week-03-Report.pdf`](Week-03-Report.pdf) | Submitted 18-page report, including code appendix, with its first-page personal identification removed |
-| [`Week-03-Questions.pdf`](Week-03-Questions.pdf) | Original two-page, teaching-staff-authored assignment questions; not student work |
+| [`week3_assignment.py`](week3_assignment.py) | My Lasso and Ridge modelling, plotting, RMSE and cross-validation code |
+| [`week3.csv`](week3.csv) | The assignment dataset, with the course's identifier line at the top |
+| [`Week-03-Report.pdf`](Week-03-Report.pdf) | My 18-page report with code appendix; my details removed from the first page |
+| [`Week-03-Questions.pdf`](Week-03-Questions.pdf) | The two-page assignment questions, written by the teaching staff |
 
 ## Run the coursework
 
@@ -95,15 +98,8 @@ python week3_assignment.py
 
 For this assignment alone, the imports require **NumPy, Matplotlib and scikit-learn**. The module's shared requirements file also supports other coursework. Run the script from its own folder because it loads `week3.csv` via a relative path. Plots open sequentially in an interactive Matplotlib environment; close each figure to continue. The script does not accept command-line arguments or require checkpoints or network access.
 
-The complete script was executed successfully for this archive using **Python 3.13, NumPy 2.3.5, Matplotlib 3.10.8 and scikit-learn 1.8.0**. Dependencies in the module requirements file are not pinned, so numerical details and plotting behaviour can vary with software versions.
+The full script runs successfully with **Python 3.13, NumPy 2.3.5, Matplotlib 3.10.8 and scikit-learn 1.8.0**. The module's requirements aren't pinned to versions, so small numerical differences are possible.
 
-## Academic provenance and preservation
+---
 
-This folder preserves work completed for **CSU44061 - Machine Learning**, Year 4 Computer Science, Trinity College Dublin, during **2024–2025**. It separates original assessed material from teaching resources and retrospective documentation:
-
-- **Implementation:** The original Python source is retained.
-- **Dataset:** The original course-issued, assignment-specific CSV is included without modification. It is not represented as a dataset independently collected or created.
-- **Report:** The 18-page submission is retained, including its original interpretation and source-code appendix. Only the personal-identification header on the first page has been redacted.
-- **Questions:** The included brief is teaching-staff material, not student-authored content.
-
-The report is a historical assessment document rather than an independently peer-reviewed analysis, and the cross-validation results are not evidence of final test-set performance. Unrelated lecture notes, and operating-system metadata are intentionally excluded.
+<sub>[← Back to Machine Learning](../../README.md) · [Year 4](../../../README.md)</sub>

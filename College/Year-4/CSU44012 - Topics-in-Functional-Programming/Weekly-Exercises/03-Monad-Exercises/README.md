@@ -1,4 +1,6 @@
-# Sequencing and Repetition in IO
+<sub>[← Weekly exercises](../README.md) · [CSU44012 · Topics in Functional Programming](../../README.md) · [Year 4](../../../README.md)</sub>
+
+# Exercise 03 · Sequencing and repetition in IO
 
 **IO actions · Sequencing · Recursive control flow**
 
@@ -24,4 +26,9 @@ stack exec MonadExercises-exe
 
 **Interactive program:** the loop prompts for `1` to continue and `0` to stop; afterwards, the program reads ten characters. The empty-list branch of `f1` is deliberately not a total operation, so it should not be interpreted as a general-purpose safe sequencing API.
 
-[Browse source](app/Main.hs) · [Back to weekly exercises](../README.md)
+
+[Browse source](app/Main.hs)
+
+---
+
+<sub>[← Back to Weekly exercises](../README.md) · [Topics in Functional Programming](../../README.md) · [Year 4](../../../README.md)</sub>

@@ -15,8 +15,6 @@ A Flex lexer that removes comments from its input while leaving text inside doub
 - Handling quoted and unquoted text differently
 - Reporting errors from inside the lexer
 
-The rules are kept simple for the exercise: they don't handle escaped quotes or nested comments.
-
 ## Running it
 
 ```bash

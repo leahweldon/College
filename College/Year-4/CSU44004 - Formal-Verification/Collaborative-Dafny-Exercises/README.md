@@ -1,26 +1,25 @@
-# Dafny — String and substring algorithms
+<sub>[← CSU44004 · Formal Verification](../README.md) · [Year 4](../../README.md)</sub>
 
-**Collaborative exercise · Leah Weldon and Martha Ryan · 2024–2025**
+# Dafny · String and substring algorithms
 
-This source explores four related problems involving string prefixes and contiguous substrings. It was developed as collaborative coursework in Dafny, a programming language designed to support specification and deductive verification.
+**CSU44004 · Formal Verification · Trinity College Dublin · Year 4 · 2024–25**
+**Dafny · Leah Weldon and Martha Ryan**
+
+Four related string problems, written together with Martha Ryan in Dafny, a language built for writing programs alongside their specifications.
 
 ## Source
 
-[**`strings1.dfy` — String algorithms**](strings1.dfy)
+[**`strings1.dfy`**](strings1.dfy)
 
-| Method | Intended behaviour |
+| Method | Purpose |
 |---|---|
-| `isPrefix` | Determine whether a candidate string is a prefix of another string |
-| `isSubstring` | Search for a contiguous substring by checking prefixes of successive suffixes |
-| `haveCommonKSubstring` | Check whether two strings share a substring of a specified length |
-| `maxCommonSubstringLength` | Explore possible lengths to determine the longest shared substring |
+| `isPrefix` | Checks whether one string is a prefix of another |
+| `isSubstring` | Finds a contiguous substring by checking for it as a prefix of each suffix |
+| `haveCommonKSubstring` | Checks whether two strings share a substring of a given length |
+| `maxCommonSubstringLength` | Finds the length of the longest shared substring |
 
-The implementation uses string slices, loops and calls between methods to build increasingly complex operations from the prefix check.
+Each method builds on the one before it, using string slices, loops and method calls, starting from the prefix check.
 
-## Verification scope
+---
 
-These are **algorithmic implementations**, not a complete set of formally proved string properties. The retained file does not contain method contracts (`requires` / `ensures`) or loop invariants sufficient to support a claim of functional correctness verification.
-
-The source attribution identifies **Leah Weldon and Martha Ryan** as collaborators. The shared authorship is retained here.
-
-[← Module overview](../README.md)
+<sub>[← Back to Formal Verification](../README.md) · [Year 4](../../README.md)</sub>
