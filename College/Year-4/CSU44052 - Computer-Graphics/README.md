@@ -161,8 +161,6 @@ For the rebuilt version of the final project, see [emerald-isle](https://github.
 **Academic Year:** 2024–2025  
 **Level:** Year 4
 
-The labs build on course-provided starter code, and the final project builds on OpenglIsland as described above. Full attribution is in the provenance notes.
-
 **[Read Provenance & Attribution](PROVENANCE.md)**
 
 ---
