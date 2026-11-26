@@ -6,9 +6,6 @@
   .global fp_add
 
 @ CSU11022 Assignment 7 - Software floating-point addition
-@ Restored/corrected in 2026 from Leah's 2022 implementation. The algorithm
-@ decomposes both IEEE-754 values, aligns their signed fractions, adds them,
-@ then normalises and re-encodes the result.
 
 @ R0: first IEEE-754 value
 @ R1: second IEEE-754 value
