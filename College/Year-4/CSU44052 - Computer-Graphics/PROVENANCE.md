@@ -22,7 +22,7 @@ The source files reflect work developed within the university's teaching environ
 
 The final project is an individually submitted OpenGL terrain-visualisation application inspired by the Irish landscape.
 
-Its implementation brings together heightmap-based terrain generation, multi-texturing, a skybox, animated water, particle-based rain, interactive camera navigation and dynamic lighting.
+The finished application brings together heightmap-based terrain generation, multi-texturing, a skybox, animated water, particle-based rain, interactive camera navigation and dynamic lighting.
 
 The original source code is not published. This module archive provides the project report, development screenshots and technical context.
 

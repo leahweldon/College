@@ -1,7 +1,8 @@
+<sub>[← Year 4](../README.md) · [All years](../../../README.md)</sub>
 
-# CSU44052 - Computer Graphics
+# CSU44052 · Computer Graphics
 
-**Trinity College Dublin | Computer Science | Year 4 | 2024–2025**
+**Trinity College Dublin · Year 4 · 2024–25**  
 
 **C++ · OpenGL · GLSL · 3D Rendering · Texture Mapping · Lighting · Animation**
 
@@ -11,7 +12,7 @@ The module culminates in **Toward a Futuristic Emerald Isle**, an interactive 3D
 
 ---
 
-## Featured Project - Toward a Futuristic Emerald Isle
+## Featured project: Toward a Futuristic Emerald Isle
 
 [![Toward a Futuristic Emerald Isle — OpenGL terrain visualisation](Final-Project/assets/06-final-scene.jpg)](Final-Project/README.md)
 
@@ -36,7 +37,7 @@ The project uses a lightweight, fixed-function OpenGL rendering approach. Its sh
 
 **[Explore the Final Project](Final-Project/README.md)** · **[Read the Project Report](Final-Project/Final-Project-Report.pdf)** · **[See the 2026 rebuild](https://github.com/leahweldon/emerald-isle)**
 
-### Development and Visual Progression
+### Development and visual progression
 
 The project evolved through successive rendering and integration stages, including the skybox, terrain generation, heightmap alignment, texture refinement and dynamic lighting.
 
@@ -44,19 +45,19 @@ The project evolved through successive rendering and integration stages, includi
 |:---:|:---:|:---:|
 | ![Initial skybox implementation](Final-Project/assets/01-skybox.jpg) | ![Terrain development and island alignment](Final-Project/assets/05-island-overview.jpg) | ![Integrated terrain and environmental effects](Final-Project/assets/07-final-scene-alternative.jpg) |
 
-These screenshots document the development of the original application and the progression from isolated graphics components to an integrated 3D scene.
+These screenshots show the project's progression from isolated graphics components to an integrated 3D scene.
 
 [Explore the complete project case study and development process](Final-Project/README.md)
 
 ---
 
-## Laboratory Projects
+## Laboratory projects
 
 The four laboratory assignments build progressively on the foundations of the graphics pipeline, exploring geometry, transformations, textures, illumination and character animation.
 
 Each laboratory includes its C++ source code, available GLSL shaders, a visual preview and a recorded demonstration.
 
-### Coursework Overview
+### Coursework overview
 
 | Lab | Focus | Key Techniques | Project |
 |---|---|---|---|
@@ -65,7 +66,7 @@ Each laboratory includes its C++ source code, available GLSL shaders, a visual p
 | **03 — Lighting & Shadows** | Illumination and depth rendering | Cornell-box geometry, lighting, framebuffers, depth textures | [Explore Lab 03](Labs/Lab-03-Lighting-and-Shadows/README.md) |
 | **04 — Skeletal Animation** | Hierarchical character modelling | glTF, skeletal structures, transformations, animation data | [Explore Lab 04](Labs/Lab-04-Skeletal-Animation/README.md) |
 
-### Laboratory Demonstrations
+### Laboratory demonstrations
 
 | Geometry & Transformations | Texture Mapping |
 |:---:|:---:|
@@ -77,11 +78,11 @@ Each laboratory includes its C++ source code, available GLSL shaders, a visual p
 | [![Cornell-box lighting exercise](Labs/Lab-03-Lighting-and-Shadows/media/preview.jpg)](Labs/Lab-03-Lighting-and-Shadows/README.md) | [![Skeletal animation exercise](Labs/Lab-04-Skeletal-Animation/media/preview.jpg)](Labs/Lab-04-Skeletal-Animation/README.md) |
 | [**Lab 03 — View Implementation**](Labs/Lab-03-Lighting-and-Shadows/README.md) | [**Lab 04 — View Implementation**](Labs/Lab-04-Skeletal-Animation/README.md) |
 
-Each laboratory page provides direct access to the relevant implementation files and its original visual demonstration.
+Each laboratory page links to its implementation files and demonstration video.
 
 ---
 
-## Technical Skills & Concepts
+## Technical skills and concepts
 
 The coursework covers several core areas of real-time computer graphics.
 
@@ -101,7 +102,7 @@ Together, the laboratory exercises and final project demonstrate the application
 
 ---
 
-## Repository Structure
+## Repository structure
 
 ```text
 CSU44052 - Computer-Graphics/
@@ -128,13 +129,13 @@ CSU44052 - Computer-Graphics/
     └── Lab-04-Skeletal-Animation/
 ```
 
-Each laboratory directory contains a dedicated README, retained C++ and shader source files, original build configuration for reference and a `media/` directory containing visual evidence of the exercise.
+Each laboratory folder contains its own README, the C++ and shader source files, the original build configuration and a `media/` folder with a preview and demonstration video.
 
 The final project's original source code is not published; the report and screenshots here document it. I'm rebuilding the project from the ground up in a separate public repository, [emerald-isle](https://github.com/leahweldon/emerald-isle).
 
 ---
 
-## Development Environment
+## Development environment
 
 The laboratory exercises were developed using university-provided graphics tooling and supporting libraries, primarily:
 
@@ -146,26 +147,24 @@ The laboratory exercises were developed using university-provided graphics tooli
 
 The final terrain project uses OpenGL with GLUT, GLEW, GLM and SOIL for texture loading.
 
-The laboratory source is preserved for technical inspection and is not presented as a self-contained release. Some examples require course-provided dependencies or external assets that are not included in this repository.
+Some laboratory examples need course-provided dependencies or assets that aren't included here.
 
 For the rebuilt version of the final project, see [emerald-isle](https://github.com/leahweldon/emerald-isle).
 
 ---
 
-## Academic Context & Attribution
+## Academic context and attribution
 
-**Module:** CSU44052 — Computer Graphics  
+**Module:** CSU44052 · Computer Graphics  
 **Institution:** Trinity College Dublin  
 **Programme:** Computer Science  
 **Academic Year:** 2024–2025  
 **Level:** Year 4
 
-This repository documents practical coursework and project development undertaken as part of the Computer Graphics module.
-
-The implementations incorporate concepts and supporting materials from the university teaching environment, alongside original student development and experimentation. Dependencies, source attribution, reproduction limitations and publication scope are documented separately.
+The labs build on course-provided starter code, and the final project builds on OpenglIsland as described above. Full attribution is in the provenance notes.
 
 **[Read Provenance & Attribution](PROVENANCE.md)**
 
 ---
 
-*An academic portfolio of graphics programming, rendering techniques and interactive 3D development.*
+<sub>[← Back to Year 4](../README.md) · [All years](../../../README.md)</sub>
