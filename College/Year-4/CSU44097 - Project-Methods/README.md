@@ -1,6 +1,8 @@
-# CSU44097 - Project Methods
+<sub>[← Year 4](../README.md) · [All years](../../../README.md)</sub>
 
-**Trinity College Dublin · Year 4 · Academic year 2024–25**
+# CSU44097 · Project Methods
+
+**Trinity College Dublin · Year 4 · 2024–25**  
 
 Project Methods focused on how computer science research is framed, evaluated and communicated. The coursework combined a critical examination of **algorithmic bias and inequality** with a structured presentation of an existing software engineering project, linking research responsibility with practical development experience.
 
@@ -13,7 +15,7 @@ This folder contains two individually prepared academic submissions: a research 
 | **Research essay** | How data, algorithms and research practices can perpetuate social inequalities | [Read the essay](Research-Essay/Algorithmic-Bias-and-Inequality.pdf) |
 | **Project presentation** | Communicating an engineering project's motivation, goals, development methodology, outcomes and limitations | [View the slides](Project-Presentation/CodeCraft-Project-Presentation.pdf) · [Presentation guide](Project-Presentation/Presentation-Guide.md) |
 
-## Research essay - algorithmic bias and inequality
+## Research essay: algorithmic bias and inequality
 
 The essay investigates the ways in which ostensibly technical decisions can reinforce existing disparities. Its central concerns include:
 
@@ -22,11 +24,10 @@ The essay investigates the ways in which ostensibly technical decisions can rein
 - **Evaluation and assumptions:** why data provenance, population differences and the limits of predictive models matter when interpreting results.
 - **Research teams and accountability:** the importance of broader perspectives, transparency and responsible assessment throughout the research process.
 
-The discussion draws on three academic works: *Gender Shades* (Buolamwini and Gebru, 2018), *Equality of Opportunity in Supervised Learning* (Hardt, Price and Srebro, 2016), and *Man is to Computer Programmer as Woman is to Homemaker?* (Bolukbasi et al., 2016). The essay retains its original argument and bibliography.
-
+The discussion draws on three academic works: *Gender Shades* (Buolamwini and Gebru, 2018), *Equality of Opportunity in Supervised Learning* (Hardt, Price and Srebro, 2016), and *Man is to Computer Programmer as Woman is to Homemaker?* (Bolukbasi et al., 2016). 
 **[Read: Algorithmic Bias and Inequality in Computer Science Research](Research-Essay/Algorithmic-Bias-and-Inequality.pdf)**
 
-## Project presentation - CodeCraft
+## Project presentation: CodeCraft
 
 <img src="assets/codecraft-presentation-cover.png" alt="Title slide of the CodeCraft Project Methods presentation" width="720" />
 
@@ -42,9 +43,9 @@ My role in CodeCraft centred on **frontend development and styling leadership**,
 
 ### Related implementation and academic material
 
-- [CodeCraft - complete application and development history](https://github.com/leahweldon/CodeCraft)
-- [CodeCraft - original Group 18 repository](https://github.com/TCD-SWENG-Group-18-2024/CodeCraft)
-- [CSU33013 - Software Engineering Project II](https://github.com/leahweldon/College/tree/main/College/Year-3/CSU33013%20-%20Software-Engineering-Project-II)
+- [CodeCraft: complete application and development history](https://github.com/leahweldon/CodeCraft)
+- [CodeCraft: original Group 18 repository](https://github.com/TCD-SWENG-Group-18-2024/CodeCraft)
+- [CSU33013 · Software Engineering Project II](../../Year-3/CSU33013%20-%20Software-Engineering-Project-II/README.md)
 
 ## Research and communication skills
 
@@ -52,6 +53,8 @@ Together, these submissions demonstrate two complementary aspects of software en
 
 ## Authorship and academic context
 
-The essay and presentation were prepared individually for **CSU44097 - Project Methods** at Trinity College Dublin. CodeCraft's software and underlying project outcomes were the work of **Group 18**, not an individual development project. The original team repository is linked above to preserve that distinction.
+The essay and presentation were prepared individually for **CSU44097 Project Methods** at Trinity College Dublin. CodeCraft itself was built by **Group 18**; the original team repository is linked above.
 
-The included documents represent coursework from **2024–25** and discuss CodeCraft in its original academic setting. They do not imply that its historical hosted services remain available.
+---
+
+<sub>[← Back to Year 4](../README.md) · [All years](../../../README.md)</sub>
