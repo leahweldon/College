@@ -7,7 +7,7 @@
 
 [**Read the 17-page research plan (PDF)**](Fairness-and-Robustness-Research-Plan.pdf)
 
-This plan became my MSc dissertation: see **[CS7092 · Dissertation](../../CS7092%20-%20Dissertation/README.md)**.
+This plan became my MCS dissertation: see **[CS7092 · Dissertation](../../CS7092%20-%20Dissertation/README.md)**.
 
 ## Research focus
 

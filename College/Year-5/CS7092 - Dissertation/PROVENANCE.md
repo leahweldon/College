@@ -7,7 +7,7 @@ Trinity College Dublin · Integrated Master's in Computer Science · 2025–2026
 
 ## Overview
 
-This folder contains my MSc dissertation, *Fairness and Robustness in Risk Detection Models*, and the slides from my mid-project presentation. The code, experiment configurations and analysis outputs live in the [dissertation repository](https://github.com/leahweldon/mscs-dissertation-fairness-robustness) rather than being duplicated here.
+This folder contains my MCS dissertation, *Fairness and Robustness in Risk Detection Models*, and the slides from my mid-project presentation. The code, experiment configurations and analysis outputs live in the [dissertation repository](https://github.com/leahweldon/mscs-dissertation-fairness-robustness) rather than being duplicated here.
 
 ## Authorship
 

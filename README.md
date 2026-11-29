@@ -5,7 +5,7 @@
 
 [![Check links](https://github.com/leahweldon/College/actions/workflows/check-links.yml/badge.svg)](https://github.com/leahweldon/College/actions/workflows/check-links.yml)
 
-Five years of coursework, from my first Java programs and ARM assembly to an MSc dissertation on fairness and robustness in AI safety classifiers. Every module has its own write-up, and the larger projects live in their own repositories with full source code, tests and history.
+Five years of coursework, from my first Java programs and ARM assembly to an MCS dissertation on fairness and robustness in AI safety classifiers. Every module has its own write-up, and the larger projects live in their own repositories with full source code, tests and history.
 
 **[Featured work](#featured-work)** · **[Year by year](#year-by-year)** · **[Beyond the coursework](#beyond-the-coursework)** · **[Technical breadth](#technical-breadth)** · **[How this repository is organised](#how-this-repository-is-organised)**
 
@@ -16,10 +16,10 @@ Five years of coursework, from my first Java programs and ARM assembly to an MSc
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/leahweldon/mscs-dissertation-fairness-robustness"><img src="assets/featured/dissertation.png" alt="MSc dissertation: Fairness and Robustness in Risk Detection Models"></a>
+<a href="https://github.com/leahweldon/mscs-dissertation-fairness-robustness"><img src="assets/featured/dissertation.png" alt="MCS dissertation: Fairness and Robustness in Risk Detection Models"></a>
 <b>Fairness and Robustness in Risk Detection Models</b><br>
-MSc dissertation evaluating four open-source toxicity classifiers across six benchmarks. Found systematic group disparities, traced them to model representations, and showed that adversarial bypass rates differ by target group.<br>
-<a href="https://github.com/leahweldon/mscs-dissertation-fairness-robustness">Code</a> · <a href="College/Year-5/CS7092%20-%20Dissertation/README.md">Write-up</a>
+MCS dissertation stress-testing four open-source toxicity classifiers across six datasets. Up to 72% of reworded hate evades detection, unevenly across target groups, and the same identity encoding inside the models drives both evasion and false positives.<br>
+<a href="https://github.com/leahweldon/mscs-dissertation-fairness-robustness">Code</a> · <a href="College/Year-5/CS7092%20-%20Dissertation/Fairness-and-Robustness-in-Risk-Detection-Models.pdf">Dissertation</a> · <a href="College/Year-5/CS7092%20-%20Dissertation/README.md">Write-up</a>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/leahweldon/CodeCraft"><img src="assets/featured/codecraft.png" alt="CodeCraft: IBM-sponsored AI developer assistant"></a>
@@ -50,10 +50,10 @@ Minimax, alpha-beta pruning, Q-learning and a PyTorch DQN built from scratch and
 <a href="https://github.com/leahweldon/Adversarial-Search-vs-RL">Code</a> · <a href="College/Year-5/CS7IS2%20-%20Artificial-Intelligence/README.md">Write-up</a>
 </td>
 <td width="50%" valign="top">
-<a href="College/Year-4/CSU44052%20-%20Computer-Graphics/README.md"><img src="assets/featured/emerald-isle.png" alt="Toward a Futuristic Emerald Isle: OpenGL terrain"></a>
-<b>Toward a Futuristic Emerald Isle</b><br>
-A real-time OpenGL rendering of Ireland: heightmap terrain, multi-texturing, a skybox, animated water and free camera navigation, in C++ and GLSL.<br>
-<a href="College/Year-4/CSU44052%20-%20Computer-Graphics/README.md">Write-up</a>
+<a href="https://github.com/leahweldon/emerald-isle"><img src="assets/featured/emerald-isle.png" alt="Emerald Isle: real-time renderer of Ireland"></a>
+<b>Emerald Isle</b><br>
+My Year 4 graphics project, rebuilt from scratch in 2026: a real-time renderer of Ireland and an endless sea of procedural islands in C++17 and OpenGL 3.3, with streamed terrain, cascaded shadows, reflective water and GPU rain. It also runs in the browser and on phones.<br>
+<a href="https://leahweldon.github.io/emerald-isle/">Live demo</a> · <a href="https://github.com/leahweldon/emerald-isle">Code</a> · <a href="College/Year-4/CSU44052%20-%20Computer-Graphics/README.md">Original project</a>
 </td>
 </tr>
 </table>
@@ -63,8 +63,8 @@ A real-time OpenGL rendering of Ireland: heightmap terrain, multi-texturing, a s
 | Project | What it is | Stack |
 |---|---|---|
 | [Maze Search vs MDP](https://github.com/leahweldon/Maze-Search-vs-MDP) | DFS, BFS, A\*, Value and Policy Iteration benchmarked on mazes up to 100 × 100 | Python |
-| [Haskell Image Server](https://github.com/leahweldon/Haskell-Image-Server) | A drawing eDSL with a raster renderer, served over HTTP | Haskell, Scotty |
-| [Minesweeper-o-Matic](https://github.com/leahweldon/Minesweeper-o-Matic) | Browser Minesweeper with a functional board model | Haskell, Threepenny GUI |
+| [Haskell Image Server](https://github.com/leahweldon/Haskell-Image-Server) | A drawing eDSL with affine transforms, alpha compositing and a raster renderer, served as a web gallery | Haskell, Scotty |
+| [Minesweeper-o-Matic](https://github.com/leahweldon/Minesweeper-o-Matic) | Browser Minesweeper with a move assistant that solves boards by deduction | Haskell, Threepenny GUI |
 | [Parallel Multi-Kernel Convolution](https://github.com/leahweldon/Parallel-Multi-Kernel-Convolution) | A convolution kernel accelerated with SIMD and multithreading | C, SSE, OpenMP |
 | [Morse Code Game](https://github.com/leahweldon/Microprocessor-Systems-Morse-Code-Game) | An embedded Morse-code learning game on the Raspberry Pi Pico | C, ARM assembly |
 | [Zebra Puzzle Solver](https://github.com/leahweldon/Zebra-Puzzle-Solver) | A constraint-based logic puzzle solver | Java |
@@ -77,7 +77,7 @@ A real-time OpenGL rendering of Ireland: heightmap terrain, multi-texturing, a s
 
 | Year | Focus | Highlights |
 |---|---|---|
-| **[Year 5](College/Year-5/README.md)** · 2025–26 | Research and applied AI | MSc dissertation · Query Potter · Clarity Layer · game-playing agents · security and privacy of ML systems · urban sensing app |
+| **[Year 5](College/Year-5/README.md)** · 2025–26 | Research and applied AI | MCS dissertation · Query Potter · Clarity Layer · game-playing agents · security and privacy of ML systems · urban sensing app |
 | **[Year 4](College/Year-4/README.md)** · 2024–25 | Advanced topics | Transformer melody generation · OpenGL terrain · Haskell eDSL and web apps · formal proof · HCI case study |
 | **[Year 3](College/Year-3/README.md)** · 2023–24 | Engineering at scale | CodeCraft (IBM, award-winning) · compilers with Flex and Bison · UDP protocol design · A\* and Q-learning · SIMD parallelism |
 | **[Year 2](College/Year-2/README.md)** · 2022–23 | Systems and hardware | A processor designed in VHDL · C systems programming · embedded Raspberry Pi Pico game · industry client project |
@@ -116,7 +116,7 @@ A real-time OpenGL rendering of Ireland: heightmap terrain, multi-texturing, a s
 | **Functional and logic programming** | Haskell, Prolog | Years 3–4 |
 | **Systems and parallelism** | C, C++, POSIX threads, SIMD, OpenMP | Years 2–3 |
 | **Hardware and low-level** | VHDL, Verilog, ARM and x86 assembly, Raspberry Pi Pico | Years 1–3 |
-| **Graphics** | C++, OpenGL, GLSL | Year 4 |
+| **Graphics** | C++, OpenGL, GLSL, WebGL 2 | Year 4 and the Emerald Isle rebuild |
 | **Networking** | Python sockets, UDP, Docker Compose | Year 3 |
 | **Data and statistics** | SQL, R, Excel | Years 1–3 |
 | **Human-centred computing** | User research, prototyping, scrutable adaptation, responsible AI | Years 3–5 |

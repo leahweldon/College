@@ -16,7 +16,7 @@ The innovation plan's Team Structure section lists me as **Co-Project Lead, Edit
 
 ### Individual work · Assignment 4
 
-*Fairness and Robustness in Risk Detection Models* is my individual research plan, which became my [MSc dissertation](../CS7092%20-%20Dissertation/README.md).
+*Fairness and Robustness in Risk Detection Models* is my individual research plan, which became my [MCS dissertation](../CS7092%20-%20Dissertation/README.md).
 
 ### The TestPilot dissertation
 

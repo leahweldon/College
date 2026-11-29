@@ -1,6 +1,6 @@
 <sub>[← Year 5](../README.md) · [All years](../../../README.md)</sub>
 
-# CS7092 · MSc Dissertation
+# CS7092 · MCS Dissertation
 
 **Trinity College Dublin · Year 5 · 2025–26**  
 

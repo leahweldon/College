@@ -17,8 +17,8 @@ Fourth year went deeper into four directions at once: generative models, real-ti
 <td width="50%" valign="top">
 <a href="CSU44052%20-%20Computer-Graphics/Final-Project/README.md"><img src="../../assets/years/y4-emerald-isle.png" alt="Toward a Futuristic Emerald Isle"></a>
 <br><b>Toward a Futuristic Emerald Isle</b><br>
-A real-time OpenGL rendering of Ireland in C++ and GLSL: heightmap terrain, multi-texturing, a skybox, animated water and free camera navigation.<br>
-<sub><a href="CSU44052%20-%20Computer-Graphics/Final-Project/README.md">Write-up</a></sub>
+A real-time OpenGL rendering of Ireland in C++: heightmap terrain, multi-texturing, a skybox, animated water and free camera navigation. I rebuilt it from scratch in 2026 as Emerald Isle.<br>
+<sub><a href="CSU44052%20-%20Computer-Graphics/Final-Project/README.md">Write-up</a> · <a href="https://github.com/leahweldon/emerald-isle">2026 rebuild</a> · <a href="https://leahweldon.github.io/emerald-isle/">Live demo</a></sub>
 </td>
 <td width="50%" valign="top">
 <a href="CSU44061%20-%20Machine-Learning/Final-Project-Melody-Generation/README.md"><img src="../../assets/years/y4-melody.png" alt="Transformer Melody Generation"></a>

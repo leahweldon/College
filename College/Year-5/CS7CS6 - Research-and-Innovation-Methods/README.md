@@ -79,7 +79,7 @@ The plan develops a proposed methodology covering classification metrics, subgro
 
 **[Explore the research plan](04-Individual-Research-Plan/README.md)**
 
-This plan became my [MSc dissertation](../CS7092%20-%20Dissertation/README.md).
+This plan became my [MCS dissertation](../CS7092%20-%20Dissertation/README.md).
 
 ---
 

@@ -33,9 +33,9 @@ The project brings together techniques explored throughout the module, with part
 | **Particle animation** | A system of 500 stylised rain particles with position and velocity updates |
 | **Shadow effect** | A translucent ground marker following the moving light source |
 
-The project uses a lightweight, fixed-function OpenGL rendering approach. Its shadow is a visual approximation rather than calculated shadow mapping, while its rain effect uses simple particle motion rather than a physically accurate weather simulation.
+The project uses a lightweight, fixed-function OpenGL pipeline. The 2026 rebuild, [Emerald Isle](https://github.com/leahweldon/emerald-isle), takes the same idea much further with shader-based rendering, cascaded shadow maps, reflective water and GPU rain.
 
-**[Explore the Final Project](Final-Project/README.md)** · **[Read the Project Report](Final-Project/Final-Project-Report.pdf)** · **[See the 2026 rebuild](https://github.com/leahweldon/emerald-isle)**
+**[Explore the Final Project](Final-Project/README.md)** · **[Read the Project Report](Final-Project/Final-Project-Report.pdf)** · **[See the 2026 rebuild](https://github.com/leahweldon/emerald-isle)** · **[Try the live demo](https://leahweldon.github.io/emerald-isle/)**
 
 ### Development and visual progression
 
@@ -131,7 +131,7 @@ CSU44052 - Computer-Graphics/
 
 Each laboratory folder contains its own README, the C++ and shader source files, the original build configuration and a `media/` folder with a preview and demonstration video.
 
-The final project's original source code is not published; the report and screenshots here document it. I'm rebuilding the project from the ground up in a separate public repository, [emerald-isle](https://github.com/leahweldon/emerald-isle).
+The report and screenshots here document the original final project. I later rebuilt it from the ground up as [Emerald Isle](https://github.com/leahweldon/emerald-isle), which has a [live WebGL demo](https://leahweldon.github.io/emerald-isle/).
 
 ---
 
@@ -149,7 +149,7 @@ The final terrain project uses OpenGL with GLUT, GLEW, GLM and SOIL for texture 
 
 Some laboratory examples need course-provided dependencies or assets that aren't included here.
 
-For the rebuilt version of the final project, see [emerald-isle](https://github.com/leahweldon/emerald-isle).
+For the rebuilt version of the final project, see [Emerald Isle](https://github.com/leahweldon/emerald-isle) or [try it in your browser](https://leahweldon.github.io/emerald-isle/).
 
 ---
 

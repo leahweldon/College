@@ -17,7 +17,7 @@ The master's year centred on research. My dissertation examined how AI safety cl
 <td width="50%" valign="top">
 <a href="https://github.com/leahweldon/mscs-dissertation-fairness-robustness"><img src="../../assets/years/y5-dissertation.png" alt="Fairness and Robustness in Risk Detection Models"></a>
 <br><b>Fairness and Robustness in Risk Detection Models</b><br>
-MSc dissertation evaluating four open-source toxicity classifiers on six benchmarks. Identity-term masking fixes 45–50% of false positives, and adversarial bypass rates differ by target group.<br>
+MCS dissertation evaluating four open-source toxicity classifiers on six benchmarks. Identity-term masking fixes 45–50% of false positives, and adversarial bypass rates differ by target group.<br>
 <sub><a href="https://github.com/leahweldon/mscs-dissertation-fairness-robustness">Code</a> · <a href="CS7092%20-%20Dissertation/README.md">Write-up</a></sub>
 </td>
 <td width="50%" valign="top">
