@@ -4,7 +4,7 @@
 
 **Team Kojack · Five-person group project · CS7IS5 · February–April 2026**
 
-**[Source code on GitHub](https://github.com/leahweldon/Clarity-Layer)** · **[Final report (PDF)](Clarity-Layer-Final-Report.pdf)** · **[Project outline (PDF)](Clarity-Layer-Project-Outline.pdf)**
+**[Source code on GitHub](https://github.com/leahweldon/Clarity-Layer)** · **[Final report (PDF)](Clarity-Layer-Final-Report.pdf)** · **[Presentation (PDF)](Clarity-Layer-Presentation.pdf)** · **[Project outline (PDF)](Clarity-Layer-Project-Outline.pdf)**
 
 ![Clarity Layer onboarding](../assets/onboarding.png)
 

@@ -53,7 +53,7 @@ Minimax, alpha-beta pruning, tabular Q-learning and a PyTorch DQN built from scr
 | **[CS7CS6 · Research and Innovation Methods](CS7CS6%20-%20Research-and-Innovation-Methods/README.md)** | TestMate, an innovation plan for an AI testing tutor, and the research plan for my dissertation |
 | **[CS7IS2 · Artificial Intelligence](CS7IS2%20-%20Artificial-Intelligence/README.md)** | Maze search vs MDPs, a poker AI literature review, and search vs reinforcement learning in board games |
 | **[CS7IS3 · Information Retrieval and Web Search](CS7IS3%20-%20Information-Retrieval-and-Web-Search/README.md)** | A Cranfield BM25 study, and Query Potter, a Lucene search engine over TREC news |
-| **[CS7IS5 · Adaptive Applications](CS7IS5%20-%20Adaptive-Applications/README.md)** | Clarity Layer, an adaptive reading workspace with a scrutable user model |
+| **[CS7IS5 · Adaptive Applications](CS7IS5%20-%20Adaptive-Applications/README.md)** | Clarity Layer, an adaptive reading workspace with a scrutable user model, and a review of scrutability in LLM-driven personalisation |
 | **[CS7NS4 · Urban Computing](CS7NS4%20-%20Urban-Computing/README.md)** | Urban Data Logger, a Vue and Firebase app for collecting and analysing mobility data |
 | **[CS7NS5 · Security and Privacy](CS7NS5%20-%20Security-and-Privacy/README.md)** | A security and privacy assessment of my dissertation's ML pipeline |
 

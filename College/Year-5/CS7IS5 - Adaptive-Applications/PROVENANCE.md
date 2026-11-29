@@ -21,16 +21,22 @@ Group work by **Team Kojack**, submitted in April 2026:
 - Martha Ryan
 - Leah Weldon
 
-The report, outline and source code are joint work. The Clarity Layer repository preserves the team's commit history, with personal email addresses removed, and its [contributions record](https://github.com/leahweldon/Clarity-Layer/blob/main/CONTRIBUTIONS.md) summarises each member's role.
+The report, outline, presentation and source code are joint work. The Clarity Layer repository preserves the team's commit history, with personal email addresses removed, and its [contributions record](https://github.com/leahweldon/Clarity-Layer/blob/main/CONTRIBUTIONS.md) summarises each member's role.
 
 ### Assignment 02 - Individual Project Reflection
+
+Individual work by **Leah Weldon**, submitted in April 2026.
+
+### Assignment 03 - Individual Research Paper
 
 Individual work by **Leah Weldon**, submitted in April 2026.
 
 ## What's included
 
 - **Final report and project outline:** as submitted, with student numbers removed from the title pages.
+- **Presentation:** the slides the team presented, exported from Canva.
 - **Individual reflection:** as submitted, with the student number removed.
+- **Research paper:** as submitted.
 - **Images:** the Clarity Layer logo and an application screenshot.
 
 ## What's not included
