@@ -12,6 +12,8 @@ This module covers four assignments for **CS7NS4 Urban Computing**, progressing 
 
 The central engineering project, **Urban Data Logger**, evolves across three assignments: capturing smartphone sensor readings, integrating weather and cloud storage, and developing an interactive analytics dashboard.
 
+**[Try the live demo](https://leahweldon.github.io/urban-data-logger/)** · **[Standalone repository](https://github.com/leahweldon/urban-data-logger)**, with tests, CI and a browser-only demo mode
+
 ---
 
 ## Featured project: Urban Data Logger
@@ -42,7 +44,7 @@ The final iteration transforms individual sensor readings into session-level sta
 
 The analytics use explicit rules and thresholds to explore movement patterns; the risk and driving-style indicators are rule-based heuristics rather than validated safety measures.
 
-**[Explore the final application](04-Urban-Mobility-Analytics/README.md)** · **[View the analysis engine](04-Urban-Mobility-Analytics/app/src/analysis.ts)** · **[View the dashboard implementation](04-Urban-Mobility-Analytics/app/src/Dashboard.vue)**
+**[Live demo](https://leahweldon.github.io/urban-data-logger/)** · **[Standalone repository](https://github.com/leahweldon/urban-data-logger)** · **[Explore the final application](04-Urban-Mobility-Analytics/README.md)** · **[View the analysis engine](04-Urban-Mobility-Analytics/app/src/analysis.ts)** · **[View the dashboard implementation](04-Urban-Mobility-Analytics/app/src/Dashboard.vue)**
 
 ---
 

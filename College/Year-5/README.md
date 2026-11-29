@@ -1,5 +1,5 @@
 <p align="center">
-<img src="../../assets/years/year-5-banner.png" alt="Year 5 · 2025–26 · Research and applied AI. 45–50% of false positives fixed by identity masking; +55% MAP over a BM25 baseline; 5 standalone repositories." width="100%">
+<img src="../../assets/years/year-5-banner.png" alt="Year 5 · 2025–26 · Research and applied AI. 45–50% of false positives fixed by identity masking; +55% MAP over a BM25 baseline; 6 standalone repositories." width="100%">
 </p>
 
 <p align="center">
@@ -8,7 +8,7 @@
 
 # Year 5 · 2025–26
 
-The master's year centred on research. My dissertation examined how AI safety classifiers fail and for whom, and the taught modules turned into applied projects in search, adaptive interfaces, game-playing agents, security and urban sensing. Five of these projects have their own repositories with full source, tests and history.
+The master's year centred on research. My dissertation examined how AI safety classifiers fail and for whom, and the taught modules turned into applied projects in search, adaptive interfaces, game-playing agents, security and urban sensing. Six of these projects have their own repositories with full source, tests and history.
 
 ## Featured work
 
@@ -43,7 +43,7 @@ Minimax, alpha-beta pruning, tabular Q-learning and a PyTorch DQN built from scr
 </tr>
 </table>
 
-**Also this year:** [Maze Search vs MDP](https://github.com/leahweldon/Maze-Search-vs-MDP), benchmarking DFS, BFS, A\*, value iteration and policy iteration on mazes up to 100 × 100 · [Urban Data Logger](CS7NS4%20-%20Urban-Computing/README.md), a Vue and Firebase mobility app · [a security and privacy assessment](CS7NS5%20-%20Security-and-Privacy/README.md) of my dissertation pipeline · [TestMate](CS7CS6%20-%20Research-and-Innovation-Methods/README.md), an innovation plan for an AI testing tutor
+**Also this year:** [Maze Search vs MDP](https://github.com/leahweldon/Maze-Search-vs-MDP), benchmarking DFS, BFS, A\*, value iteration and policy iteration on mazes up to 100 × 100 · [Urban Data Logger](https://github.com/leahweldon/urban-data-logger), a Vue and Firebase mobility app with a [live demo](https://leahweldon.github.io/urban-data-logger/) · [a security and privacy assessment](CS7NS5%20-%20Security-and-Privacy/README.md) of my dissertation pipeline · [TestMate](CS7CS6%20-%20Research-and-Innovation-Methods/README.md), an innovation plan for an AI testing tutor
 
 ## Modules
 

@@ -5,6 +5,8 @@
 **CS7NS4 · Urban Computing · Trinity College Dublin · Year 5 · December 2025**
 **Vue · TypeScript · Firebase · Leaflet · Chart.js**
 
+**[Live demo](https://leahweldon.github.io/urban-data-logger/)** · **[Standalone repository](https://github.com/leahweldon/urban-data-logger)**
+
 The final version of Urban Data Logger: a phone logger, Firebase session storage, an analytics module that runs in the browser, and a dashboard for reviewing journeys. It classifies movement, calculates distance and speed statistics, adds weather context, flags events and colours route segments by risk.
 
 [![Dashboard metrics](assets/dashboard-metrics.jpg)](assets/dashboard-metrics.jpg)
