@@ -30,6 +30,8 @@ The [final project](Final-Project-Melody-Generation/README.md) adapts a decoder-
 
 A generated sequence can be inspected in its [original form](Final-Project-Melody-Generation/outputs/myMelody-original.txt) or as [decoded symbolic notation](Final-Project-Melody-Generation/outputs/myMelody-decoded.txt). The corresponding [decoded MIDI rendering](Final-Project-Melody-Generation/outputs/myMelody-decoded.mid) represents **439 notes and 60 rests**.
 
+In 2026 I retrained both models on Kaggle and evaluated them on tunes held out from training, in a [standalone repository](https://github.com/leahweldon/melody-transformer) with tests and a [listening page](https://leahweldon.github.io/melody-transformer/). On held-out tunes, transposing every training tune into all 12 keys lowers the best validation loss to 1.077 and stops the models overfitting.
+
 **Project resources:** [Implementation and methods](Final-Project-Melody-Generation/README.md) · [Academic report](Final-Project-Melody-Generation/Final-Project-Report.pdf) · [MIDI converter](Final-Project-Melody-Generation/text2midi.py) · [Teaching-code attribution](Final-Project-Melody-Generation/THIRD-PARTY-NOTICES.md)
 
 ## Practical investigations

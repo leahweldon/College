@@ -9,6 +9,8 @@ This final assignment adapts a character-level GPT teaching model to **generate 
 
 The folder contains both model implementations, the submitted report, the course training data and the generated music. The model architecture comes from teaching code; my work is in adapting it to music, the experiments and the analysis.
 
+**[2026 study: Melody Transformer](https://github.com/leahweldon/melody-transformer)** · **[Listen in your browser](https://leahweldon.github.io/melody-transformer/)**. Both models retrained and evaluated on tunes held out from training, with tests.
+
 ## Project at a glance
 
 | | Baseline — Task 1 | Extended model — Task 2 |

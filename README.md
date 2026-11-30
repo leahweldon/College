@@ -62,6 +62,8 @@ My Year 4 graphics project, rebuilt from scratch in 2026: a real-time renderer o
 
 | Project | What it is | Stack |
 |---|---|---|
+| [Urban Data Logger](https://github.com/leahweldon/urban-data-logger) | A phone sensor logger with live weather, a journey-analysis engine and a [live demo](https://leahweldon.github.io/urban-data-logger/) | Vue 3, TypeScript, Firebase |
+| [Melody Transformer](https://github.com/leahweldon/melody-transformer) | Two GPTs that write melodies, evaluated on held-out tunes, with a [listening page](https://leahweldon.github.io/melody-transformer/) | Python, PyTorch |
 | [Maze Search vs MDP](https://github.com/leahweldon/Maze-Search-vs-MDP) | DFS, BFS, A\*, Value and Policy Iteration benchmarked on mazes up to 100 × 100 | Python |
 | [Haskell Image Server](https://github.com/leahweldon/Haskell-Image-Server) | A drawing eDSL with affine transforms, alpha compositing and a raster renderer, served as a web gallery | Haskell, Scotty |
 | [Minesweeper-o-Matic](https://github.com/leahweldon/Minesweeper-o-Matic) | Browser Minesweeper with a move assistant that solves boards by deduction | Haskell, Threepenny GUI |

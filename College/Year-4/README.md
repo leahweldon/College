@@ -1,5 +1,5 @@
 <p align="center">
-<img src="../../assets/years/year-4-banner.png" alt="Year 4 · 2024–25 · Generative models, real-time graphics, functional programming and human-centred design. Transformer validation loss 1.56 to 1.01." width="100%">
+<img src="../../assets/years/year-4-banner.png" alt="Year 4 · 2024–25 · Generative models, real-time graphics, functional programming and human-centred design. Melody Transformer validation loss 1.077 on held-out tunes." width="100%">
 </p>
 
 <p align="center">
@@ -8,7 +8,7 @@
 
 # Year 4 · 2024–25
 
-Fourth year went deeper into four directions at once: generative models, real-time graphics, functional programming for real applications, and human-centred design, with formal proof running alongside. Two of the Haskell projects live in their own repositories.
+Fourth year went deeper into four directions at once: generative models, real-time graphics, functional programming for real applications, and human-centred design, with formal proof running alongside. Two of the Haskell projects and the melody Transformer live in their own repositories.
 
 ## Featured work
 
@@ -23,8 +23,8 @@ A real-time OpenGL rendering of Ireland in C++: heightmap terrain, multi-texturi
 <td width="50%" valign="top">
 <a href="CSU44061%20-%20Machine-Learning/Final-Project-Melody-Generation/README.md"><img src="../../assets/years/y4-melody.png" alt="Transformer Melody Generation"></a>
 <br><b>Transformer Melody Generation</b><br>
-A decoder-only GPT model adapted to compose melodies from symbolic music. A deeper, wider configuration cut validation loss from 1.56 to 1.01.<br>
-<sub><a href="CSU44061%20-%20Machine-Learning/Final-Project-Melody-Generation/README.md">Write-up</a></sub>
+A decoder-only GPT adapted to compose melodies from symbolic music. In 2026 I retrained it and evaluated it on held-out tunes, where transposing every tune into all 12 keys stops it overfitting.<br>
+<sub><a href="CSU44061%20-%20Machine-Learning/Final-Project-Melody-Generation/README.md">Write-up</a> · <a href="https://github.com/leahweldon/melody-transformer">2026 study</a> · <a href="https://leahweldon.github.io/melody-transformer/">Listen</a></sub>
 </td>
 </tr>
 <tr>
