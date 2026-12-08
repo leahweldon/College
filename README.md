@@ -39,7 +39,7 @@ A Lucene search engine over TREC news collections. Field-aware queries, pseudo-r
 <a href="https://github.com/leahweldon/Clarity-Layer"><img src="assets/featured/clarity-layer.png" alt="Clarity Layer: adaptive reading workspace"></a>
 <b>Clarity Layer</b><br>
 An adaptive reading workspace that adjusts how documents are presented, with a scrutable user model that logs and explains every adaptation.<br>
-<a href="https://github.com/leahweldon/Clarity-Layer">Code</a> · <a href="College/Year-5/CS7IS5%20-%20Adaptive-Applications/README.md">Write-up</a>
+<a href="https://leahweldon.github.io/Clarity-Layer/">Live demo</a> · <a href="https://github.com/leahweldon/Clarity-Layer">Code</a> · <a href="College/Year-5/CS7IS5%20-%20Adaptive-Applications/README.md">Write-up</a>
 </td>
 </tr>
 <tr>

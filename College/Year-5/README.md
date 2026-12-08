@@ -32,7 +32,7 @@ A Lucene search engine over TREC news. Field-aware queries, pseudo-relevance fee
 <a href="https://github.com/leahweldon/Clarity-Layer"><img src="../../assets/years/y5-clarity-layer.png" alt="Clarity Layer"></a>
 <br><b>Clarity Layer</b><br>
 An adaptive reading workspace in React and TypeScript. A scrutable user model logs, explains and lets the reader reverse every adaptation.<br>
-<sub><a href="https://github.com/leahweldon/Clarity-Layer">Code</a> · <a href="CS7IS5%20-%20Adaptive-Applications/README.md">Write-up</a></sub>
+<sub><a href="https://leahweldon.github.io/Clarity-Layer/">Live demo</a> · <a href="https://github.com/leahweldon/Clarity-Layer">Code</a> · <a href="CS7IS5%20-%20Adaptive-Applications/README.md">Write-up</a></sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/leahweldon/Adversarial-Search-vs-RL"><img src="../../assets/years/y5-search-vs-rl.png" alt="Adversarial Search vs Reinforcement Learning"></a>

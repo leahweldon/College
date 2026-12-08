@@ -27,7 +27,7 @@ This module covered user modelling, content adaptation, scrutability and the eth
 
 Built with React 19, TypeScript, Vite, Tailwind CSS, shadcn/ui and Clerk.
 
-**[Explore Clarity Layer on GitHub](https://github.com/leahweldon/Clarity-Layer)** · **[Read the final report](01-Clarity-Layer/Clarity-Layer-Final-Report.pdf)** · **[View the presentation](01-Clarity-Layer/Clarity-Layer-Presentation.pdf)**
+**[Try the live demo](https://leahweldon.github.io/Clarity-Layer/)** · **[Explore Clarity Layer on GitHub](https://github.com/leahweldon/Clarity-Layer)** · **[Read the final report](01-Clarity-Layer/Clarity-Layer-Final-Report.pdf)** · **[View the presentation](01-Clarity-Layer/Clarity-Layer-Presentation.pdf)**
 
 ## My contribution
 
